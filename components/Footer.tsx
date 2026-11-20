@@ -25,8 +25,9 @@ export function Footer() {
           </h2>
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
             <ApplyNowButton />
-            <Link href="https://wa.me/2347086429380?text=Hi%20Swiftbanq!%20I%27d%20like%20to%20speak%20with%20your%20sales%20team%20about%20your%20financial%20services.%20Could%20you%20please%20assist%20me%3F" target="_blank" rel="noopener noreferrer" className="px-10 py-3 rounded-full border border-white/30 text-white font-medium hover:bg-white/10 transition-colors flex items-center justify-center gap-2 w-full sm:w-auto text-lg">
-              Talk To Support            </Link>
+            <Link href="https://wa.me/2347086429380?text=Hi%20Swiftbanq!%20I%27d%20like%20to%20speak%20with%20your%20sales%20team%20about%20your%20financial%20services.%20Could%20you%20please%20assist%20me%3F" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-full border border-white/30 text-white font-medium hover:bg-white/10 transition-colors flex items-center justify-center gap-2 w-full sm:w-auto text-sm">
+              Talk To Support
+            </Link>
           </div>
         </div>
       </section>
@@ -37,7 +38,7 @@ export function Footer() {
           <div className="flex flex-col lg:flex-row justify-between mb-24 gap-16">
             {/* Brand */}
             <div className="w-full lg:w-1/3">
-              <Link href="/" className="flex items-center mb-4" aria-label="Swiftbanq Credit Solutions home">
+              <Link href="/" className="flex items-center mb-4" aria-label="Swiftbanq Credit Solutions — home">
                 <Image src="/SBQ_Logo.svg" alt="Swiftbanq Credit Solutions" width={160} height={40} className="brightness-0 invert opacity-90" />
               </Link>
               <p className="text-brand-cream/80 text-sm font-medium leading-relaxed mb-6">
@@ -72,13 +73,13 @@ export function Footer() {
                 <h3 className="text-brand-cream/60 font-medium mb-8 text-sm uppercase tracking-wider">Company</h3>
                 <ul className="space-y-5">
                   <li>
+                    <Link href="/blog" className="font-medium hover:text-brand-yellow transition-colors text-[15px]">Our Blog</Link>
+                  </li>
+                  <li>
                     <Link href="/about" className="font-medium hover:text-brand-yellow transition-colors text-[15px]">About Us</Link>
                   </li>
                   <li>
                     <Link href="/contact" className="font-medium hover:text-brand-yellow transition-colors text-[15px]">Contact Us</Link>
-                  </li>
-                  <li>
-                    <Link href="/blog" className="font-medium hover:text-brand-yellow transition-colors text-[15px]">Our Blog</Link>
                   </li>
                   <li>
                     <Link href="/privacy-policy" className="font-medium hover:text-brand-yellow transition-colors text-[15px]">Privacy Policy</Link>
@@ -116,18 +117,21 @@ export function Footer() {
             </nav>
           </div>
 
-          <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center pt-10 pb-4 gap-6 border-t border-brand-cream/10">
+          <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center py-10 gap-6 border-t border-brand-cream/10">
             <p className="text-brand-cream/80 text-sm font-medium">
               Copyright &copy; {new Date().getFullYear()} Swiftbanq Credit Solutions. All rights reserved.
             </p>
           </div>
 
-          <div className="pt-10 text-sm text-brand-cream/50 space-y-4 leading-[1.8] font-medium max-w-6xl">
+          <div className="pt-10 text-xs text-brand-cream/50 space-y-4 leading-[1.8] font-medium max-w-6xl">
+            <p>
+              Loans and financing options are subject to approval, terms, and conditions. Interest rates and repayment structures may vary based on creditworthiness, market conditions, and regulatory guidelines.
+            </p>
             <p>
               Swiftbanq Credit Solutions is a duly licensed money lending institution operating under the regulatory framework of the Lagos State Money Lenders Law. We are not a deposit-taking commercial bank, but a financial partner empowering growth through accessible credit and structured investment.
             </p>
             <p>
-              Loans and financing options are subject to approval, terms, and conditions. Interest rates and repayment structures may vary based on creditworthiness, market conditions, and regulatory guidelines.
+              Treasury investments and structured borrowing solutions are subject to risk. Past performance does not guarantee future results. Please carefully review all agreements and documentation prior to making financial decisions. If you have any questions regarding Swiftbanq&apos;s offerings, please contact us directly.
             </p>
           </div>
         </div>

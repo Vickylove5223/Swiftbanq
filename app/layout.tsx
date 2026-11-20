@@ -1,30 +1,14 @@
 import type {Metadata} from 'next';
-import { Inter } from 'next/font/google';
-import localFont from 'next/font/local';
+import { Plus_Jakarta_Sans } from 'next/font/google';
 import './globals.css';
 import { Navbar } from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
 import { FloatingWhatsApp } from '@/components/FloatingWhatsApp';
 
-const inter = Inter({
+const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
-  variable: '--font-inter',
-});
-
-const gravity = localFont({
-  src: [
-    { path: '../public/fonts/Gravity-UltraLight.otf', weight: '200', style: 'normal' },
-    { path: '../public/fonts/Gravity-UltraLightItalic.otf', weight: '200', style: 'italic' },
-    { path: '../public/fonts/Gravity-Light.otf', weight: '300', style: 'normal' },
-    { path: '../public/fonts/Gravity-LightItalic.otf', weight: '300', style: 'italic' },
-    { path: '../public/fonts/Gravity-Book.otf', weight: '350', style: 'normal' },
-    { path: '../public/fonts/Gravity-BookItalic.otf', weight: '350', style: 'italic' },
-    { path: '../public/fonts/Gravity-Regular.otf', weight: '400', style: 'normal' },
-    { path: '../public/fonts/Gravity-Italic.otf', weight: '400', style: 'italic' },
-    { path: '../public/fonts/Gravity-Bold.otf', weight: '700', style: 'normal' },
-    { path: '../public/fonts/Gravity-BoldItalic.otf', weight: '700', style: 'italic' },
-  ],
-  variable: '--font-gravity',
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-jakarta',
 });
 
 export const metadata: Metadata = {
@@ -221,7 +205,7 @@ const schemaOrganization = {
 
 export default function RootLayout({children}: {children: React.ReactNode}) {
   return (
-    <html lang="en" className={`${inter.variable} ${gravity.variable} bg-white`}>
+    <html lang="en" className={`${jakarta.variable} bg-white`}>
       <head>
         <script
           type="application/ld+json"

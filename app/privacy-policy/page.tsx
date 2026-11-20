@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'Swiftbanq Credit Solutions Privacy Policy: how we collect, use, share, and protect your personal information in compliance with the Nigeria Data Protection Regulation (NDPR).',
+  description: 'Swiftbanq Credit Solutions Privacy Policy — how we collect, use, share, and protect your personal information in compliance with the Nigeria Data Protection Regulation (NDPR).',
   alternates: {
     canonical: 'https://swiftbanq.com/privacy-policy',
   },
@@ -162,7 +162,7 @@ export default function PrivacyPolicyPage() {
 
           <h3 className="text-xl font-semibold text-brand-dark mt-8 mb-3">Regulatory and Government Bodies</h3>
           <ul className="list-disc pl-6 space-y-2">
-            <li>Applicable financial regulators.</li>
+            <li>Central Bank of Nigeria (CBN) and other financial regulators.</li>
             <li>National Information Technology Development Agency (NITDA).</li>
             <li>Law enforcement agencies and courts (when legally required).</li>
             <li>Tax authorities and other government agencies.</li>

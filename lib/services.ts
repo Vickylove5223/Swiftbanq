@@ -9,9 +9,6 @@ export type ServiceData = {
   heroMockLabel?: string;
   heroMockTags?: { label: string; icon?: string; active?: boolean }[];
   title: string;
-  whatIsTitle?: string;
-  whatIsDescription?: string;
-  whoCanApply?: string;
   howItWorksTitle?: string;
   subServicesTitle?: string;
   benefits: {
@@ -44,14 +41,13 @@ export const services: ServiceData[] = [
     slug: 'sme-loans',
     subServices: [
       { title: 'Personal Loans', description: 'Quick access to personal funds for emergencies, education, and lifestyle needs.' },
-      { title: 'School Fees Loans', description: 'Never miss a school term, get funds to cover tuition and education expenses fast.' },
+      { title: 'School Fees Loans', description: 'Never miss a school term — get funds to cover tuition and education expenses fast.' },
       { title: 'Salary Advance', description: 'Access a portion of your next paycheck before payday to handle urgent needs.' },
       { title: 'Working Capital', description: 'Keep your business running smoothly with flexible short-term working capital.' },
-      { title: 'Payroll Support', description: 'Ensure you never miss payroll, we fund your staff salaries when cash flow is tight.' },
-      { title: 'Rent Advance', description: 'Cover your annual rent upfront and repay conveniently over time without draining your savings.' },
+      { title: 'Payroll Support', description: 'Ensure you never miss payroll — we fund your staff salaries when cash flow is tight.' },
     ],
     heroTitle: 'Get Fast Personal & SME Loans',
-    heroSubtitle: 'With Swiftbanq, you can access immediate flexible capital, so you can meet personal needs or keep your business moving quickly while you wait.',
+    heroSubtitle: 'With Swiftbanq, you can access immediate flexible capital — so you can meet personal needs or keep your business moving quickly while you wait.',
     heroImage: '/swiftbanq-office-4.jpg',
     heroMockLabel: 'Repayment',
     heroMockTags: [
@@ -60,12 +56,8 @@ export const services: ServiceData[] = [
       { label: 'Salary Advance', icon: '💸' },
       { label: 'Working Capital', icon: '💼' },
       { label: 'Payroll Support', icon: '👥' },
-      { label: 'Rent Advance', icon: '🏠' },
     ],
-    title: 'Swiftbanq Personal/SME Loans, unlock flexible capital fast.',
-    whatIsTitle: "What's a Personal or SME loan?",
-    whatIsDescription: "It's your ticket to tackling everyday challenges and grabbing new opportunities. We offer a range of personal and business loan options to keep you moving, whether it's an emergency expense, school fees, or working capital to keep your business running smoothly. Whatever the need, we've got a loan for that.",
-    whoCanApply: 'Nigerian residents with a steady income, whether salaried or self-employed, and registered SMEs with at least 6 months of operating history.',
+    title: 'Swiftbanq Personal/SME Loans, unlock flexible capital — fast.',
     howItWorksTitle: 'Our Personal & SME Loan Process',
     subServicesTitle: 'Explore what we offer under Personal & SME Loans',
     benefits: [
@@ -134,10 +126,8 @@ export const services: ServiceData[] = [
     subServices: [
       { title: 'LPO Finance', description: 'Direct capital to execute Local Purchase Orders from verified corporate and government buyers.' },
       { title: 'Supply Contracts', description: 'Funding to fulfill supply agreements and keep your supply chain moving without delays.' },
-      { title: 'Govt Contracts', description: 'Finance government procurement contracts with confidence, we handle the funding.' },
+      { title: 'Govt Contracts', description: 'Finance government procurement contracts with confidence — we handle the funding.' },
       { title: 'Oil & Gas Contracts', description: 'Specialized financing for upstream and downstream Oil & Gas supply contracts.' },
-      { title: 'Bridge Finance', description: 'Short-term capital to cover the gap while you await payment or long-term funding.' },
-      { title: 'Project Finance & Syndication', description: 'Structured and syndicated funding solutions for large-scale contracts and projects.' },
     ],
     heroTitle: 'Execute Contracts with LPO Financing',
     heroSubtitle: 'Never lose a supply contract because of cash flow. We provide the capital you need to execute Local Purchase Orders smoothly.',
@@ -150,9 +140,6 @@ export const services: ServiceData[] = [
       { label: 'Oil & Gas Contracts', icon: '⛽' },
     ],
     title: 'Our LPO Financing Process',
-    whatIsTitle: "What's LPO financing?",
-    whatIsDescription: "It's the funding that keeps your supply contracts moving. Win a Local Purchase Order but short on the capital to fulfil it? We advance the funds you need to execute government, corporate, or oil & gas supply contracts without missing a deadline.",
-    whoCanApply: 'SMEs and contractors with a verified Local Purchase Order or supply contract from a corporate, government, or oil & gas buyer.',
     howItWorksTitle: 'Our LPO Financing Process',
     subServicesTitle: 'Explore what we offer under LPO Financing',
     benefits: [
@@ -223,8 +210,6 @@ export const services: ServiceData[] = [
       { title: 'Vehicle Acquisition', description: 'Acquire cars, delivery vans, or trucks for personal or business use with easy monthly payments.' },
       { title: 'Equipment Acquisition', description: 'Procure office equipment, industrial machinery, and IT infrastructure without upfront capital.' },
       { title: 'Building Acquisition', description: 'Finance the acquisition of commercial or business premises to establish or expand your operations.' },
-      { title: 'Industrial Machinery', description: 'Fund manufacturing equipment, generators, and specialized production machinery.' },
-      { title: 'IT & Laptops', description: 'Equip your team with laptops, servers, and IT infrastructure without a large upfront cost.' },
     ],
     heroTitle: 'Acquire Assets without the Heavy Burden',
     heroSubtitle: 'From vehicles to specialized equipment, get what your business needs today and pay comfortably over time.',
@@ -236,10 +221,7 @@ export const services: ServiceData[] = [
       { label: 'Equipment Acquisition', icon: '⚙️' },
       { label: 'Industrial Machinery', icon: '🏭' },
     ],
-    title: 'Swiftbanq Asset Financing, unlock the equipment you need fast.',
-    whatIsTitle: "What's asset financing?",
-    whatIsDescription: "It's a smarter way to acquire the vehicles, equipment, or property your business needs without draining your cash reserves. We spread the cost over time so the asset gets straight to work for you while you repay in manageable instalments.",
-    whoCanApply: 'Registered businesses and individuals looking to acquire vehicles, equipment, or property for personal or business use.',
+    title: 'Swiftbanq Asset Financing, unlock the equipment you need — fast.',
     howItWorksTitle: 'Our Asset Financing Process',
     subServicesTitle: 'Explore what we offer under Asset Financing',    benefits: [
       {
@@ -307,13 +289,9 @@ export const services: ServiceData[] = [
     subServices: [
       { title: 'Invoice Discounting', description: 'Get up to 70% of your verified invoice value upfront while your client\'s payment is still pending.' },
       { title: 'Receivables Discounting', description: 'Convert your outstanding receivables into immediate working capital to keep operations running.' },
-      { title: 'Corporate Invoice Discounting', description: 'Get advances on invoices issued to reputable corporate clients across Nigeria.' },
-      { title: 'Government Invoice Discounting', description: 'Access funds against invoices owed by government parastatals and agencies.' },
-      { title: 'Export Invoice Financing', description: 'Unlock cash tied up in invoices from your export clients while you await payment.' },
-      { title: 'Supply Chain Financing', description: 'Extend working capital across your supply chain by financing invoices from trusted buyers.' },
     ],
     heroTitle: 'Get Discounts on Unpaid Invoices',
-    heroSubtitle: 'With Swiftbanq Invoice Discounting, you can get immediate access to up to 70% of your unpaid invoices, so you can keep your operations moving quickly while you wait.',
+    heroSubtitle: 'With Swiftbanq Invoice Discounting, you can get immediate access to up to 70% of your unpaid invoices — so you can keep your operations moving quickly while you wait.',
     heroImage: 'https://img.magnific.com/free-photo/young-black-race-man-with-blueprint-stading-near-glass-building_1157-50906.jpg?t=st=1782723001~exp=1782726601~hmac=6f790a9dfc7ffa0322910a10e475bec41adea815d27a9dc8c8dd35ab3ad07892&w=2000',
     heroMockLabel: 'Short term',
     heroMockTags: [
@@ -322,10 +300,7 @@ export const services: ServiceData[] = [
       { label: 'Corporate Invoices', icon: '🏢' },
       { label: 'Govt Parastatals', icon: '🏛️' },
     ],
-    title: 'Swiftbanq invoice discounting, unlock cash tied up in unpaid invoices fast.',
-    whatIsTitle: "What's invoice discounting?",
-    whatIsDescription: "It's how you turn unpaid invoices into immediate cash. Instead of waiting 30, 60, or 90 days for your customers to pay, we advance you a percentage of the invoice value right away, so your working capital never has to wait.",
-    whoCanApply: 'Businesses with outstanding invoices from creditworthy corporate or government clients.',
+    title: 'Swiftbanq invoice discounting, unlock cash tied up in unpaid invoices — fast.',
     howItWorksTitle: 'Our Invoice Discounting Process',
     subServicesTitle: 'Explore what we offer under Invoice Discounting',
     benefits: [
@@ -393,16 +368,13 @@ export const services: ServiceData[] = [
     slug: 'investments',
     subServices: [
       { title: 'Fixed Deposits', description: 'Secure investments with guaranteed returns over fixed tenures.' },
-      { title: 'Flexible Savings Plan', description: 'Save and withdraw anytime while still earning competitive returns.' },
-      { title: 'Wealth & Retirement Plan', description: 'A long-term structured plan to help you build wealth for retirement.' },
+      { title: 'Target Savings', description: 'Structured plans to help you save towards specific goals.' },
+      { title: 'Corporate Treasury', description: 'Portfolio management and treasury solutions for businesses.' }
     ],
     heroTitle: 'Start investing with as little as ₦100,000',
-    heroSubtitle: 'Swiftbanq offers pre-vetted, low-to-medium-risk investment opportunities with competitive returns to help you grow your wealth.',
+    heroSubtitle: 'Earn 12%–20% interest per annum when you invest with us at Swiftbanq.',
     heroImage: '/images/home-business-men.jpg',
     title: 'Swiftbanq Investments, secure your financial future today.',
-    whatIsTitle: "What's a Swiftbanq investment?",
-    whatIsDescription: "It's a simple way to put your idle funds to work. Choose from pre-vetted, low-to-medium-risk plans built for the modern economy and earn competitive returns of up to 20% per annum, all clearly communicated upfront.",
-    whoCanApply: 'Individuals and businesses in Nigeria with at least ₦100,000 ready to invest.',
     howItWorksTitle: 'Our Investment Process',
     subServicesTitle: 'Explore what we offer under Investments',
     benefits: [
@@ -459,7 +431,7 @@ export const services: ServiceData[] = [
     ],
     faqs: [
       { question: 'What is the minimum amount I can invest?', answer: 'You can start investing with as little as ₦100,000.' },
-      { question: 'Are my investments safe?', answer: 'Yes, we only offer pre-vetted, low-to-medium-risk investment opportunities managed by our expert team.' },
+      { question: 'Are my investments safe?', answer: 'All investments carry some level of risk. Review the terms, tenure and expected returns of each plan carefully, and speak with our team if you have any questions before you invest.' },
       { question: 'Can I withdraw my money at any time?', answer: 'Withdrawal terms depend on the specific investment plan you choose. Some plans offer flexible withdrawals, while others have fixed tenures.' },
       { question: 'What kind of returns can I expect?', answer: 'Returns vary by plan, but we offer competitive rates up to 20% per annum on our premium investment options.' },
       { question: 'How do I track my investment?', answer: 'You can monitor your investment growth, view statements, and manage your portfolio directly through your user dashboard.' }

@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 export function ServiceCrossSell() {
   return (
-    <section className="bg-white py-24 border-t border-gray-200/60">
+    <section className="bg-brand-cream py-24 border-t border-gray-200/60">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <div className="text-xs font-bold uppercase tracking-widest text-gray-400 mb-6">
           GROW WITH US
@@ -21,7 +21,7 @@ export function ServiceCrossSell() {
             <div className="mt-auto">
               <Link 
                 href="/products/business-loans" 
-                className="bg-brand-yellow text-brand-dark px-6 py-2 rounded-full font-bold text-sm hover:scale-105 transition-transform inline-block"
+                className="bg-brand-yellow text-brand-dark px-6 py-3 rounded-full font-bold text-sm hover:scale-105 transition-transform inline-block"
               >
                 Get Started
               </Link>
@@ -35,7 +35,7 @@ export function ServiceCrossSell() {
             <div className="mt-auto">
               <Link 
                 href="/products/lpo-financing" 
-                className="bg-brand-yellow text-brand-dark px-6 py-2 rounded-full font-bold text-sm hover:scale-105 transition-transform inline-block"
+                className="bg-brand-yellow text-brand-dark px-6 py-3 rounded-full font-bold text-sm hover:scale-105 transition-transform inline-block"
               >
                 Get Started
               </Link>

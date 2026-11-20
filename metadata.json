@@ -4,7 +4,7 @@
   "url": "https://swiftbanq.com",
   "type": "FinancialService",
   "location": "Lagos, Nigeria",
-  "regulation": ["Lagos State Money Lenders Law (LSLB)"],
+  "regulation": ["Lagos State Money Lenders Law (LSLB)", "Central Bank of Nigeria (CBN)"],
   "compliance": ["NDPR"],
   "contact": {
     "general": "info@swiftbanq.com",

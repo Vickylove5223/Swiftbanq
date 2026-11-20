@@ -19,13 +19,13 @@ export function Navbar() {
   const [isResourcesOpen, setIsResourcesOpen] = useState(false);
   const [isApplyModalOpen, setIsApplyModalOpen] = useState(false);
 
-  // Home hero is now white, so its header uses dark text on a white bg
-  const isLightHero = isHome;
+  // All page heroes now use the same light/white background as the homepage.
+  const isLightHero = true;
   const linkClass = isLightHero ? "text-brand-dark hover:text-gray-600" : "text-white hover:text-gray-300";
   const iconClass = isLightHero ? "text-brand-dark" : "text-white";
 
   return (
-    <header aria-label="Main navigation" className={`${isHome ? 'absolute top-0 left-0 w-full z-50 bg-white border-b border-brand-dark/10' : isAbsoluteHeader ? 'absolute top-0 left-0 w-full z-50 bg-transparent' : 'bg-brand-dark w-full border-b border-gray-800 relative z-50'}`}>
+    <header aria-label="Main navigation" className={`${isAbsoluteHeader ? 'absolute top-0 left-0 w-full z-50 bg-transparent' : 'bg-white w-full border-b border-gray-100 relative z-50'}`}>
       <a
         href="#main-content"
         style={{
@@ -62,7 +62,7 @@ export function Navbar() {
                 width={160}
                 height={40}
                 priority
-                  className={`${isLightHero ? 'h-6 w-auto md:h-7 lg:h-8' : 'brightness-0 invert h-6 w-auto md:h-7 lg:h-8'}`}
+                className={`${isLightHero ? 'h-6 w-auto md:h-7 lg:h-8' : 'brightness-0 invert h-6 w-auto md:h-7 lg:h-8'}`}
               />
             </Link>
           </div>
@@ -86,7 +86,7 @@ export function Navbar() {
 
               <div
                 id="services-menu"
-                className={`absolute top-full left-1/2 -translate-x-1/2 mt-2 w-64 rounded-2xl shadow-lg bg-white transition-all duration-200 ${isServicesOpen ? 'opacity-100 visible translate-y-0' : 'opacity-0 invisible -translate-y-2'}`}
+                className={`absolute top-full left-1/2 -translate-x-1/2 mt-2 w-64 rounded-2xl shadow-lg bg-brand-cream ring-1 ring-black ring-opacity-5 transition-all duration-200 ${isServicesOpen ? 'opacity-100 visible translate-y-0' : 'opacity-0 invisible -translate-y-2'}`}
                 onMouseEnter={() => setIsServicesOpen(true)}
                 onMouseLeave={() => setIsServicesOpen(false)}
               >
@@ -104,7 +104,7 @@ export function Navbar() {
 
             <Link href="/about" className={linkClass}>About Us</Link>
 
-            <Link href="/contact" className={linkClass}>Contact Us</Link>
+            <Link href="/blog" className={linkClass}>Our Blog</Link>
 
             {/* Resources Dropdown */}
             <div className="relative group">
@@ -122,7 +122,7 @@ export function Navbar() {
 
               <div
                 id="resources-menu"
-                className={`absolute top-full left-1/2 -translate-x-1/2 mt-2 w-56 rounded-2xl shadow-lg bg-white transition-all duration-200 ${isResourcesOpen ? 'opacity-100 visible translate-y-0' : 'opacity-0 invisible -translate-y-2'}`}
+                className={`absolute top-full left-1/2 -translate-x-1/2 mt-2 w-56 rounded-2xl shadow-lg bg-brand-cream ring-1 ring-black ring-opacity-5 transition-all duration-200 ${isResourcesOpen ? 'opacity-100 visible translate-y-0' : 'opacity-0 invisible -translate-y-2'}`}
                 onMouseEnter={() => setIsResourcesOpen(true)}
                 onMouseLeave={() => setIsResourcesOpen(false)}
               >
@@ -135,7 +135,7 @@ export function Navbar() {
               </div>
             </div>
 
-            <Link href="/blog" className={linkClass}>Our Blog</Link>
+            <Link href="/contact" className={linkClass}>Contact Us</Link>
           </div>
 
           <div className="hidden md:flex items-center">
@@ -165,7 +165,7 @@ export function Navbar() {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div id="mobile-menu" className="md:hidden bg-white px-4 pb-6 py-2 overflow-y-auto w-full absolute top-full left-0 shadow-lg">
+        <div id="mobile-menu" className="md:hidden bg-brand-cream px-4 pb-6 py-2 overflow-y-auto w-full absolute top-full left-0 shadow-lg border-t border-brand-dark/5">
           <nav aria-label="Mobile navigation">
             <div className="space-y-1 pt-2">
               <div className="px-4 py-2 font-bold text-gray-900 text-lg">Our Products</div>
@@ -177,11 +177,15 @@ export function Navbar() {
                 ))}
               </div>
               <Link onClick={() => setIsOpen(false)} href="/about" className="block px-4 py-3 text-lg font-medium text-gray-700 hover:text-[#103623] hover:bg-white/50 rounded-xl">About Us</Link>
-              <Link onClick={() => setIsOpen(false)} href="/contact" className="block px-4 py-3 text-lg font-medium text-gray-700 hover:text-[#103623] hover:bg-white/50 rounded-xl">Contact Us</Link>
               <Link onClick={() => setIsOpen(false)} href="/blog" className="block px-4 py-3 text-lg font-medium text-gray-700 hover:text-[#103623] hover:bg-white/50 rounded-xl">Our Blog</Link>
+              <Link onClick={() => setIsOpen(false)} href="/privacy-policy" className="block px-4 py-3 text-lg font-medium text-gray-700 hover:text-[#103623] hover:bg-white/50 rounded-xl">Privacy Policy</Link>
+              <Link onClick={() => setIsOpen(false)} href="/cookie-policy" className="block px-4 py-3 text-lg font-medium text-gray-700 hover:text-[#103623] hover:bg-white/50 rounded-xl">Cookie Policy</Link>
+              <Link onClick={() => setIsOpen(false)} href="/data-protection" className="block px-4 py-3 text-lg font-medium text-gray-700 hover:text-[#103623] hover:bg-white/50 rounded-xl">Data Protection</Link>
+              <Link onClick={() => setIsOpen(false)} href="/complaints-policy" className="block px-4 py-3 text-lg font-medium text-gray-700 hover:text-[#103623] hover:bg-white/50 rounded-xl">Complaints Policy</Link>
+              <Link onClick={() => setIsOpen(false)} href="/contact" className="block px-4 py-3 text-lg font-medium text-gray-700 hover:text-[#103623] hover:bg-white/50 rounded-xl">Contact Us</Link>
               <button
                 onClick={() => { setIsOpen(false); setIsApplyModalOpen(true); }}
-                className="flex items-center justify-center gap-2 px-4 py-4 text-base font-bold text-black bg-brand-yellow hover:bg-brand-yellow/90 transition-colors rounded-full mt-6 w-full"
+                className="flex items-center justify-center gap-2 px-6 py-3 text-sm font-bold text-black bg-brand-yellow hover:bg-brand-yellow/90 transition-colors rounded-full mt-6 w-full"
               >
                 Apply Now
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" /></svg>

@@ -58,7 +58,7 @@ export function ApplyPageForm() {
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link
               href="/"
-              className="px-8 py-3 rounded-full bg-brand-yellow text-brand-dark font-bold hover:bg-brand-yellow/90 transition-colors"
+              className="px-6 py-3 rounded-full bg-brand-yellow text-brand-dark font-bold text-sm hover:bg-brand-yellow/90 transition-colors"
             >
               Back to Home
             </Link>
@@ -66,7 +66,7 @@ export function ApplyPageForm() {
               href="https://wa.me/2347086429380?text=Hi%20Swiftbanq!%20I%20just%20submitted%20an%20application%20online%20and%20wanted%20to%20follow%20up."
               target="_blank"
               rel="noopener noreferrer"
-              className="px-8 py-3 rounded-full border border-gray-300 text-brand-dark font-medium hover:bg-white transition-colors"
+              className="px-6 py-3 rounded-full border border-gray-300 text-brand-dark font-medium text-sm hover:bg-white transition-colors"
             >
               Chat on WhatsApp
             </a>
@@ -118,7 +118,7 @@ export function ApplyPageForm() {
             <div className="space-y-6">
               <fieldset>
                 <legend className="block text-sm font-bold text-brand-dark mb-3">
-                  Which service are you interested in?
+                  Which service are you interested in? <span className="text-red-500" aria-hidden="true">*</span>
                 </legend>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {SERVICES.map((s) => (
@@ -158,7 +158,7 @@ export function ApplyPageForm() {
               <fieldset>
                 <legend className="block text-sm font-bold text-brand-dark mb-3">
                   {form.service === 'treasury' ? 'Investment amount' : 'Loan amount needed'}{' '}
-                 
+                  <span className="text-red-500" aria-hidden="true">*</span>
                 </legend>
                 <div className="flex flex-wrap gap-2">
                   {AMOUNTS.map((a) => (
@@ -183,7 +183,7 @@ export function ApplyPageForm() {
                 type="button"
                 disabled={!form.service || !form.amount}
                 onClick={() => setStep(2)}
-                className="w-full py-4 rounded-full bg-brand-yellow text-brand-dark font-bold text-base hover:bg-brand-yellow/90 transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+                className="w-full py-3 rounded-full bg-brand-yellow text-brand-dark font-bold text-sm hover:bg-brand-yellow/90 transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
               >
                 Continue
               </button>
@@ -208,7 +208,7 @@ export function ApplyPageForm() {
               <div className="grid sm:grid-cols-2 gap-5">
                 <div className="sm:col-span-2">
                   <label htmlFor="fullName" className="block text-sm font-bold text-brand-dark mb-2">
-                    Full name
+                    Full name <span className="text-red-500" aria-hidden="true">*</span>
                   </label>
                   <input
                     id="fullName"
@@ -224,7 +224,7 @@ export function ApplyPageForm() {
 
                 <div>
                   <label htmlFor="phone" className="block text-sm font-bold text-brand-dark mb-2">
-                    Phone number
+                    Phone number <span className="text-red-500" aria-hidden="true">*</span>
                   </label>
                   <input
                     id="phone"
@@ -240,7 +240,7 @@ export function ApplyPageForm() {
 
                 <div>
                   <label htmlFor="email" className="block text-sm font-bold text-brand-dark mb-2">
-                    Email address
+                    Email address <span className="text-red-500" aria-hidden="true">*</span>
                   </label>
                   <input
                     id="email"
@@ -257,7 +257,7 @@ export function ApplyPageForm() {
                 {isBusiness && (
                   <div className="sm:col-span-2">
                     <label htmlFor="businessName" className="block text-sm font-bold text-brand-dark mb-2">
-                      Business name
+                      Business name <span className="text-red-500" aria-hidden="true">*</span>
                     </label>
                     <input
                       id="businessName"
@@ -291,13 +291,13 @@ export function ApplyPageForm() {
                 <button
                   type="button"
                   onClick={() => setStep(1)}
-                  className="px-6 py-4 rounded-full border border-gray-300 text-brand-dark font-medium hover:bg-gray-50 transition-colors"
+                  className="px-6 py-3 rounded-full border border-gray-300 text-brand-dark font-medium text-sm hover:bg-gray-50 transition-colors"
                 >
                   Back
                 </button>
                 <button
                   type="submit"
-                  className="flex-1 py-4 rounded-full bg-brand-yellow text-brand-dark font-bold text-base hover:bg-brand-yellow/90 transition-colors"
+                  className="flex-1 py-3 rounded-full bg-brand-yellow text-brand-dark font-bold text-sm hover:bg-brand-yellow/90 transition-colors"
                 >
                   Submit Application
                 </button>
