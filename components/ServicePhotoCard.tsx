@@ -41,7 +41,7 @@ export function ServicePhotoCard({
       {showCard && card && (
         <div className="relative z-[2] w-full max-w-[460px] pt-16 px-3 pb-6 sm:pr-6 sm:pb-6">
           <div className="rounded-[2.5rem] pt-4 px-3 pb-5 flex flex-col bg-brand-yellow text-left">
-            <div className="bg-white/80 rounded-2xl px-5 py-3 flex items-center justify-between mb-6">
+            <div className="bg-white/80 rounded-2xl px-5 py-3 flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-0 sm:mb-6">
               <span className="text-lg font-semibold text-brand-dark">{card.termLabel}</span>
               <div className="flex items-center gap-1">
                 {card.terms.map((m) => (
@@ -49,7 +49,7 @@ export function ServicePhotoCard({
                 ))}
               </div>
             </div>
-            <div className="grid grid-cols-2 gap-2">
+            <div className="hidden sm:grid grid-cols-2 gap-2">
               {card.tags.map((tag) => (
                 <span
                   key={tag.label}

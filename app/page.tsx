@@ -24,7 +24,7 @@ const extraFaqs = [
   },
   {
     question: 'How long does approval take?',
-    answer: 'You get a decision within 48 hours, and funds follow soon after your documents are verified.',
+    answer: 'You get a decision within 24 hours, and funds follow soon after your documents are verified.',
   },
   {
     question: 'What are your fixed deposit options?',
@@ -160,7 +160,7 @@ export default function Home() {
               {
                 icon: StopwatchIllustration,
                 title: 'Fast decisions',
-                description: 'Get your decision within 48 hours and funds soon after verification.',
+                description: 'Get your decision within 24 hours and funds soon after verification.',
               },
             ].map((item, i) => (
                 <div
@@ -190,7 +190,7 @@ export default function Home() {
             <div className="inline-flex items-center px-4 py-1.5 rounded-full border border-black text-sm font-medium tracking-wide text-black uppercase mb-6">
               Our Services
             </div>
-            <h2 className="text-5xl sm:text-6xl lg:text-[5rem] font-heading font-extrabold tracking-tight leading-[1.04] text-brand-dark max-w-full mx-auto">
+            <h2 className="text-5xl sm:text-6xl lg:text-6xl font-heading font-extrabold tracking-tight leading-[1.04] text-brand-dark max-w-full mx-auto">
               Introducing SwiftBanq Loans
             </h2>
           </div>
@@ -201,7 +201,7 @@ export default function Home() {
       {[
         {
           title: 'Personal / SME loans tailored to your needs',
-          description: 'We offer tailored loans for personal needs and small business growth. Get the funds you need quickly and easily.',
+          description: 'We offer tailored loans for personal needs and for SMEs to purchase the assets their business needs. Get the funds you need quickly and easily.',
           image: '/images/svc-sme-2.jpg',
           imageAlt: 'Women entrepreneurs working together on a laptop | SwiftBanq personal and SME loans',
           termLabel: 'Repayment',
@@ -211,8 +211,8 @@ export default function Home() {
             { label: 'Personal Loans', active: true },
             { label: 'School Fees Loans', icon: 'school' },
             { label: 'Salary Advance', icon: 'salary' },
-            { label: 'Working Capital', icon: 'capital' },
-            { label: 'Payroll Support', icon: 'payroll' },
+            { label: 'Business Assets', icon: 'capital' },
+            { label: 'Equipment Purchase', icon: 'equipment' },
           ],
           highlights: ['Quick disbursement', 'Competitive rates'],
           href: '/products/sme-loans',
@@ -247,7 +247,7 @@ export default function Home() {
             { label: 'Bridge Finance', icon: 'bridge' },
             { label: 'Project Execution', icon: 'project' },
           ],
-          highlights: ['48-hour evaluation', 'Flexible repayment'],
+          highlights: ['24-hour evaluation', 'Flexible repayment'],
           href: '/products/lpo-financing',
         },
         {
@@ -260,7 +260,7 @@ export default function Home() {
           terms: [12, 24, 36],
           activeTerm: 24,
           tags: [
-            { label: 'Leases', active: true },
+            { label: 'Machinery', active: true },
             { label: 'Vehicle Acquisition', icon: 'vehicle' },
             { label: 'Equipment Acquisition', icon: 'equipment' },
             { label: 'Medical Equipment', icon: 'medical' },
@@ -270,7 +270,7 @@ export default function Home() {
         },
         {
           title: 'Invoice & Receivables discounting',
-          description: 'Turn your unpaid invoices into immediate cash to maintain healthy working capital.',
+          description: 'Turn your unpaid invoices into immediate cash to keep your business running smoothly.',
           image: '/images/svc-invoice-2.jpg',
           imageAlt: 'Reviewing invoices with a laptop and calculator | SwiftBanq invoice and receivables discounting',
           termLabel: 'Short term',
@@ -305,7 +305,7 @@ export default function Home() {
             <div className="relative isolate">
             {/* Slack card peeking out from behind, visible only along the top edge */}
             <div className="absolute -top-4 inset-x-8 h-full -z-10 rounded-[3rem] border border-gray-300 bg-white" aria-hidden="true" />
-            <div className={`flex flex-col-reverse ${idx % 2 === 1 ? 'lg:flex-row-reverse' : 'lg:flex-row'} items-stretch gap-14 lg:gap-24 rounded-[3rem] border border-gray-300 bg-white p-4 sm:p-6 lg:p-8`}>
+            <div className={`flex flex-col-reverse ${idx % 2 === 1 ? 'lg:flex-row-reverse' : 'lg:flex-row'} items-stretch gap-14 lg:gap-24 rounded-[3rem] border border-gray-300 bg-white p-4 pt-10 sm:p-6 lg:p-8`}>
 
               {/* UI Card mockup */}
               <div className="w-full lg:w-1/2 flex flex-col items-end justify-end relative rounded-[2.5rem] overflow-hidden min-h-[520px] lg:min-h-[680px]">
@@ -313,7 +313,7 @@ export default function Home() {
                 <div className="relative z-[2] w-full max-w-[460px] pt-16 px-3 pb-6">
                   <div className="rounded-[2.5rem] pt-4 px-3 pb-5 flex flex-col bg-brand-yellow">
                     {/* Loan term */}
-                    <div className="bg-white/80 rounded-2xl px-5 py-3 flex items-center justify-between mb-6">
+                    <div className="bg-white/80 rounded-2xl px-5 py-3 flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-0 sm:mb-6">
                       <span className="text-lg font-semibold text-brand-dark">{service.termLabel}</span>
                       <div className="flex items-center gap-1">
                         {service.terms.map((m) => (
@@ -323,7 +323,7 @@ export default function Home() {
                     </div>
 
                     {/* Tags */}
-                    <div className="grid grid-cols-2 gap-2">
+                    <div className="hidden sm:grid grid-cols-2 gap-2">
                       {service.tags.map((tag) => (
                         <span key={tag.label} className={`flex items-center gap-2 px-4 py-3 rounded-full text-base font-semibold leading-tight border transition-colors ${tag.active ? 'bg-white border-gray-800 text-brand-dark' : 'bg-white border-gray-200 text-gray-500'}`}>
                           {tag.active && <svg className="w-4 h-4 shrink-0 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7" /></svg>}
@@ -341,7 +341,7 @@ export default function Home() {
                 <h3 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold tracking-tight leading-[1.1] text-brand-dark mb-6">
                   {service.title}
                 </h3>
-                <p className="text-xl sm:text-2xl lg:text-3xl text-gray-600 mb-8 leading-snug font-medium">
+                <p className="text-lg sm:text-xl lg:text-2xl text-gray-600 mb-8 leading-snug font-medium">
                   {service.description}
                 </p>
                 <div className="flex flex-wrap items-center gap-x-6 gap-y-3 mb-10">

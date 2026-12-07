@@ -13,10 +13,10 @@ export const guidesData: Guide[] = [
   {
     slug: 'secure-sme-financing-nigeria',
     title: 'How to Secure SME Financing in Nigeria',
-    excerpt: 'A step-by-step guide to understanding working capital, LPO financing, and getting the funds your business needs to grow.',
+    excerpt: 'A step-by-step guide to LPO financing, invoice discounting, asset purchase loans, and getting the funds your business needs to grow.',
     content: `
 ## The Importance of SME Financing
-Small and Medium Enterprises (SMEs) are the lifeblood of the Nigerian economy. However, accessing capital remains one of the biggest challenges for business owners. Whether you need to execute a new contract, purchase inventory, or manage cash flow, having the right financial partner is crucial.
+Small and Medium Enterprises (SMEs) are the lifeblood of the Nigerian economy. However, accessing capital remains one of the biggest challenges for business owners. Whether you need to execute a new contract, purchase equipment and other business assets, or manage cash flow, having the right financial partner is crucial.
 
 ### Types of SME Financing Available
 
@@ -26,8 +26,8 @@ If you have secured a Local Purchase Order (LPO) from a reputable organization b
 #### 2. Invoice Discounting
 Waiting 30 to 90 days for an invoice to be paid can cripple your cash flow. Invoice discounting allows you to access immediate cash by selling your unpaid invoices at a small discount.
 
-#### 3. Working Capital Loans
-These are short-term loans designed to cover everyday operational expenses like payroll, rent, and inventory purchases.
+#### 3. Asset Purchase Loans
+These are loans that let your business buy the equipment, machinery, vehicles and other assets it needs to grow, and repay over time.
 
 ### How to Prepare for an Application
 To increase your chances of approval, ensure you have:
@@ -46,7 +46,7 @@ At SwiftBanq, we've simplified this process. Our SME financing options are desig
   {
     slug: 'ultimate-guide-asset-equipment-financing',
     title: 'The Ultimate Guide to Asset & Equipment Financing',
-    excerpt: 'Learn how to acquire vehicles, machinery, and IT infrastructure without draining your working capital.',
+    excerpt: 'Learn how to acquire vehicles, machinery, and IT infrastructure without draining your cash reserves.',
     content: `
 ## Why Finance Equipment Instead of Buying Outright?
 For many businesses, acquiring new equipment is a major expense that can deplete cash reserves. Asset financing allows you to spread the cost of the asset over its useful life, freeing up capital for other investments.
@@ -57,7 +57,7 @@ For many businesses, acquiring new equipment is a major expense that can deplete
 - **Industrial Machinery:** Manufacturing equipment, generators, and specialized tools.
 
 ### Benefits of Asset Financing
-1. **Preserve Cash Flow:** Keep your working capital intact for emergencies and daily operations.
+1. **Preserve Cash Flow:** Keep your cash intact for emergencies and daily operations.
 2. **Tax Advantages:** Lease payments can often be deducted as business expenses.
 3. **Stay Updated:** Easily upgrade to the latest technology without being stuck with obsolete equipment.
 

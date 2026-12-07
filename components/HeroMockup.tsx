@@ -160,7 +160,7 @@ function BusinessLoanScreen() {
           <Briefcase className="w-6 h-6 text-brand-dark" />
         </div>
         <div>
-          <div className="text-sm font-bold text-gray-900 mb-1">Fast Approval: <span className="text-brand-dark">48 hrs</span></div>
+          <div className="text-sm font-bold text-gray-900 mb-1">Fast Approval: <span className="text-brand-dark">24 hrs</span></div>
           <p className="text-xs text-gray-500 leading-relaxed font-medium">
             Dedicated relationship manager assigned.
           </p>

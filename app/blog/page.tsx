@@ -7,12 +7,12 @@ export const metadata: Metadata = {
   title: 'Guides & Resources',
   description: 'Expert guides on securing SME financing, asset loans, and digital lending in Nigeria.',
   alternates: {
-    canonical: 'https://swiftbanq.com/guides',
+    canonical: 'https://swiftbanq.com/blog',
   },
   openGraph: {
     title: 'Guides & Resources | SwiftBanq Credit Solutions',
     description: 'Expert guides on securing SME financing, asset loans, and digital lending in Nigeria.',
-    url: 'https://swiftbanq.com/guides',
+    url: 'https://swiftbanq.com/blog',
     images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'SwiftBanq Credit Solutions guides and resources' }],
   },
   twitter: {

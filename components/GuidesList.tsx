@@ -39,7 +39,6 @@ export function GuidesList() {
                   alt={guide.title} 
                   fill 
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
-                  unoptimized
                 />
                 <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-bold text-brand-dark">
                   {guide.category}

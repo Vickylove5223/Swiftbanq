@@ -7,13 +7,13 @@ import { ArrowLeft, ArrowRight } from 'lucide-react';
 const people: { image: string; pos?: string; title: string; description: string; product: string }[] = [
   { image: '/images/serve-salary.jpg', title: 'Salary earners', description: 'Quick personal loans for emergencies and plans, disbursed fast.', product: 'Digital lending' },
   { image: '/images/serve-contractor-2.jpg', pos: '50% 25%', title: 'Contractors', description: 'Fund mobilisation, materials and payroll while you wait on contract payments.', product: 'Contract financing' },
-  { image: '/images/serve-sme.jpg', title: 'SME owners', description: 'Working capital to restock, expand and keep your business moving.', product: 'SME loans' },
+  { image: '/images/serve-sme.jpg', title: 'SME owners', description: 'Finance the equipment, stock and assets your business needs to grow.', product: 'SME loans' },
   { image: '/images/serve-freelancer.jpg', title: 'Freelancers', description: 'Smooth out irregular income and invest in the tools that grow your work.', product: 'Digital lending' },
-  { image: '/images/serve-hospital.jpg', title: 'Hospitals and clinics', description: 'Buy medical equipment and cover running costs without draining cash.', product: 'Equipment financing' },
-  { image: '/images/serve-plumber.jpg', title: 'Plumbers and artisans', description: 'Get tools, a vehicle or materials in hand and pay over time.', product: 'Asset financing' },
-  { image: '/images/serve-transporter-2.jpg', pos: '50% 60%', title: 'Transporters', description: 'Finance trucks, vans and bikes with payments matched to your revenue.', product: 'Asset financing' },
-  { image: '/images/serve-school.jpg', title: 'Schools', description: 'Cover term fees, facilities and teaching resources with flexible repayment.', product: 'SME loans' },
-  { image: '/images/serve-farmer.jpg', title: 'Farmers and agribusiness', description: 'Inputs, equipment and seasonal cash flow, funded when you need it.', product: 'SME loans' },
+  { image: '/images/serve-hospital.jpg', title: 'Hospitals and clinics', description: 'Get a loan to purchase medical equipment and the assets your clinic needs.', product: 'Equipment financing' },
+  { image: '/images/serve-plumber.jpg', title: 'Plumbers and artisans', description: 'Get a loan to purchase tools, equipment or a vehicle, and pay over time.', product: 'Asset financing' },
+  { image: '/images/asset-finance-car.jpg', pos: '50% 30%', title: 'Car-Backed Loans', description: 'Get a quick personal loan to keep your vehicle on the road, with flexible repayment.', product: 'Personal loan' },
+  { image: '/images/serve-school.jpg', title: 'Schools', description: 'Get a loan to purchase school buses, furniture, equipment and teaching resources.', product: 'SME loans' },
+  { image: '/images/serve-farmer.jpg', title: 'Farmers and agribusiness', description: 'Get a loan to purchase tractors, machinery and equipment for your farm.', product: 'SME loans' },
   { image: '/images/serve-investor.jpg', title: 'Investors', description: 'Put idle funds to work in fixed deposits with competitive returns.', product: 'Investments' },
 ];
 

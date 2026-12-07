@@ -7,7 +7,7 @@ import { ApplyModal } from '@/components/ApplyModal';
 const cards = [
   {
     title: 'LPO Finance',
-    description: 'Execute government and supply contracts without draining your working capital reserves.',
+    description: 'Execute government and supply contracts without draining your cash reserves.',
     image: '/images/asset-card.jpg',
     alt: 'SwiftBanq LPO Finance for SMEs in Nigeria',
     tags: ['LPO', 'Supply', 'Contracts'],
@@ -62,7 +62,6 @@ export function SmeServiceCards() {
                 alt={card.alt}
                 fill
                 className="object-cover"
-                unoptimized
                 referrerPolicy="no-referrer"
               />
               <div className="absolute bottom-3 left-3 flex gap-2">

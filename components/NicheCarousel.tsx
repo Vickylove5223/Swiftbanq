@@ -20,7 +20,7 @@ const SLIDES: Slide[] = [
   },
   {
     niche: 'SMEs',
-    line: 'Working capital that keeps day-to-day operations moving.',
+    line: 'Loans to purchase the assets your business needs to grow.',
     src: '/image-01.jpg',
     alt: 'Small business owner reviewing documents at her desk',
   },

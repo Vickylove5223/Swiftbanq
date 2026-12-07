@@ -10,7 +10,7 @@ import { ApplyModal } from '@/components/ApplyModal';
 import { services } from '@/lib/services';
 
 const serviceMeta: Record<string, { label: string; blurb: string }> = {
-  'sme-loans': { label: 'Personal & SME Loans', blurb: 'Flexible capital for people and businesses' },
+  'sme-loans': { label: 'Personal & SME Loans', blurb: 'Personal loans, and loans for SMEs to buy assets' },
   'lpo-financing': { label: 'LPO Financing', blurb: 'Fund purchase orders and deliver on time' },
   'asset-financing': { label: 'Asset Financing', blurb: 'Vehicles, equipment and machinery' },
   'invoice-discounting': { label: 'Invoice Discounting', blurb: 'Turn unpaid invoices into cash' },

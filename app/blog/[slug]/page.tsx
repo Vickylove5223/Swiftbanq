@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import { guidesData } from '@/lib/guidesData';
 import { CopyLinkButton } from '@/components/CopyLinkButton';
 import { Mail } from 'lucide-react';
@@ -101,8 +102,23 @@ export default async function GuidePostPage({ params }: { params: Promise<{ slug
     .sort((a, b) => (a.category === guide.category ? -1 : 1) - (b.category === guide.category ? -1 : 1))
     .slice(0, 3);
 
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: guide.title,
+    description: guide.excerpt,
+    image: guide.coverImage.startsWith('http') ? guide.coverImage : `${SITE}${guide.coverImage}`,
+    datePublished: guide.date,
+    dateModified: guide.date,
+    mainEntityOfPage: url,
+    author: { '@type': 'Person', name: 'Ifeoluwa Ajetomobi', jobTitle: 'Product Expert' },
+    publisher: { '@id': 'https://swiftbanq.com/#organization' },
+  };
+
   return (
     <article className="w-full bg-white pb-24">
+      <BreadcrumbSchema items={[{ name: 'Home', url: '/' }, { name: 'Guides', url: '/blog' }, { name: guide.title }]} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       {/* Hero */}
       <section className="bg-white pb-3 sm:pb-4">
         <div className="max-w-[1600px] mx-auto px-3 sm:px-4 lg:px-5">
@@ -147,7 +163,7 @@ export default async function GuidePostPage({ params }: { params: Promise<{ slug
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Cover */}
         <div className="relative h-[280px] sm:h-[420px] lg:h-[560px] w-full rounded-[2rem] overflow-hidden mt-6 sm:mt-8">
-          <Image src={guide.coverImage} alt={guide.title} fill priority className="object-cover" unoptimized />
+          <Image src={guide.coverImage} alt={guide.title} fill priority sizes="(min-width: 1024px) 1100px, 100vw" className="object-cover" />
         </div>
 
         {/* Body: contents + article */}
@@ -242,7 +258,7 @@ export default async function GuidePostPage({ params }: { params: Promise<{ slug
                       </div>
                     </div>
                     <div className="relative h-60 w-full overflow-hidden">
-                      <Image src={r.coverImage} alt={r.title} fill className="object-cover group-hover:scale-105 transition-transform duration-500" unoptimized />
+                      <Image src={r.coverImage} alt={r.title} fill sizes="(min-width: 1024px) 400px, 100vw" className="object-cover group-hover:scale-105 transition-transform duration-500" />
                       <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-bold text-brand-dark">{r.category}</div>
                     </div>
                   </div>

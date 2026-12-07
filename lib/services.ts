@@ -43,20 +43,20 @@ export const services: ServiceData[] = [
       { title: 'Personal Loans', description: 'Quick access to personal funds for emergencies, education, and lifestyle needs.' },
       { title: 'School Fees Loans', description: 'Never miss a school term, get funds to cover tuition and education expenses fast.' },
       { title: 'Salary Advance', description: 'Access a portion of your next paycheck before payday to handle urgent needs.' },
-      { title: 'Working Capital', description: 'Keep your business running smoothly with flexible short-term working capital.' },
-      { title: 'Payroll Support', description: 'Ensure you never miss payroll, we fund your staff salaries when cash flow is tight.' },
+      { title: 'Business Assets', description: 'Buy the equipment, stock and assets your business needs, and repay over time.' },
+      { title: 'Equipment Purchase', description: 'Get a loan to buy the machinery and equipment your business operation needs.' },
       { title: 'Emergency Loans', description: 'Fast funds for unexpected costs such as medical bills or urgent repairs, when you cannot wait.' },
     ],
     heroTitle: 'Get Fast Personal & SME Loans',
-    heroSubtitle: 'With SwiftBanq, you can access immediate flexible capital, so you can meet personal needs or keep your business moving quickly while you wait.',
+    heroSubtitle: 'Get fast loans for personal needs or to buy your business assets.',
     heroImage: '/swiftbanq-office-4.jpg',
     heroMockLabel: 'Repayment',
     heroMockTags: [
       { label: 'Personal Loans', active: true },
       { label: 'School Fees Loans', icon: '🎓' },
       { label: 'Salary Advance', icon: '💸' },
-      { label: 'Working Capital', icon: '💼' },
-      { label: 'Payroll Support', icon: '👥' },
+      { label: 'Business Assets', icon: '💼' },
+      { label: 'Equipment Purchase', icon: '🛠️' },
     ],
     title: 'SwiftBanq Personal/SME Loans, unlock flexible capital, fast.',
     howItWorksTitle: 'Our Personal & SME Loan Process',
@@ -74,8 +74,8 @@ export const services: ServiceData[] = [
       },
       {
         icon: Clock,
-        title: '48 hour turnaround time',
-        description: 'Get your loan decision within 48 hours. Focus on your goals while we fund your needs in record time.',
+        title: '24 hour turnaround time',
+        description: 'Get your loan decision within 24 hours. Focus on your goals while we fund your needs in record time.',
       }
     ],
     howItWorks: [
@@ -98,7 +98,7 @@ export const services: ServiceData[] = [
     ],
     testimonials: [
       {
-        quote: 'SwiftBanq made it so easy to get capital when my business needed it most. The process was straightforward, fast, and completely stress-free.',
+        quote: 'SwiftBanq made it so easy to buy the equipment my business needed. The process was straightforward, fast, and completely stress-free.',
         author: 'Adeoye (R) Johnson',
         role: 'CEO, Ade Ventures'
       },
@@ -108,15 +108,15 @@ export const services: ServiceData[] = [
         role: 'Civil Servant'
       },
       {
-        quote: 'The working capital loan helped us stock up for the holiday season. The rates were fair and the team was incredibly helpful.',
+        quote: 'The loan helped us buy new shelving and a cold-storage unit for the store. The rates were fair and the team was incredibly helpful.',
         author: 'Ibrahim Musa',
         role: 'Retail Store Owner'
       }
     ],
     faqs: [
-      { question: 'Who can apply for Personal/SME Loans?', answer: 'Both individuals with verified income and registered small/medium enterprises in Nigeria can apply.' },
+      { question: 'Who can apply for Personal/SME Loans?', answer: 'Individuals with verified income can apply for personal loans. Registered small and medium enterprises can apply for loans to purchase the assets and equipment their business operation needs.' },
       { question: 'Do I need to provide collateral?', answer: 'It depends on the loan amount and type. Many of our smaller personal and SME loans are unsecured.' },
-      { question: 'How quickly can I get funded?', answer: 'Once all documents are verified, disbursements typically happen within 48 hours.' },
+      { question: 'How quickly can I get funded?', answer: 'Once all documents are verified, disbursements typically happen within 24 hours.' },
       { question: 'What is the maximum amount I can borrow?', answer: 'Loan limits vary based on your income or business revenue and credit assessment.' },
       { question: 'Are there hidden charges?', answer: 'No. All fees and interest rates are transparently communicated before you accept the loan.' }
     ]
@@ -133,7 +133,7 @@ export const services: ServiceData[] = [
       { title: 'Bridge Finance', description: 'Short-term funding that keeps operations running while you wait for payment to land.' },
     ],
     heroTitle: 'Execute Contracts with LPO Financing',
-    heroSubtitle: 'Never lose a supply contract because of cash flow. We provide the capital you need to execute Local Purchase Orders smoothly.',
+    heroSubtitle: 'Fund Local Purchase Orders fast, so you never lose a supply contract.',
     heroImage: 'https://img.magnific.com/free-photo/warehouse-manager-reading-report-tablet-about-successful-delivery-distribution-warehouse-logistics-center_342744-1554.jpg?t=st=1782722892~exp=1782726492~hmac=f7128d59f1973d532399c6b569d71bb5096d49bcbacb84dbd071f6bfec836e51&w=2000',
     heroMockLabel: 'Repayment',
     heroMockTags: [
@@ -158,8 +158,8 @@ export const services: ServiceData[] = [
       },
       {
         icon: Clock,
-        title: '48 hour turnaround time',
-        description: 'Get your financing decision within 48 hours. Focus on executing the contract while we fund your needs.',
+        title: '24 hour turnaround time',
+        description: 'Get your financing decision within 24 hours. Focus on executing the contract while we fund your needs.',
       }
     ],
     howItWorks: [
@@ -201,7 +201,7 @@ export const services: ServiceData[] = [
       { question: 'What types of contracts do you finance?', answer: 'We finance LPOs from reputable FMCGs, Telecoms, Oil & Gas companies, and government parastatals.' },
       { question: 'Do you fund the full contract value?', answer: 'We typically fund up to 70% of the contract value or the total cost of supplies, whichever is applicable.' },
       { question: 'Who pays the supplier?', answer: 'We make payments directly to the verified supplier or manufacturer to ensure funds are utilized for the contract.' },
-      { question: 'How quickly can I get funded?', answer: 'Upon verification of the LPO, funding is usually processed within 48 hours.' },
+      { question: 'How quickly can I get funded?', answer: 'Upon verification of the LPO, funding is usually processed within 24 hours.' },
       { question: 'Are there hidden charges?', answer: 'No, all setup fees and interest rates are clearly stated upfront.' }
     ]
   },
@@ -209,7 +209,7 @@ export const services: ServiceData[] = [
     id: 'asset-financing',
     slug: 'asset-financing',
     subServices: [
-      { title: 'Leases', description: 'Finance assets through structured lease agreements with flexible buyout options at end of term.' },
+      { title: 'Machinery', description: 'Buy the machines your business operation needs and pay over time with flexible monthly repayments.' },
       { title: 'Vehicle Acquisition', description: 'Acquire cars, delivery vans, or trucks for personal or business use with easy monthly payments.' },
       { title: 'Equipment Acquisition', description: 'Procure office equipment, industrial machinery, and IT infrastructure without upfront capital.' },
       { title: 'Building Acquisition', description: 'Finance the acquisition of commercial or business premises to establish or expand your operations.' },
@@ -217,11 +217,11 @@ export const services: ServiceData[] = [
       { title: 'Industrial Machinery', description: 'Fund heavy-duty machinery and plant to raise your production capacity.' },
     ],
     heroTitle: 'Acquire Assets without the Heavy Burden',
-    heroSubtitle: 'From vehicles to specialized equipment, get what your business needs today and pay comfortably over time.',
+    heroSubtitle: 'Get the vehicles and equipment your business needs, and pay over time.',
     heroImage: '/images/asset-finance-car.jpg',
     heroMockLabel: 'Business Term',
     heroMockTags: [
-      { label: 'Leases', active: true },
+      { label: 'Machinery', active: true },
       { label: 'Vehicle Acquisition', icon: '🚗' },
       { label: 'Equipment Acquisition', icon: '⚙️' },
       { label: 'Industrial Machinery', icon: '🏭' },
@@ -241,8 +241,8 @@ export const services: ServiceData[] = [
       },
       {
         icon: Clock,
-        title: '48 hour turnaround time',
-        description: 'Get your financing decision within 48 hours. Focus on operations while we procure your needs.',
+        title: '24 hour turnaround time',
+        description: 'Get your financing decision within 24 hours. Focus on operations while we procure your needs.',
       }
     ],
     howItWorks: [
@@ -270,7 +270,7 @@ export const services: ServiceData[] = [
         role: 'Logistics Manager'
       },
       {
-        quote: 'We needed specialized medical equipment. SwiftBanq made it possible without draining our working capital.',
+        quote: 'We needed specialized medical equipment. SwiftBanq made it possible without draining our cash reserves.',
         author: 'Dr. Fatima Umar',
         role: 'Clinic Director'
       },
@@ -284,7 +284,7 @@ export const services: ServiceData[] = [
       { question: 'What kind of assets can I finance?', answer: 'We finance vehicles, office equipment, industrial machinery, and specialized medical/IT equipment.' },
       { question: 'Do I need to make a down payment?', answer: 'Yes, a minimum equity contribution (typically 20% to 30%) is required depending on the asset.' },
       { question: 'Who owns the asset during repayment?', answer: 'The asset remains in SwiftBanq\'s name as security until the final installment is paid, after which ownership is transferred to you.' },
-      { question: 'How quickly can I get funded?', answer: 'Once equity is paid and documents verified, we proceed with procurement within 48 hours.' },
+      { question: 'How quickly can I get funded?', answer: 'Once equity is paid and documents verified, we proceed with procurement within 24 hours.' },
       { question: 'Are there hidden charges?', answer: 'No. The total cost of the lease, including insurance and tracking (if applicable), is communicated upfront.' }
     ]
   },
@@ -293,11 +293,11 @@ export const services: ServiceData[] = [
     slug: 'invoice-discounting',
     subServices: [
       { title: 'Invoice Discounting', description: 'Get up to 70% of your verified invoice value upfront while your client\'s payment is still pending.' },
-      { title: 'Receivables Discounting', description: 'Convert your outstanding receivables into immediate working capital to keep operations running.' },
+      { title: 'Receivables Discounting', description: 'Convert your outstanding receivables into immediate cash to keep operations running.' },
       { title: 'Government Parastatal Invoices', description: 'Unlock cash tied up in invoices owed by government agencies and parastatals.' },
     ],
     heroTitle: 'Get Discounts on Unpaid Invoices',
-    heroSubtitle: 'With SwiftBanq Invoice Discounting, you can get immediate access to up to 70% of your unpaid invoices, so you can keep your operations moving quickly while you wait.',
+    heroSubtitle: 'Get up to 70% of your unpaid invoices paid out immediately.',
     heroImage: 'https://img.magnific.com/free-photo/young-black-race-man-with-blueprint-stading-near-glass-building_1157-50906.jpg?t=st=1782723001~exp=1782726601~hmac=6f790a9dfc7ffa0322910a10e475bec41adea815d27a9dc8c8dd35ab3ad07892&w=2000',
     heroMockLabel: 'Short term',
     heroMockTags: [
@@ -322,8 +322,8 @@ export const services: ServiceData[] = [
       },
       {
         icon: Clock,
-        title: '48 hour turnaround time',
-        description: 'Get your invoice discounted within 48 hours. Focus on your next contract while we fund your needs.',
+        title: '24 hour turnaround time',
+        description: 'Get your invoice discounted within 24 hours. Focus on your next contract while we fund your needs.',
       }
     ],
     howItWorks: [
@@ -333,7 +333,7 @@ export const services: ServiceData[] = [
       },
       {
         title: 'Get your invoice value',
-        description: 'Get up to 70% of the invoice value within 48 hours. Once we have verified the invoice, the majority of the funds goes to your business account.'
+        description: 'Get up to 70% of the invoice value within 24 hours. Once we have verified the invoice, the majority of the funds goes to your business account.'
       },
       {
         title: 'Client pays later',
@@ -346,7 +346,7 @@ export const services: ServiceData[] = [
     ],
     testimonials: [
       {
-        quote: 'SwiftBanq is a game changer! They discounted my invoice within 48 hours and I met my payroll obligations without stress.',
+        quote: 'SwiftBanq is a game changer! They discounted my invoice within 24 hours and I met my payroll obligations without stress.',
         author: 'Adeoye (R) Johnson',
         role: 'CEO, Tech Solutions'
       },
@@ -365,7 +365,7 @@ export const services: ServiceData[] = [
       { question: 'Who can use Invoice Discounting?', answer: 'Registered businesses that supply goods or services to reputable corporate organizations or government bodies on credit terms.' },
       { question: 'Do I need to be an existing customer?', answer: 'No, but you will need to open an account and undergo a basic KYC verification process.' },
       { question: 'What percentage of my invoice will I get?', answer: 'We typically discount up to 70% of the verified invoice value.' },
-      { question: 'How quickly can I get funded?', answer: 'Upon successful verification of the invoice with the issuer, funding is processed within 48 hours.' },
+      { question: 'How quickly can I get funded?', answer: 'Upon successful verification of the invoice with the issuer, funding is processed within 24 hours.' },
       { question: 'Are there setup fees or hidden charges?', answer: 'No. We charge a transparent discount fee based on the tenure of the invoice.' }
     ]
   },
@@ -377,8 +377,8 @@ export const services: ServiceData[] = [
       { title: 'Target Savings', description: 'Structured plans to help you save towards specific goals.' },
       { title: 'Corporate Treasury', description: 'Portfolio management and treasury solutions for businesses.' }
     ],
-    heroTitle: 'Start investing with as little as ₦100,000',
-    heroSubtitle: 'Earn 12%–20% interest per annum when you invest with us at SwiftBanq.',
+    heroTitle: 'Start investing with as little as ₦10,000',
+    heroSubtitle: 'Earn 8%–20% interest per annum when you invest with us at SwiftBanq.',
     heroImage: '/images/home-business-men.jpg',
     title: 'SwiftBanq Investments, secure your financial future today.',
     howItWorksTitle: 'Our Investment Process',
@@ -436,7 +436,7 @@ export const services: ServiceData[] = [
       }
     ],
     faqs: [
-      { question: 'What is the minimum amount I can invest?', answer: 'You can start investing with as little as ₦100,000.' },
+      { question: 'What is the minimum amount I can invest?', answer: 'You can start investing with as little as ₦10,000.' },
       { question: 'Are my investments safe?', answer: 'All investments carry some level of risk. Review the terms, tenure and expected returns of each plan carefully, and speak with our team if you have any questions before you invest.' },
       { question: 'Can I withdraw my money at any time?', answer: 'Withdrawal terms depend on the specific investment plan you choose. Some plans offer flexible withdrawals, while others have fixed tenures.' },
       { question: 'What kind of returns can I expect?', answer: 'Returns vary by plan, but we offer competitive rates up to 20% per annum on our premium investment options.' },
@@ -462,8 +462,8 @@ export const heroCards: Record<string, {
       { label: 'Personal Loans', active: true },
       { label: 'School Fees Loans', icon: 'school' },
       { label: 'Salary Advance', icon: 'salary' },
-      { label: 'Working Capital', icon: 'capital' },
-      { label: 'Payroll Support', icon: 'payroll' },
+      { label: 'Business Assets', icon: 'capital' },
+      { label: 'Equipment Purchase', icon: 'equipment' },
     ],
   },
   'lpo-financing': {
@@ -481,7 +481,7 @@ export const heroCards: Record<string, {
     imagePos: '50% 70%',
     termLabel: 'Business Term', terms: [12, 24, 36], activeTerm: 24,
     tags: [
-      { label: 'Leases', active: true },
+      { label: 'Machinery', active: true },
       { label: 'Vehicle Acquisition', icon: 'vehicle' },
       { label: 'Equipment Acquisition', icon: 'equipment' },
       { label: 'Medical Equipment', icon: 'medical' },
@@ -501,8 +501,8 @@ export const heroCards: Record<string, {
     tags: [
       { label: 'Fixed Returns', active: true },
       { label: 'Flexible Plans' },
-      { label: 'From ₦100,000' },
-      { label: '12%–20% p.a.' },
+      { label: 'From ₦10,000' },
+      { label: '8%–20% p.a.' },
     ],
   },
 };
@@ -530,7 +530,7 @@ export const serviceOverviews: Record<string, {
   },
   investments: {
     title: 'Grow your money with SwiftBanq',
-    intro: 'Start with as little as ₦100,000 and earn 12% to 20% per annum on a plan that suits your goals and your timeline.',
+    intro: 'Start with as little as ₦10,000 and earn 8% to 20% per annum on a plan that suits your goals and your timeline.',
   },
 };
 
@@ -544,8 +544,8 @@ export const serviceCalculators: Record<string, {
 }> = {
   'sme-loans': {
     eyebrow: 'Personal & SME loans',
-    title: 'Get the loan that fits you',
-    intro: 'Tell us how much you need and for how long. Apply online and get a decision within 48 hours.',
+    title: 'Get the loan that you need',
+    intro: 'Tell us how much you need and for how long. Apply online and get a decision within 24 hours.',
     points: ['Get an online decision', 'Know your rate before you commit', 'Minimal paperwork'],
     amountLabel: 'How much would you like to borrow?', durationLabel: 'How long for?',
     amount: { min: 100000, max: 20000000, step: 100000, start: 1000000 },
@@ -556,7 +556,7 @@ export const serviceCalculators: Record<string, {
     eyebrow: 'LPO financing',
     title: 'Fund your next supply order',
     intro: 'Share the size of your purchase order and how long you need the funds. We settle your vendors directly.',
-    points: ['Direct vendor settlement', '48-hour evaluation', 'Low interest rates'],
+    points: ['Direct vendor settlement', '24-hour evaluation', 'Low interest rates'],
     amountLabel: 'How much do you need to fulfil the order?', durationLabel: 'How long until you get paid?',
     amount: { min: 500000, max: 20000000, step: 100000, start: 5000000 },
     months: { min: 1, max: 12, start: 3 },
@@ -585,8 +585,8 @@ export const serviceCalculators: Record<string, {
   investments: {
     eyebrow: 'Investments',
     title: 'See how your money can grow',
-    intro: 'Choose how much you want to invest and for how long. Earn 12% to 20% per annum with SwiftBanq.',
-    points: ['Start from ₦100,000', 'Fixed, predictable returns', 'Flexible plans'],
+    intro: 'Choose how much you want to invest and for how long. Earn 8% to 20% per annum with SwiftBanq.',
+    points: ['Start from ₦10,000', 'Fixed, predictable returns', 'Flexible plans'],
     amountLabel: 'How much would you like to invest?', durationLabel: 'How long for?',
     amount: { min: 100000, max: 20000000, step: 100000, start: 1000000 },
     months: { min: 3, max: 24, start: 12 },

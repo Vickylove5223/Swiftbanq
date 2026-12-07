@@ -3,7 +3,7 @@ import { Check, Minus } from 'lucide-react';
 const comparisonRows = [
   {
     criteria: 'Approval turnaround',
-    swiftbanq: 'Decision within 48 hours',
+    swiftbanq: 'Decision within 24 hours',
     bank: 'Weeks of committee reviews',
     financeHouse: '3–7 business days',
   },

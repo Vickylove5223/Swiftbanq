@@ -8,7 +8,7 @@ const defaultSteps = [
     body: 'A credit analyst reviews your application, verifies your details and structures terms around your cash flow.',
   },
   {
-    title: 'Receive a decision in 48 hours',
+    title: 'Receive a decision in 24 hours',
     body: 'You get a clear yes or no with rates, tenure and repayment schedule explained upfront. No hidden charges.',
   },
   {

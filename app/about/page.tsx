@@ -150,7 +150,6 @@ export default function AboutPage() {
               src="/team.jpg"
               alt="SwiftBanq Credit Solutions team collaborating on Digital Lending"
               fill
-              unoptimized
               className="object-cover"
               referrerPolicy="no-referrer"
             />

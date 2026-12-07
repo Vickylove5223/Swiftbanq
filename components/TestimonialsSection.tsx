@@ -4,7 +4,7 @@ import { Check, Quote, Star } from 'lucide-react';
 const testimonials = [
   {
     title: 'Secured capital seamlessly',
-    quote: "SwiftBanq's SME Financing helped us secure the capital we needed to fulfill a major government contract without wiping out our cash flow.",
+    quote: "SwiftBanq's SME loan helped us buy the equipment our business operation needed, and we repay comfortably over time.",
     name: 'Chinedu K.',
     avatar: '/images/face-3.jpg',
     role: 'SME Financing Client',
@@ -79,6 +79,13 @@ export function TestimonialsSection({
                     &ldquo;{t.quote}&rdquo;
                   </blockquote>
 
+                  {/* Mobile: stars sit directly below the testimonial text */}
+                  <div className="flex sm:hidden items-center gap-0.5 -mt-4 mb-8" aria-label="5 out of 5 stars">
+                    {Array.from({ length: 5 }).map((_, k) => (
+                      <Star key={k} className="w-5 h-5 text-amber-500 fill-amber-500" aria-hidden="true" />
+                    ))}
+                  </div>
+
                   <figcaption className={`mt-auto flex items-center justify-between gap-4 border-t pt-6 ${theme.rule}`}>
                     <div className="flex items-center gap-4 min-w-0">
                       {(t as { avatar?: string }).avatar ? (
@@ -98,7 +105,7 @@ export function TestimonialsSection({
                         <p className={`text-base ${theme.role}`}>{t.role}</p>
                       </div>
                     </div>
-                    <div className="flex items-center gap-0.5 shrink-0" aria-label="5 out of 5 stars">
+                    <div className="hidden sm:flex items-center gap-0.5 shrink-0" aria-label="5 out of 5 stars">
                       {Array.from({ length: 5 }).map((_, k) => (
                         <Star key={k} className="w-4 h-4 text-amber-500 fill-amber-500" aria-hidden="true" />
                       ))}

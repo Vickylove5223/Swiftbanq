@@ -15,7 +15,7 @@ const WHATSAPP =
   'https://wa.me/2347086429380?text=Hi%20Swiftbanq!%20I%27d%20like%20to%20speak%20with%20your%20sales%20team%20about%20your%20financial%20services.%20Could%20you%20please%20assist%20me%3F';
 
 const trust = [
-  { icon: SERVICE_ICONS.speed, title: 'Fast approval', body: 'Decisions within 48 hours.' },
+  { icon: SERVICE_ICONS.speed, title: 'Fast approval', body: 'Decisions within 24 hours.' },
   { icon: SERVICE_ICONS.secure, title: 'Secure process', body: 'Your data and documents stay protected.' },
   { icon: SERVICE_ICONS.flexible, title: 'Flexible terms', body: 'Structured around your cash flow.' },
 ];
