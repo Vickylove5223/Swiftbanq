@@ -1,7 +1,8 @@
 import { notFound } from 'next/navigation';
-import { services } from '@/lib/services';
+import { services, heroCards, serviceOverviews, serviceCalculators } from '@/lib/services';
+import { ServiceCalculator } from '@/components/ServiceCalculator';
+import { ServiceOverview } from '@/components/ServiceOverview';
 import { ServiceHero } from '@/components/ServiceHero';
-import { ServiceSubServices } from '@/components/ServiceSubServices';
 import { ServiceBenefits } from '@/components/ServiceBenefits';
 import { ServiceHowItWorks } from '@/components/ServiceHowItWorks';
 import { ServiceTestimonials } from '@/components/ServiceTestimonials';
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!service) return { title: 'Service Not Found' };
   
   return {
-    title: `${service.heroTitle} | Swiftbanq Services`,
+    title: `${service.heroTitle} | SwiftBanq Services`,
     description: service.heroSubtitle,
   };
 }
@@ -36,18 +37,17 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   }
 
   return (
-    <main className="w-full bg-brand-cream">
-      <ServiceHero 
+    <main className="w-full bg-white">
+      <ServiceHero
         title={service.heroTitle}
         subtitle={service.heroSubtitle}
         image={service.heroImage}
-        mockLabel={service.heroMockLabel}
-        mockTags={service.heroMockTags}
+        card={heroCards[service.slug]}
       />
-      
-      {service.subServices && service.subServices.length > 0 && (
-        <ServiceSubServices subServices={service.subServices} title={service.subServicesTitle} />
-      )}
+
+      <ServiceCalculator content={serviceCalculators[service.slug]} />
+
+      <ServiceOverview content={serviceOverviews[service.slug] && { ...serviceOverviews[service.slug], title: service.subServicesTitle ?? serviceOverviews[service.slug].title }} subServices={service.subServices} label={service.slug === 'investments' ? 'Investments we offer' : 'Loans we give'} />
 
       <ServiceHowItWorks 
         image={service.heroImage}
@@ -59,6 +59,9 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <ServiceBenefits 
         title={service.title}
         benefits={service.benefits}
+        image={service.heroImage}
+        imageTitle={service.heroTitle}
+        card={heroCards[service.slug]}
       />
 
       <ServiceTestimonials 

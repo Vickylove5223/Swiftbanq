@@ -18,7 +18,7 @@ export function FloatingWhatsApp() {
         target="_blank" 
         rel="noopener noreferrer"
         className="w-[46px] h-[46px] bg-[#25D366] rounded-full flex items-center justify-center shadow-[0_4px_20px_rgba(37,211,102,0.4)] hover:-translate-y-1 transition-transform duration-300 ease-out"
-        aria-label="Chat with Swiftbanq on WhatsApp"
+        aria-label="Chat with SwiftBanq on WhatsApp"
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"

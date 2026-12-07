@@ -1,5 +1,5 @@
 /**
- * BreadcrumbSchema — injects a BreadcrumbList JSON-LD script server-side.
+ * BreadcrumbSchema, injects a BreadcrumbList JSON-LD script server-side.
  * Usage: <BreadcrumbSchema items={[{ name: 'Home', url: '/' }, { name: 'Services', url: '/services' }, { name: 'SME Financing' }]} />
  * The last item should have no url (it's the current page).
  */

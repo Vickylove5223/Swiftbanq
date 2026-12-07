@@ -1,4 +1,11 @@
 import React from 'react';
+import {
+  DocumentIllustration,
+  PercentIllustration,
+  ReceiptIllustration,
+  StopwatchIllustration,
+} from '@/components/ServiceIcons';
+import { ServicePhotoCard, type HeroCard } from '@/components/ServicePhotoCard';
 
 interface Benefit {
   icon: React.ElementType;
@@ -9,69 +16,56 @@ interface Benefit {
 interface ServiceBenefitsProps {
   title: string;
   benefits: Benefit[];
+  image: string;
+  imageTitle: string;
+  card?: HeroCard;
 }
 
-// Decorative visuals per card index, matching the homepage investment section style
-function CardVisual({ idx, icon: Icon }: { idx: number; icon: React.ElementType }) {
-  if (idx === 0) {
-    return (
-      <div className="mb-12 h-32 relative">
-        <div className="absolute top-0 right-0 w-24 h-24 bg-white/5 rounded-2xl rotate-12 group-hover:rotate-6 transition-transform duration-300" />
-        <div className="absolute top-4 right-4 w-24 h-24 bg-brand-yellow/20 rounded-2xl -rotate-6 group-hover:rotate-0 transition-transform duration-300" />
-      </div>
-    );
-  }
-  if (idx === 1) {
-    return (
-      <div className="mb-12 h-32 flex items-center justify-center relative">
-        <div className="w-20 h-20 bg-brand-yellow rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
-          <Icon className="w-10 h-10 text-brand-dark" />
-        </div>
-      </div>
-    );
-  }
-  return (
-    <div className="mb-12 h-32 relative flex items-center">
-      <div className="flex -space-x-4 ml-4 group-hover:space-x-0 transition-all duration-300">
-        <div className="w-16 h-16 rounded-full bg-white/10 border-4 border-[#1a1a2e] z-30" />
-        <div className="w-16 h-16 rounded-full bg-white/5 border-4 border-[#1a1a2e] z-20" />
-        <div className="w-16 h-16 rounded-full bg-brand-yellow border-4 border-[#1a1a2e] z-10" />
-      </div>
-    </div>
-  );
+/** Pick the homepage illustration that best matches a benefit's wording. */
+function illustrationFor(b: Benefit, index: number) {
+  const t = `${b.title} ${b.description}`.toLowerCase();
+  if (/rate|return|interest|yield|price/.test(t)) return PercentIllustration;
+  if (/paper|document|apply online|protocol/.test(t)) return DocumentIllustration;
+  if (/hour|fast|quick|speed|turnaround|instant|same-day/.test(t)) return StopwatchIllustration;
+  if (/fee|charge|transparent|hidden|upfront|clear/.test(t)) return ReceiptIllustration;
+  return [PercentIllustration, DocumentIllustration, StopwatchIllustration, ReceiptIllustration][index % 4];
 }
 
-export function ServiceBenefits({ benefits }: ServiceBenefitsProps) {
+export function ServiceBenefits({ benefits, image, imageTitle, card }: ServiceBenefitsProps) {
   return (
-    <section className="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-      <div className="bg-brand-dark rounded-[2.5rem] md:rounded-[4rem] p-8 md:p-12 lg:p-20">
-
-        {/* Header */}
-        <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 mb-16">
-          <h2 className="text-5xl md:text-6xl font-heading font-black text-white tracking-tight max-w-xl leading-[1.05]">
-            Why people keep choosing us
-          </h2>
-          <p className="text-gray-400 text-lg max-w-sm leading-relaxed">
-            No hidden charges, no complex deductions. Everything clearly communicated upfront.
-          </p>
+    <section className="py-16 md:py-24 bg-white">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="inline-flex items-center px-4 py-1.5 rounded-full border border-black text-sm font-medium tracking-wide text-black uppercase">
+          Why SwiftBanq
         </div>
+        <p className="mt-6 text-5xl sm:text-6xl lg:text-[5rem] font-heading font-extrabold text-brand-dark tracking-tight leading-[1.04]">
+          Why people keep choosing us.
+        </p>
 
-        {/* Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-          {benefits.map((benefit, idx) => (
-            <div
-              key={idx}
-              className="bg-[#2a2a2a] rounded-[2.5rem] p-8 md:p-10 flex flex-col justify-between group hover:bg-[#333] transition-colors duration-300"
-            >
-              <CardVisual idx={idx} icon={benefit.icon} />
-              <div>
-                <h3 className="text-2xl font-bold mb-4 text-white">{benefit.title}</h3>
-                <p className="text-gray-400 text-lg leading-relaxed">{benefit.description}</p>
+        <div className="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-stretch">
+        <div className="overflow-hidden rounded-3xl border border-gray-300 flex flex-col">
+          {benefits.map((benefit, i) => {
+            const Icon = illustrationFor(benefit, i);
+            return (
+              <div
+                key={benefit.title}
+                className={`flex flex-1 items-center gap-6 border-gray-300 p-6 lg:p-8 ${i > 0 ? 'border-t' : ''}`}
+              >
+                <Icon className="h-[72px] w-[72px] shrink-0" />
+                <div>
+                  <h3 className="text-2xl md:text-3xl font-extrabold text-brand-dark tracking-tight leading-snug">
+                    {benefit.title}
+                  </h3>
+                  <p className="mt-2 text-lg md:text-xl text-gray-600 font-medium leading-relaxed">
+                    {benefit.description}
+                  </p>
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
-
+          <ServicePhotoCard title={imageTitle} image={image} card={card} className="h-full" />
+        </div>
       </div>
     </section>
   );

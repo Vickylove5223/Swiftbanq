@@ -41,13 +41,14 @@ export const services: ServiceData[] = [
     slug: 'sme-loans',
     subServices: [
       { title: 'Personal Loans', description: 'Quick access to personal funds for emergencies, education, and lifestyle needs.' },
-      { title: 'School Fees Loans', description: 'Never miss a school term — get funds to cover tuition and education expenses fast.' },
+      { title: 'School Fees Loans', description: 'Never miss a school term, get funds to cover tuition and education expenses fast.' },
       { title: 'Salary Advance', description: 'Access a portion of your next paycheck before payday to handle urgent needs.' },
       { title: 'Working Capital', description: 'Keep your business running smoothly with flexible short-term working capital.' },
-      { title: 'Payroll Support', description: 'Ensure you never miss payroll — we fund your staff salaries when cash flow is tight.' },
+      { title: 'Payroll Support', description: 'Ensure you never miss payroll, we fund your staff salaries when cash flow is tight.' },
+      { title: 'Emergency Loans', description: 'Fast funds for unexpected costs such as medical bills or urgent repairs, when you cannot wait.' },
     ],
     heroTitle: 'Get Fast Personal & SME Loans',
-    heroSubtitle: 'With Swiftbanq, you can access immediate flexible capital — so you can meet personal needs or keep your business moving quickly while you wait.',
+    heroSubtitle: 'With SwiftBanq, you can access immediate flexible capital, so you can meet personal needs or keep your business moving quickly while you wait.',
     heroImage: '/swiftbanq-office-4.jpg',
     heroMockLabel: 'Repayment',
     heroMockTags: [
@@ -57,7 +58,7 @@ export const services: ServiceData[] = [
       { label: 'Working Capital', icon: '💼' },
       { label: 'Payroll Support', icon: '👥' },
     ],
-    title: 'Swiftbanq Personal/SME Loans, unlock flexible capital — fast.',
+    title: 'SwiftBanq Personal/SME Loans, unlock flexible capital, fast.',
     howItWorksTitle: 'Our Personal & SME Loan Process',
     subServicesTitle: 'Explore what we offer under Personal & SME Loans',
     benefits: [
@@ -97,12 +98,12 @@ export const services: ServiceData[] = [
     ],
     testimonials: [
       {
-        quote: 'Swiftbanq made it so easy to get capital when my business needed it most. The process was straightforward, fast, and completely stress-free.',
+        quote: 'SwiftBanq made it so easy to get capital when my business needed it most. The process was straightforward, fast, and completely stress-free.',
         author: 'Adeoye (R) Johnson',
         role: 'CEO, Ade Ventures'
       },
       {
-        quote: 'When my kids\' school fees were due and cash was tight, Swiftbanq provided a salary advance in under 24 hours. A real lifesaver!',
+        quote: 'When my kids\' school fees were due and cash was tight, SwiftBanq provided a salary advance in under 24 hours. A real lifesaver!',
         author: 'Chinwe Okonkwo',
         role: 'Civil Servant'
       },
@@ -126,8 +127,10 @@ export const services: ServiceData[] = [
     subServices: [
       { title: 'LPO Finance', description: 'Direct capital to execute Local Purchase Orders from verified corporate and government buyers.' },
       { title: 'Supply Contracts', description: 'Funding to fulfill supply agreements and keep your supply chain moving without delays.' },
-      { title: 'Govt Contracts', description: 'Finance government procurement contracts with confidence — we handle the funding.' },
+      { title: 'Govt Contracts', description: 'Finance government procurement contracts with confidence, we handle the funding.' },
       { title: 'Oil & Gas Contracts', description: 'Specialized financing for upstream and downstream Oil & Gas supply contracts.' },
+      { title: 'Contract Finance', description: 'Capital to mobilise and execute awarded contracts from start to completion.' },
+      { title: 'Bridge Finance', description: 'Short-term funding that keeps operations running while you wait for payment to land.' },
     ],
     heroTitle: 'Execute Contracts with LPO Financing',
     heroSubtitle: 'Never lose a supply contract because of cash flow. We provide the capital you need to execute Local Purchase Orders smoothly.',
@@ -179,7 +182,7 @@ export const services: ServiceData[] = [
     ],
     testimonials: [
       {
-        quote: 'We won a massive government supply contract but lacked the upfront capital. Swiftbanq funded our suppliers within days.',
+        quote: 'We won a massive government supply contract but lacked the upfront capital. SwiftBanq funded our suppliers within days.',
         author: 'Olamide Peters',
         role: 'Managing Director, OP Logistics'
       },
@@ -189,7 +192,7 @@ export const services: ServiceData[] = [
         role: 'Contractor'
       },
       {
-        quote: 'Thanks to Swiftbanq, we can bid for larger Oil & Gas contracts knowing we have a reliable financial partner to back us up.',
+        quote: 'Thanks to SwiftBanq, we can bid for larger Oil & Gas contracts knowing we have a reliable financial partner to back us up.',
         author: 'Sarah Bello',
         role: 'Operations Head'
       }
@@ -210,6 +213,8 @@ export const services: ServiceData[] = [
       { title: 'Vehicle Acquisition', description: 'Acquire cars, delivery vans, or trucks for personal or business use with easy monthly payments.' },
       { title: 'Equipment Acquisition', description: 'Procure office equipment, industrial machinery, and IT infrastructure without upfront capital.' },
       { title: 'Building Acquisition', description: 'Finance the acquisition of commercial or business premises to establish or expand your operations.' },
+      { title: 'Medical Equipment', description: 'Finance diagnostic and clinical equipment for your hospital, clinic or pharmacy.' },
+      { title: 'Industrial Machinery', description: 'Fund heavy-duty machinery and plant to raise your production capacity.' },
     ],
     heroTitle: 'Acquire Assets without the Heavy Burden',
     heroSubtitle: 'From vehicles to specialized equipment, get what your business needs today and pay comfortably over time.',
@@ -221,7 +226,7 @@ export const services: ServiceData[] = [
       { label: 'Equipment Acquisition', icon: '⚙️' },
       { label: 'Industrial Machinery', icon: '🏭' },
     ],
-    title: 'Swiftbanq Asset Financing, unlock the equipment you need — fast.',
+    title: 'SwiftBanq Asset Financing, unlock the equipment you need, fast.',
     howItWorksTitle: 'Our Asset Financing Process',
     subServicesTitle: 'Explore what we offer under Asset Financing',    benefits: [
       {
@@ -260,12 +265,12 @@ export const services: ServiceData[] = [
     ],
     testimonials: [
       {
-        quote: 'Upgrading our delivery fleet was seamless. Swiftbanq bought the vans, and we pay monthly from our profits.',
+        quote: 'Upgrading our delivery fleet was seamless. SwiftBanq bought the vans, and we pay monthly from our profits.',
         author: 'Tunde Afolabi',
         role: 'Logistics Manager'
       },
       {
-        quote: 'We needed specialized medical equipment. Swiftbanq made it possible without draining our working capital.',
+        quote: 'We needed specialized medical equipment. SwiftBanq made it possible without draining our working capital.',
         author: 'Dr. Fatima Umar',
         role: 'Clinic Director'
       },
@@ -278,7 +283,7 @@ export const services: ServiceData[] = [
     faqs: [
       { question: 'What kind of assets can I finance?', answer: 'We finance vehicles, office equipment, industrial machinery, and specialized medical/IT equipment.' },
       { question: 'Do I need to make a down payment?', answer: 'Yes, a minimum equity contribution (typically 20% to 30%) is required depending on the asset.' },
-      { question: 'Who owns the asset during repayment?', answer: 'The asset remains in Swiftbanq\'s name as security until the final installment is paid, after which ownership is transferred to you.' },
+      { question: 'Who owns the asset during repayment?', answer: 'The asset remains in SwiftBanq\'s name as security until the final installment is paid, after which ownership is transferred to you.' },
       { question: 'How quickly can I get funded?', answer: 'Once equity is paid and documents verified, we proceed with procurement within 48 hours.' },
       { question: 'Are there hidden charges?', answer: 'No. The total cost of the lease, including insurance and tracking (if applicable), is communicated upfront.' }
     ]
@@ -289,9 +294,10 @@ export const services: ServiceData[] = [
     subServices: [
       { title: 'Invoice Discounting', description: 'Get up to 70% of your verified invoice value upfront while your client\'s payment is still pending.' },
       { title: 'Receivables Discounting', description: 'Convert your outstanding receivables into immediate working capital to keep operations running.' },
+      { title: 'Government Parastatal Invoices', description: 'Unlock cash tied up in invoices owed by government agencies and parastatals.' },
     ],
     heroTitle: 'Get Discounts on Unpaid Invoices',
-    heroSubtitle: 'With Swiftbanq Invoice Discounting, you can get immediate access to up to 70% of your unpaid invoices — so you can keep your operations moving quickly while you wait.',
+    heroSubtitle: 'With SwiftBanq Invoice Discounting, you can get immediate access to up to 70% of your unpaid invoices, so you can keep your operations moving quickly while you wait.',
     heroImage: 'https://img.magnific.com/free-photo/young-black-race-man-with-blueprint-stading-near-glass-building_1157-50906.jpg?t=st=1782723001~exp=1782726601~hmac=6f790a9dfc7ffa0322910a10e475bec41adea815d27a9dc8c8dd35ab3ad07892&w=2000',
     heroMockLabel: 'Short term',
     heroMockTags: [
@@ -300,7 +306,7 @@ export const services: ServiceData[] = [
       { label: 'Corporate Invoices', icon: '🏢' },
       { label: 'Govt Parastatals', icon: '🏛️' },
     ],
-    title: 'Swiftbanq invoice discounting, unlock cash tied up in unpaid invoices — fast.',
+    title: 'SwiftBanq invoice discounting, unlock cash tied up in unpaid invoices, fast.',
     howItWorksTitle: 'Our Invoice Discounting Process',
     subServicesTitle: 'Explore what we offer under Invoice Discounting',
     benefits: [
@@ -340,7 +346,7 @@ export const services: ServiceData[] = [
     ],
     testimonials: [
       {
-        quote: 'Swiftbanq is a game changer! They discounted my invoice within 48 hours and I met my payroll obligations without stress.',
+        quote: 'SwiftBanq is a game changer! They discounted my invoice within 48 hours and I met my payroll obligations without stress.',
         author: 'Adeoye (R) Johnson',
         role: 'CEO, Tech Solutions'
       },
@@ -350,7 +356,7 @@ export const services: ServiceData[] = [
         role: 'Managing Director'
       },
       {
-        quote: 'Cash flow is king, and Swiftbanq ensures ours is never tied up in unpaid invoices. Exceptional and fast service.',
+        quote: 'Cash flow is king, and SwiftBanq ensures ours is never tied up in unpaid invoices. Exceptional and fast service.',
         author: 'Kenneth Okorie',
         role: 'Business Owner'
       }
@@ -372,9 +378,9 @@ export const services: ServiceData[] = [
       { title: 'Corporate Treasury', description: 'Portfolio management and treasury solutions for businesses.' }
     ],
     heroTitle: 'Start investing with as little as ₦100,000',
-    heroSubtitle: 'Earn 12%–20% interest per annum when you invest with us at Swiftbanq.',
+    heroSubtitle: 'Earn 12%–20% interest per annum when you invest with us at SwiftBanq.',
     heroImage: '/images/home-business-men.jpg',
-    title: 'Swiftbanq Investments, secure your financial future today.',
+    title: 'SwiftBanq Investments, secure your financial future today.',
     howItWorksTitle: 'Our Investment Process',
     subServicesTitle: 'Explore what we offer under Investments',
     benefits: [
@@ -414,7 +420,7 @@ export const services: ServiceData[] = [
     ],
     testimonials: [
       {
-        quote: 'Swiftbanq Investments has helped me secure my family\'s future. The returns are excellent and the platform is so easy to use.',
+        quote: 'SwiftBanq Investments has helped me secure my family\'s future. The returns are excellent and the platform is so easy to use.',
         author: 'Ngozi Adebayo',
         role: 'Business Owner'
       },
@@ -438,3 +444,152 @@ export const services: ServiceData[] = [
     ]
   }
 ];
+
+
+/** Hero photo + option card, matching the homepage service cards. */
+export const heroCards: Record<string, {
+  image: string;
+  imagePos?: string;
+  termLabel: string;
+  terms: number[];
+  activeTerm: number;
+  tags: { label: string; icon?: string; active?: boolean }[];
+}> = {
+  'sme-loans': {
+    image: '/images/svc-sme-2.jpg',
+    termLabel: 'Repayment', terms: [3, 6, 12], activeTerm: 6,
+    tags: [
+      { label: 'Personal Loans', active: true },
+      { label: 'School Fees Loans', icon: 'school' },
+      { label: 'Salary Advance', icon: 'salary' },
+      { label: 'Working Capital', icon: 'capital' },
+      { label: 'Payroll Support', icon: 'payroll' },
+    ],
+  },
+  'lpo-financing': {
+    image: '/images/svc-lpo.jpg',
+    termLabel: 'Repayment', terms: [3, 6, 12], activeTerm: 6,
+    tags: [
+      { label: 'LPO Finance', active: true },
+      { label: 'Supply Contracts', icon: 'supply' },
+      { label: 'Govt Contracts', icon: 'govt' },
+      { label: 'Oil & Gas Contracts', icon: 'oil' },
+    ],
+  },
+  'asset-financing': {
+    image: '/images/svc-asset-2.jpg',
+    imagePos: '50% 70%',
+    termLabel: 'Business Term', terms: [12, 24, 36], activeTerm: 24,
+    tags: [
+      { label: 'Leases', active: true },
+      { label: 'Vehicle Acquisition', icon: 'vehicle' },
+      { label: 'Equipment Acquisition', icon: 'equipment' },
+      { label: 'Medical Equipment', icon: 'medical' },
+    ],
+  },
+  'invoice-discounting': {
+    image: '/images/svc-invoice-2.jpg',
+    termLabel: 'Short term', terms: [3, 6, 9], activeTerm: 6,
+    tags: [
+      { label: 'Invoice Discounting', active: true },
+      { label: 'Receivables Discounting', icon: 'invoice' },
+    ],
+  },
+  investments: {
+    image: '/images/home-business-men.jpg',
+    termLabel: 'Investment term', terms: [3, 6, 12], activeTerm: 12,
+    tags: [
+      { label: 'Fixed Returns', active: true },
+      { label: 'Flexible Plans' },
+      { label: 'From ₦100,000' },
+      { label: '12%–20% p.a.' },
+    ],
+  },
+};
+
+/** Explainer section shown straight after each service hero. */
+export const serviceOverviews: Record<string, {
+  title: string;
+  intro: string;
+}> = {
+  'sme-loans': {
+    title: 'Get help from a trusted lender',
+    intro: 'Whether you need to cover a personal expense or keep your business moving, SwiftBanq gives you quick access to flexible capital with clear terms and no surprises.',
+  },
+  'lpo-financing': {
+    title: 'Fund your supply orders with confidence',
+    intro: 'Won a Local Purchase Order but need cash to deliver it? We finance verified orders so you can supply on time and grow your business.',
+  },
+  'asset-financing': {
+    title: 'Own the assets your business needs',
+    intro: 'Skip the heavy upfront cost. We help you acquire the vehicles and equipment that let your business operate and scale, and you pay comfortably over time.',
+  },
+  'invoice-discounting': {
+    title: 'Turn unpaid invoices into working cash',
+    intro: 'Do not wait 30, 60 or 90 days to be paid. Unlock the money tied up in your invoices and keep your business running smoothly.',
+  },
+  investments: {
+    title: 'Grow your money with SwiftBanq',
+    intro: 'Start with as little as ₦100,000 and earn 12% to 20% per annum on a plan that suits your goals and your timeline.',
+  },
+};
+
+/** Split "pitch + amount/duration picker" section shown straight after each service hero. */
+export const serviceCalculators: Record<string, {
+  eyebrow: string; title: string; intro: string; points: string[];
+  amountLabel: string; durationLabel: string;
+  amount: { min: number; max: number; step: number; start: number };
+  months: { min: number; max: number; start: number };
+  cta: string;
+}> = {
+  'sme-loans': {
+    eyebrow: 'Personal & SME loans',
+    title: 'Get the loan that fits you',
+    intro: 'Tell us how much you need and for how long. Apply online and get a decision within 48 hours.',
+    points: ['Get an online decision', 'Know your rate before you commit', 'Minimal paperwork'],
+    amountLabel: 'How much would you like to borrow?', durationLabel: 'How long for?',
+    amount: { min: 100000, max: 20000000, step: 100000, start: 1000000 },
+    months: { min: 1, max: 12, start: 6 },
+    cta: 'Start my application',
+  },
+  'lpo-financing': {
+    eyebrow: 'LPO financing',
+    title: 'Fund your next supply order',
+    intro: 'Share the size of your purchase order and how long you need the funds. We settle your vendors directly.',
+    points: ['Direct vendor settlement', '48-hour evaluation', 'Low interest rates'],
+    amountLabel: 'How much do you need to fulfil the order?', durationLabel: 'How long until you get paid?',
+    amount: { min: 500000, max: 20000000, step: 100000, start: 5000000 },
+    months: { min: 1, max: 12, start: 3 },
+    cta: 'Start my application',
+  },
+  'asset-financing': {
+    eyebrow: 'Asset financing',
+    title: 'Get the asset, pay over time',
+    intro: 'Pick the value of the vehicle or equipment you want and a term that suits your cash flow.',
+    points: ['No heavy collateral', 'Custom payment schedules', 'Terms up to 36 months'],
+    amountLabel: 'What is the asset worth?', durationLabel: 'How long to repay?',
+    amount: { min: 500000, max: 20000000, step: 100000, start: 5000000 },
+    months: { min: 6, max: 36, start: 24 },
+    cta: 'Start my application',
+  },
+  'invoice-discounting': {
+    eyebrow: 'Invoice discounting',
+    title: 'Get paid before your customer does',
+    intro: 'Enter the value of your unpaid invoices and when they are due. We advance the cash, often the same day.',
+    points: ['Same-day funding', 'Instalment repayment', 'No waiting on slow payers'],
+    amountLabel: 'How much are your invoices worth?', durationLabel: 'When are they due?',
+    amount: { min: 500000, max: 20000000, step: 100000, start: 3000000 },
+    months: { min: 1, max: 9, start: 3 },
+    cta: 'Start my application',
+  },
+  investments: {
+    eyebrow: 'Investments',
+    title: 'See how your money can grow',
+    intro: 'Choose how much you want to invest and for how long. Earn 12% to 20% per annum with SwiftBanq.',
+    points: ['Start from ₦100,000', 'Fixed, predictable returns', 'Flexible plans'],
+    amountLabel: 'How much would you like to invest?', durationLabel: 'How long for?',
+    amount: { min: 100000, max: 20000000, step: 100000, start: 1000000 },
+    months: { min: 3, max: 24, start: 12 },
+    cta: 'Start investing',
+  },
+};

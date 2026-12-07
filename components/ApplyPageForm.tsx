@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import { PageHero } from '@/components/PageHero';
 import { CheckCircle2 } from 'lucide-react';
 
 const SERVICES = [
@@ -47,63 +48,41 @@ export function ApplyPageForm() {
   if (submitted) {
     return (
       <div className="min-h-[70vh] flex items-center justify-center px-4 py-24">
-        <div className="bg-white rounded-3xl p-12 max-w-lg w-full text-center shadow-sm">
-          <div className="w-20 h-20 rounded-full bg-brand-yellow flex items-center justify-center mx-auto mb-6">
-            <CheckCircle2 className="w-10 h-10 text-brand-dark" aria-hidden="true" />
+        <div className="relative isolate max-w-xl w-full pt-4">
+        {/* Stacked brand-yellow card peeking out from behind */}
+        <div className="absolute top-0 inset-x-6 sm:inset-x-8 h-full -z-10 rounded-[2.5rem] border border-brand-dark bg-brand-yellow" aria-hidden="true" />
+        <div className="rounded-[2rem] border border-gray-300 bg-white p-8 sm:p-12 text-center">
+          <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+            <CheckCircle2 className="w-10 h-10 text-green-600" aria-hidden="true" />
           </div>
-          <h2 className="text-3xl font-heading font-bold text-brand-dark mb-3">Application Received!</h2>
-          <p className="text-gray-500 text-lg leading-relaxed mb-8">
+          <h2 className="text-4xl sm:text-5xl font-heading font-extrabold tracking-tight text-brand-dark mb-4">Application Received!</h2>
+          <p className="text-gray-600 text-xl sm:text-2xl font-medium leading-snug">
             Thank you, {form.fullName.split(' ')[0]}. Our team will review your application and reach out within <strong className="text-brand-dark">24 hours</strong>.
           </p>
-          <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <Link
-              href="/"
-              className="px-6 py-3 rounded-full bg-brand-yellow text-brand-dark font-bold text-sm hover:bg-brand-yellow/90 transition-colors"
-            >
-              Back to Home
-            </Link>
-            <a
-              href="https://wa.me/2347086429380?text=Hi%20Swiftbanq!%20I%20just%20submitted%20an%20application%20online%20and%20wanted%20to%20follow%20up."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-6 py-3 rounded-full border border-gray-300 text-brand-dark font-medium text-sm hover:bg-white transition-colors"
-            >
-              Chat on WhatsApp
-            </a>
-          </div>
+        </div>
         </div>
       </div>
     );
   }
 
   return (
-    <div className="py-16 md:py-24 px-4">
-      <div className="max-w-2xl mx-auto">
-
-        {/* Header */}
-        <div className="text-center mb-10">
-          
-          <h1 className="text-4xl md:text-5xl font-heading font-medium text-brand-dark tracking-tight leading-[1.1] mb-4">
-            Start your application
-          </h1>
-          <p className="text-gray-500 text-lg">
-            Fill in the details below and we&apos;ll get back to you within 24 hours.
-          </p>
-        </div>
+    <div className="bg-white">
+      <PageHero title="Start your application" subtitle="Fill in the details below and we'll get back to you within 24 hours." compact />
+      <div className="max-w-3xl mx-auto px-4 py-12 md:py-16">
 
         {/* Step indicators */}
         <div className="flex items-center justify-center gap-3 mb-10" aria-label="Application progress">
           {[1, 2].map((s) => (
             <div key={s} className="flex items-center gap-3">
               <div
-                className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold transition-colors ${
+                className={`w-10 h-10 rounded-full flex items-center justify-center text-base font-bold transition-colors ${
                   step >= s ? 'bg-brand-dark text-white' : 'bg-gray-200 text-gray-400'
                 }`}
                 aria-current={step === s ? 'step' : undefined}
               >
                 {step > s ? <CheckCircle2 className="w-4 h-4" aria-hidden="true" /> : s}
               </div>
-              <span className={`text-sm font-medium hidden sm:block ${step >= s ? 'text-brand-dark' : 'text-gray-400'}`}>
+              <span className={`text-lg font-medium hidden sm:block ${step >= s ? 'text-brand-dark' : 'text-gray-400'}`}>
                 {s === 1 ? 'Service & Amount' : 'Your Details'}
               </span>
               {s < 2 && <div className={`w-12 h-0.5 ${step > s ? 'bg-brand-dark' : 'bg-gray-200'}`} aria-hidden="true" />}
@@ -112,12 +91,15 @@ export function ApplyPageForm() {
         </div>
 
         {/* Form card */}
-        <form onSubmit={handleSubmit} className="bg-white rounded-3xl p-8 md:p-10 shadow-sm" aria-label="Loan application form">
+        <div className="relative isolate pt-4">
+          {/* Stacked brand-yellow card peeking out from behind, same as the contact form */}
+          <div className="absolute top-0 inset-x-6 sm:inset-x-8 h-full -z-10 rounded-[2.5rem] border border-brand-dark bg-brand-yellow" aria-hidden="true" />
+        <form onSubmit={handleSubmit} className="rounded-[2rem] border border-gray-300 bg-white p-6 sm:p-8 lg:p-10" aria-label="Loan application form">
 
           {step === 1 && (
             <div className="space-y-6">
               <fieldset>
-                <legend className="block text-sm font-bold text-brand-dark mb-3">
+                <legend className="block text-lg sm:text-xl font-bold text-brand-dark mb-4">
                   Which service are you interested in? <span className="text-red-500" aria-hidden="true">*</span>
                 </legend>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -127,10 +109,10 @@ export function ApplyPageForm() {
                       type="button"
                       onClick={() => set('service', s.value)}
                       aria-pressed={form.service === s.value}
-                      className={`text-left p-4 rounded-2xl border-2 transition-all ${
+                      className={`text-left p-5 rounded-2xl border transition-all ${
                         form.service === s.value
-                          ? 'border-brand-dark bg-brand-yellow/10'
-                          : 'border-gray-200 hover:border-gray-300 bg-white'
+                          ? 'border-brand-dark bg-brand-yellow/20 ring-1 ring-brand-dark'
+                          : 'border-gray-300 hover:border-brand-dark bg-white'
                       }`}
                     >
                       <div className="flex items-start gap-3">
@@ -146,8 +128,8 @@ export function ApplyPageForm() {
                           )}
                         </div>
                         <div>
-                          <div className="font-bold text-brand-dark text-sm mb-1">{s.label}</div>
-                          <div className="text-gray-400 text-xs leading-snug">{s.desc}</div>
+                          <div className="font-heading font-extrabold text-brand-dark text-xl mb-1">{s.label}</div>
+                          <div className="text-gray-600 text-base font-medium leading-snug">{s.desc}</div>
                         </div>
                       </div>
                     </button>
@@ -156,7 +138,7 @@ export function ApplyPageForm() {
               </fieldset>
 
               <fieldset>
-                <legend className="block text-sm font-bold text-brand-dark mb-3">
+                <legend className="block text-lg sm:text-xl font-bold text-brand-dark mb-4">
                   {form.service === 'treasury' ? 'Investment amount' : 'Loan amount needed'}{' '}
                   <span className="text-red-500" aria-hidden="true">*</span>
                 </legend>
@@ -167,10 +149,10 @@ export function ApplyPageForm() {
                       type="button"
                       onClick={() => set('amount', a)}
                       aria-pressed={form.amount === a}
-                      className={`px-4 py-2 rounded-full text-sm font-semibold border transition-colors ${
+                      className={`px-5 py-2.5 rounded-full text-base font-semibold border transition-colors ${
                         form.amount === a
                           ? 'bg-brand-dark text-white border-brand-dark'
-                          : 'bg-white border-gray-200 text-gray-500 hover:border-gray-400'
+                          : 'bg-white border-gray-300 text-gray-700 hover:border-brand-dark'
                       }`}
                     >
                       {a}
@@ -183,7 +165,7 @@ export function ApplyPageForm() {
                 type="button"
                 disabled={!form.service || !form.amount}
                 onClick={() => setStep(2)}
-                className="w-full py-3 rounded-full bg-brand-yellow text-brand-dark font-bold text-sm hover:bg-brand-yellow/90 transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+                className="w-full py-4 rounded-full bg-brand-yellow text-brand-dark font-bold text-lg hover:bg-brand-yellow/90 transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
               >
                 Continue
               </button>
@@ -193,21 +175,21 @@ export function ApplyPageForm() {
           {step === 2 && (
             <div className="space-y-5">
               {/* Summary chip */}
-              <div className="flex items-center gap-3 p-4 rounded-2xl bg-brand-yellow/10 border border-brand-yellow/30 mb-2">
+              <div className="flex items-center gap-3 p-4 rounded-2xl bg-brand-yellow/20 border border-brand-dark mb-2">
                 <div className="flex-1">
-                  <span className="font-bold text-brand-dark text-sm">
+                  <span className="font-bold text-brand-dark text-lg">
                     {SERVICES.find(s => s.value === form.service)?.label}
                   </span>
-                  <span className="text-gray-500 text-sm"> · {form.amount}</span>
+                  <span className="text-gray-600 text-lg"> · {form.amount}</span>
                 </div>
-                <button type="button" onClick={() => setStep(1)} className="text-xs text-gray-400 underline hover:text-brand-dark">
+                <button type="button" onClick={() => setStep(1)} className="text-base text-gray-600 underline hover:text-brand-dark">
                   Change
                 </button>
               </div>
 
               <div className="grid sm:grid-cols-2 gap-5">
                 <div className="sm:col-span-2">
-                  <label htmlFor="fullName" className="block text-sm font-bold text-brand-dark mb-2">
+                  <label htmlFor="fullName" className="block text-lg font-bold text-brand-dark mb-2">
                     Full name <span className="text-red-500" aria-hidden="true">*</span>
                   </label>
                   <input
@@ -218,12 +200,12 @@ export function ApplyPageForm() {
                     placeholder="e.g. Chinedu Okafor"
                     value={form.fullName}
                     onChange={e => set('fullName', e.target.value)}
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 text-brand-dark placeholder-gray-400 focus:outline-none focus:border-brand-dark transition-colors text-base"
+                    className="w-full px-4 py-3.5 rounded-2xl border border-gray-300 text-brand-dark placeholder-gray-500 outline-none focus:ring-2 focus:ring-brand-yellow focus:border-brand-yellow transition-colors text-lg"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="phone" className="block text-sm font-bold text-brand-dark mb-2">
+                  <label htmlFor="phone" className="block text-lg font-bold text-brand-dark mb-2">
                     Phone number <span className="text-red-500" aria-hidden="true">*</span>
                   </label>
                   <input
@@ -234,12 +216,12 @@ export function ApplyPageForm() {
                     placeholder="080XXXXXXXX"
                     value={form.phone}
                     onChange={e => set('phone', e.target.value)}
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 text-brand-dark placeholder-gray-400 focus:outline-none focus:border-brand-dark transition-colors text-base"
+                    className="w-full px-4 py-3.5 rounded-2xl border border-gray-300 text-brand-dark placeholder-gray-500 outline-none focus:ring-2 focus:ring-brand-yellow focus:border-brand-yellow transition-colors text-lg"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="email" className="block text-sm font-bold text-brand-dark mb-2">
+                  <label htmlFor="email" className="block text-lg font-bold text-brand-dark mb-2">
                     Email address <span className="text-red-500" aria-hidden="true">*</span>
                   </label>
                   <input
@@ -250,13 +232,13 @@ export function ApplyPageForm() {
                     placeholder="you@example.com"
                     value={form.email}
                     onChange={e => set('email', e.target.value)}
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 text-brand-dark placeholder-gray-400 focus:outline-none focus:border-brand-dark transition-colors text-base"
+                    className="w-full px-4 py-3.5 rounded-2xl border border-gray-300 text-brand-dark placeholder-gray-500 outline-none focus:ring-2 focus:ring-brand-yellow focus:border-brand-yellow transition-colors text-lg"
                   />
                 </div>
 
                 {isBusiness && (
                   <div className="sm:col-span-2">
-                    <label htmlFor="businessName" className="block text-sm font-bold text-brand-dark mb-2">
+                    <label htmlFor="businessName" className="block text-lg font-bold text-brand-dark mb-2">
                       Business name <span className="text-red-500" aria-hidden="true">*</span>
                     </label>
                     <input
@@ -267,13 +249,13 @@ export function ApplyPageForm() {
                       placeholder="e.g. TechPro Solutions Ltd"
                       value={form.businessName}
                       onChange={e => set('businessName', e.target.value)}
-                      className="w-full px-4 py-3 rounded-xl border border-gray-200 text-brand-dark placeholder-gray-400 focus:outline-none focus:border-brand-dark transition-colors text-base"
+                      className="w-full px-4 py-3.5 rounded-2xl border border-gray-300 text-brand-dark placeholder-gray-500 outline-none focus:ring-2 focus:ring-brand-yellow focus:border-brand-yellow transition-colors text-lg"
                     />
                   </div>
                 )}
 
                 <div className="sm:col-span-2">
-                  <label htmlFor="message" className="block text-sm font-bold text-brand-dark mb-2">
+                  <label htmlFor="message" className="block text-lg font-bold text-brand-dark mb-2">
                     Tell us more <span className="text-gray-400 font-normal">(optional)</span>
                   </label>
                   <textarea
@@ -282,7 +264,7 @@ export function ApplyPageForm() {
                     placeholder="Briefly describe your purpose or any additional details..."
                     value={form.message}
                     onChange={e => set('message', e.target.value)}
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 text-brand-dark placeholder-gray-400 focus:outline-none focus:border-brand-dark transition-colors text-base resize-none"
+                    className="w-full px-4 py-3.5 rounded-2xl border border-gray-300 text-brand-dark placeholder-gray-500 outline-none focus:ring-2 focus:ring-brand-yellow focus:border-brand-yellow transition-colors text-lg resize-none"
                   />
                 </div>
               </div>
@@ -291,19 +273,19 @@ export function ApplyPageForm() {
                 <button
                   type="button"
                   onClick={() => setStep(1)}
-                  className="px-6 py-3 rounded-full border border-gray-300 text-brand-dark font-medium text-sm hover:bg-gray-50 transition-colors"
+                  className="px-8 py-4 rounded-full border border-gray-300 text-brand-dark font-medium text-lg hover:bg-gray-50 transition-colors"
                 >
                   Back
                 </button>
                 <button
                   type="submit"
-                  className="flex-1 py-3 rounded-full bg-brand-yellow text-brand-dark font-bold text-sm hover:bg-brand-yellow/90 transition-colors"
+                  className="flex-1 py-4 rounded-full bg-brand-yellow text-brand-dark font-bold text-lg hover:bg-brand-yellow/90 transition-colors"
                 >
                   Submit Application
                 </button>
               </div>
 
-              <p className="text-xs text-gray-400 text-center pt-1">
+              <p className="text-base text-gray-600 text-center pt-1">
                 By submitting you agree to our{' '}
                 <Link href="/privacy-policy" className="underline hover:text-brand-dark">Privacy Policy</Link>.
               </p>
@@ -311,6 +293,7 @@ export function ApplyPageForm() {
           )}
 
         </form>
+        </div>
       </div>
     </div>
   );

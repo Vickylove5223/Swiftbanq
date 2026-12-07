@@ -5,8 +5,8 @@ import { Plus, Minus } from 'lucide-react';
 
 const faqs = [
   {
-    question: "What is Swiftbanq?",
-    answer: "Swiftbanq is a duly Licensed money lending institution operating under the regulatory framework of the Lagos State Money Lenders Law. We provide comprehensive financial solutions including SME Financing, Asset Financing, Digital Lending, and Investment.",
+    question: "What is SwiftBanq?",
+    answer: "SwiftBanq is a duly Licensed money lending institution operating under the regulatory framework of the Lagos State Money Lenders Law. We provide comprehensive financial solutions including SME Financing, Asset Financing, Digital Lending, and Investment.",
   },
   {
     question: "What type of loans do you offer?",
@@ -17,12 +17,33 @@ const faqs = [
     answer: "Our digital lending platform and streamlined processes allow for rapid assessment. Once your application is approved and all documentation is verified, disbursement is done instantly.",
   },
   {
-    question: "How does Swiftbanq protect my data and assets?",
+    question: "How does SwiftBanq protect my data and assets?",
     answer: "We employ industry-standard encryption, regulatory compliance measures, and strict data privacy protocols to ensure your information and financial transactions are always secure.",
   }
 ];
 
-export function FAQSection() {
+export function FAQSection({
+  eyebrow,
+  maxWidthClass = 'max-w-7xl',
+  headingClass = 'text-4xl md:text-5xl lg:text-[4rem] font-heading font-medium leading-[1.1] tracking-tight',
+  extraFaqs = [],
+  faqs: faqsProp,
+  title = 'Frequently Asked Questions',
+  hideTopBorder = false,
+}: {
+  eyebrow?: string;
+  maxWidthClass?: string;
+  headingClass?: string;
+  /** Additional questions appended after the default ones. */
+  extraFaqs?: { question: string; answer: string }[];
+  /** Remove the rule above the first question. */
+  hideTopBorder?: boolean;
+  /** Replace the default questions entirely. */
+  faqs?: { question: string; answer: string }[];
+  /** Heading text. */
+  title?: string;
+}) {
+  const allFaqs = faqsProp ?? [...faqs, ...extraFaqs];
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   const toggleFAQ = (index: number) => {
@@ -31,17 +52,22 @@ export function FAQSection() {
 
   return (
     <section className="py-24 md:py-32 bg-transparent">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className={`${maxWidthClass} mx-auto px-4 sm:px-6 lg:px-8`}>
         <div className="flex flex-col md:flex-row gap-12 lg:gap-24">
           <div className="w-full md:w-1/3">
-            <h2 className="text-4xl md:text-5xl lg:text-[4rem] font-heading font-medium leading-[1.1] text-brand-dark tracking-tight">
-              Frequently Asked Questions
+            {eyebrow && (
+              <div className="inline-flex items-center px-4 py-1.5 rounded-full border border-black text-sm font-medium tracking-wide text-black uppercase mb-6">
+                {eyebrow}
+              </div>
+            )}
+            <h2 className={`${headingClass} text-brand-dark`}>
+              {title}
             </h2>
           </div>
           
           <div className="w-full md:w-2/3">
-            <div className="border-t border-brand-dark/20">
-              {faqs.map((faq, index) => (
+            <div className={hideTopBorder ? '' : 'border-t border-brand-dark/20'}>
+              {allFaqs.map((faq, index) => (
                 <div key={index} className="border-b border-brand-dark/20">
                   <button
                     onClick={() => toggleFAQ(index)}
@@ -63,7 +89,7 @@ export function FAQSection() {
                       openIndex === index ? 'max-h-[500px] mb-8 opacity-100' : 'max-h-0 opacity-0'
                     }`}
                   >
-                    <p className="text-lg text-gray-700 leading-relaxed pr-8 md:pr-16">
+                    <p className="text-xl text-gray-700 leading-relaxed pr-8 md:pr-16">
                       {faq.answer}
                     </p>
                   </div>

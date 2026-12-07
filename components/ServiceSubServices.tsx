@@ -40,37 +40,33 @@ export function ServiceSubServices({ subServices, title }: ServiceSubServicesPro
   if (!subServices || subServices.length === 0) return null;
 
   return (
-    <section className="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-      <div className="bg-brand-dark rounded-[2.5rem] md:rounded-[4rem] p-8 md:p-12 lg:p-20 text-center">
-        <div className="text-xs font-bold uppercase tracking-widest text-white/40 mb-6">
-          OUR SERVICES
+    <section className="py-16 md:py-24 bg-white">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="mb-12 md:mb-14">
+          <div className="inline-flex items-center px-4 py-1.5 rounded-full border border-black text-sm font-medium tracking-wide text-black uppercase">Our Services</div>
+          <h2 className="mt-6 text-5xl sm:text-6xl lg:text-[5rem] font-heading font-extrabold tracking-tight leading-[1.04] text-brand-dark max-w-5xl">
+            {title ?? 'Explore what we offer under this product'}
+          </h2>
         </div>
-        <h2 className="text-5xl md:text-6xl font-heading font-black text-white tracking-tight leading-[1.05] mb-16">
-          {title ?? <>Explore what we <span className="italic font-serif">offer</span><br />under this product</>}
-        </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 text-left">
-          {subServices.map((service, idx) => (
-            <div
-              key={idx}
-              className="rounded-3xl p-8 md:p-12 flex flex-col items-start transition-transform hover:-translate-y-1 border border-white/10"
-            >
-              <h3 className="text-3xl md:text-4xl font-black mb-4 leading-tight text-white">
-                {service.title}
-              </h3>
-              <p className="text-white/60 font-medium mb-10 text-lg md:text-xl">
-                {service.description}
-              </p>
-
-              <div className="mt-auto w-full h-48 md:h-64 relative rounded-2xl overflow-hidden mt-4 bg-white/10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6">
+          {subServices.map((service) => (
+            <article key={service.title} className="flex flex-col rounded-[2rem] border border-gray-300 bg-white p-4">
+              <div className="px-3 pt-3 pb-5">
+                <h3 className="text-2xl lg:text-3xl font-extrabold text-brand-dark tracking-tight leading-snug">{service.title}</h3>
+                <p className="mt-2 text-lg text-gray-600 font-medium leading-relaxed">{service.description}</p>
+              </div>
+              <div className="relative mt-auto aspect-[4/3] w-full overflow-hidden rounded-[1.5rem] bg-brand-gray">
                 <Image
                   src={imageMapping[service.title] || '/images/hero-card-1.jpg'}
                   alt={service.title}
                   fill
-                  className="object-cover opacity-80"
+                  quality={85}
+                  sizes="(min-width: 1024px) 420px, (min-width: 768px) 50vw, 100vw"
+                  className="object-cover"
                 />
               </div>
-            </div>
+            </article>
           ))}
         </div>
       </div>

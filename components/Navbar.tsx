@@ -2,21 +2,39 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { Menu, X, ChevronDown } from 'lucide-react';
-import { useState } from 'react';
+import { Menu, X, ChevronDown, ArrowUpRight } from 'lucide-react';
+import { SERVICE_ICONS } from '@/components/ServiceIcons';
+import { useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { ApplyModal } from '@/components/ApplyModal';
 import { services } from '@/lib/services';
 
+const serviceMeta: Record<string, { label: string; blurb: string }> = {
+  'sme-loans': { label: 'Personal & SME Loans', blurb: 'Flexible capital for people and businesses' },
+  'lpo-financing': { label: 'LPO Financing', blurb: 'Fund purchase orders and deliver on time' },
+  'asset-financing': { label: 'Asset Financing', blurb: 'Vehicles, equipment and machinery' },
+  'invoice-discounting': { label: 'Invoice Discounting', blurb: 'Turn unpaid invoices into cash' },
+  'investments': { label: 'Investments', blurb: 'Grow your money with fixed returns' },
+};
+
 export function Navbar() {
   const pathname = usePathname();
-  const isHome = pathname === '/';
+  const isHome = false;
   const isProductPage = pathname?.startsWith('/products/');
-  const isAboutPage = pathname === '/about';
-  const isAbsoluteHeader = isHome || isProductPage || isAboutPage;
+  const isBorderless = true;
+  const isAbsoluteHeader = isHome;
   const [isOpen, setIsOpen] = useState(false);
   const [isServicesOpen, setIsServicesOpen] = useState(false);
-  const [isResourcesOpen, setIsResourcesOpen] = useState(false);
+  const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const openServices = () => {
+    if (closeTimer.current) clearTimeout(closeTimer.current);
+    setIsServicesOpen(true);
+  };
+  // Small delay so the pointer can travel from the button to the (page-centred) panel.
+  const closeServices = () => {
+    if (closeTimer.current) clearTimeout(closeTimer.current);
+    closeTimer.current = setTimeout(() => setIsServicesOpen(false), 180);
+  };
   const [isApplyModalOpen, setIsApplyModalOpen] = useState(false);
 
   // All page heroes now use the same light/white background as the homepage.
@@ -25,7 +43,7 @@ export function Navbar() {
   const iconClass = isLightHero ? "text-brand-dark" : "text-white";
 
   return (
-    <header aria-label="Main navigation" className={`${isAbsoluteHeader ? 'absolute top-0 left-0 w-full z-50 bg-transparent' : 'bg-white w-full border-b border-gray-100 relative z-50'}`}>
+    <header aria-label="Main navigation" className={`${isAbsoluteHeader ? 'absolute top-0 left-0 w-full z-50 bg-transparent' : `bg-white w-full relative z-50 ${isBorderless ? '' : 'border-b border-gray-100'}`}`}>
       <a
         href="#main-content"
         style={{
@@ -55,10 +73,10 @@ export function Navbar() {
         <div className="flex items-center justify-between h-14 md:h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <Link href="/" className="block relative focus:outline-none focus:ring-2 focus:ring-brand-yellow rounded-lg" aria-label="Swiftbanq Home">
+            <Link href="/" className="flex items-center relative focus:outline-none focus:ring-2 focus:ring-brand-yellow rounded-lg" aria-label="SwiftBanq Home">
               <Image
                 src="/SBQ_Logo.svg"
-                alt="Swiftbanq Credit Solutions"
+                alt="SwiftBanq Credit Solutions"
                 width={160}
                 height={40}
                 priority
@@ -68,37 +86,57 @@ export function Navbar() {
           </div>
 
           {/* Desktop nav */}
-          <div className="hidden md:flex items-center space-x-10">
+          <div className="hidden lg:flex items-center space-x-8 xl:space-x-10 whitespace-nowrap">
+
+            <Link href="/" className={`${linkClass} ${pathname === '/' ? 'font-bold' : ''}`}>Home</Link>
 
             {/* Services Dropdown */}
-            <div className="relative group">
+            <div className="group">
               <button
                 className={`flex items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-dark rounded py-2 ${linkClass}`}
-                onMouseEnter={() => setIsServicesOpen(true)}
-                onMouseLeave={() => setIsServicesOpen(false)}
+                onMouseEnter={openServices}
+                onMouseLeave={closeServices}
                 onClick={() => setIsServicesOpen((v) => !v)}
                 aria-expanded={isServicesOpen}
                 aria-haspopup="true"
                 aria-controls="services-menu"
               >
-                Our Products <ChevronDown className="ml-1 w-4 h-4" aria-hidden="true" />
+                Our Services <ChevronDown className="ml-1 w-4 h-4" aria-hidden="true" />
               </button>
 
               <div
                 id="services-menu"
-                className={`absolute top-full left-1/2 -translate-x-1/2 mt-2 w-64 rounded-2xl shadow-lg bg-brand-cream ring-1 ring-black ring-opacity-5 transition-all duration-200 ${isServicesOpen ? 'opacity-100 visible translate-y-0' : 'opacity-0 invisible -translate-y-2'}`}
-                onMouseEnter={() => setIsServicesOpen(true)}
-                onMouseLeave={() => setIsServicesOpen(false)}
+                className={`absolute top-full left-1/2 -translate-x-1/2 pt-2 w-[47rem] max-w-[calc(100vw-2rem)] transition-all duration-200 ${isServicesOpen ? 'opacity-100 visible translate-y-0' : 'opacity-0 invisible -translate-y-2'}`}
+                onMouseEnter={openServices}
+                onMouseLeave={closeServices}
               >
-                <ul className="py-2" role="menu" aria-orientation="vertical">
-                  {services.map((service) => (
-                    <li key={service.id} role="none">
-                      <Link href={`/products/${service.slug}`} className="block px-6 py-3 text-sm font-medium text-gray-700 hover:bg-brand-dark/5 hover:text-brand-dark capitalize" role="menuitem">
-                        {service.id.replace('-', ' ')}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
+                <div className="rounded-[1.75rem] border border-gray-200 bg-white p-3 shadow-[0_20px_50px_-12px_rgba(0,0,0,0.25)]">
+                  <ul role="menu" aria-orientation="vertical" className="grid grid-cols-2 gap-1">
+                    {services.map((service) => {
+                      const meta = serviceMeta[service.slug];
+                      const Icon = SERVICE_ICONS[service.slug];
+                      return (
+                        <li key={service.id} role="none">
+                          <Link
+                            href={`/products/${service.slug}`}
+                            role="menuitem"
+                            onClick={() => { if (closeTimer.current) clearTimeout(closeTimer.current); setIsServicesOpen(false); }}
+                            className="group/item flex items-center gap-4 rounded-2xl p-3 transition-colors hover:bg-brand-gray"
+                          >
+                            <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-brand-gray transition-transform group-hover/item:scale-105" aria-hidden="true">
+                              {Icon && <Icon className="h-10 w-10" />}
+                            </span>
+                            <span className="min-w-0 flex-1">
+                              <span className="block text-base font-bold text-brand-dark leading-tight">{meta?.label ?? service.id.replace('-', ' ')}</span>
+                              <span className="mt-0.5 block text-sm font-medium text-gray-600 leading-snug">{meta?.blurb}</span>
+                            </span>
+                            <ArrowUpRight className="h-5 w-5 shrink-0 text-gray-400 opacity-0 transition-opacity group-hover/item:opacity-100" aria-hidden="true" />
+                          </Link>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
               </div>
             </div>
 
@@ -106,50 +144,25 @@ export function Navbar() {
 
             <Link href="/blog" className={linkClass}>Our Blog</Link>
 
-            {/* Resources Dropdown */}
-            <div className="relative group">
-              <button
-                className={`flex items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-dark rounded py-2 ${linkClass}`}
-                onMouseEnter={() => setIsResourcesOpen(true)}
-                onMouseLeave={() => setIsResourcesOpen(false)}
-                onClick={() => setIsResourcesOpen((v) => !v)}
-                aria-expanded={isResourcesOpen}
-                aria-haspopup="true"
-                aria-controls="resources-menu"
-              >
-                Legal <ChevronDown className="ml-1 w-4 h-4" aria-hidden="true" />
-              </button>
-
-              <div
-                id="resources-menu"
-                className={`absolute top-full left-1/2 -translate-x-1/2 mt-2 w-56 rounded-2xl shadow-lg bg-brand-cream ring-1 ring-black ring-opacity-5 transition-all duration-200 ${isResourcesOpen ? 'opacity-100 visible translate-y-0' : 'opacity-0 invisible -translate-y-2'}`}
-                onMouseEnter={() => setIsResourcesOpen(true)}
-                onMouseLeave={() => setIsResourcesOpen(false)}
-              >
-                <ul className="py-2" role="menu" aria-orientation="vertical">
-                  <li role="none"><Link href="/privacy-policy" className="block px-6 py-3 text-sm font-medium text-gray-700 hover:bg-brand-dark/5 hover:text-brand-dark" role="menuitem">Privacy Policy</Link></li>
-                  <li role="none"><Link href="/cookie-policy" className="block px-6 py-3 text-sm font-medium text-gray-700 hover:bg-brand-dark/5 hover:text-brand-dark" role="menuitem">Cookie Policy</Link></li>
-                  <li role="none"><Link href="/data-protection" className="block px-6 py-3 text-sm font-medium text-gray-700 hover:bg-brand-dark/5 hover:text-brand-dark" role="menuitem">Data Protection</Link></li>
-                  <li role="none"><Link href="/complaints-policy" className="block px-6 py-3 text-sm font-medium text-gray-700 hover:bg-brand-dark/5 hover:text-brand-dark" role="menuitem">Complaints Policy</Link></li>
-                </ul>
-              </div>
-            </div>
-
             <Link href="/contact" className={linkClass}>Contact Us</Link>
           </div>
 
-          <div className="hidden md:flex items-center">
+          <div className="hidden lg:flex items-center whitespace-nowrap">
             <button
               onClick={() => setIsApplyModalOpen(true)}
-              className="px-6 py-3 bg-brand-yellow text-black font-bold rounded-full hover:bg-brand-yellow/90 transition-colors text-sm flex items-center gap-2"
+              className={`bg-brand-yellow text-black font-bold rounded-full hover:bg-brand-yellow/90 transition-colors flex items-center gap-2 ${isBorderless ? 'px-10 py-2.5 text-lg' : 'px-6 py-3 text-sm'}`}
             >
               Apply Now
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" /></svg>
+              {isBorderless ? (
+                <span className="bg-brand-dark text-brand-yellow w-8 h-8 flex items-center justify-center rounded-full text-lg" aria-hidden="true">→</span>
+              ) : (
+                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" /></svg>
+              )}
             </button>
           </div>
 
           {/* Mobile menu button */}
-          <div className="flex items-center md:hidden">
+          <div className="flex items-center lg:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
               className="text-gray-700 hover:text-gray-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-dark rounded p-1"
@@ -165,10 +178,11 @@ export function Navbar() {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div id="mobile-menu" className="md:hidden bg-brand-cream px-4 pb-6 py-2 overflow-y-auto w-full absolute top-full left-0 shadow-lg border-t border-brand-dark/5">
+        <div id="mobile-menu" className="lg:hidden bg-brand-cream px-4 pb-6 py-2 overflow-y-auto w-full absolute top-full left-0 shadow-lg border-t border-brand-dark/5">
           <nav aria-label="Mobile navigation">
+              <Link onClick={() => setIsOpen(false)} href="/" className="block px-4 py-3 text-lg font-medium text-gray-700 hover:text-[#103623] hover:bg-white/50 rounded-xl">Home</Link>
             <div className="space-y-1 pt-2">
-              <div className="px-4 py-2 font-bold text-gray-900 text-lg">Our Products</div>
+              <div className="px-4 py-2 font-bold text-gray-900 text-lg">Our Services</div>
               <div className="flex flex-col pl-4 border-l-2 border-brand-yellow/30 ml-4 mb-2 space-y-1">
                 {services.map((service) => (
                   <Link key={service.id} onClick={() => setIsOpen(false)} href={`/products/${service.slug}`} className="block py-2 text-base font-medium text-gray-600 hover:text-brand-dark capitalize">
@@ -178,14 +192,10 @@ export function Navbar() {
               </div>
               <Link onClick={() => setIsOpen(false)} href="/about" className="block px-4 py-3 text-lg font-medium text-gray-700 hover:text-[#103623] hover:bg-white/50 rounded-xl">About Us</Link>
               <Link onClick={() => setIsOpen(false)} href="/blog" className="block px-4 py-3 text-lg font-medium text-gray-700 hover:text-[#103623] hover:bg-white/50 rounded-xl">Our Blog</Link>
-              <Link onClick={() => setIsOpen(false)} href="/privacy-policy" className="block px-4 py-3 text-lg font-medium text-gray-700 hover:text-[#103623] hover:bg-white/50 rounded-xl">Privacy Policy</Link>
-              <Link onClick={() => setIsOpen(false)} href="/cookie-policy" className="block px-4 py-3 text-lg font-medium text-gray-700 hover:text-[#103623] hover:bg-white/50 rounded-xl">Cookie Policy</Link>
-              <Link onClick={() => setIsOpen(false)} href="/data-protection" className="block px-4 py-3 text-lg font-medium text-gray-700 hover:text-[#103623] hover:bg-white/50 rounded-xl">Data Protection</Link>
-              <Link onClick={() => setIsOpen(false)} href="/complaints-policy" className="block px-4 py-3 text-lg font-medium text-gray-700 hover:text-[#103623] hover:bg-white/50 rounded-xl">Complaints Policy</Link>
               <Link onClick={() => setIsOpen(false)} href="/contact" className="block px-4 py-3 text-lg font-medium text-gray-700 hover:text-[#103623] hover:bg-white/50 rounded-xl">Contact Us</Link>
               <button
                 onClick={() => { setIsOpen(false); setIsApplyModalOpen(true); }}
-                className="flex items-center justify-center gap-2 px-6 py-3 text-sm font-bold text-black bg-brand-yellow hover:bg-brand-yellow/90 transition-colors rounded-full mt-6 w-full"
+                className={`flex items-center justify-center gap-2 font-bold text-black bg-brand-yellow hover:bg-brand-yellow/90 transition-colors rounded-full mt-6 w-full ${isBorderless ? 'px-10 py-4 text-lg' : 'px-6 py-3 text-sm'}`}
               >
                 Apply Now
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" /></svg>

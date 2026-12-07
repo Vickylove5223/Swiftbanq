@@ -1,17 +1,18 @@
 
 import type { Metadata } from 'next';
+import { PageHero } from '@/components/PageHero';
 
 export const metadata: Metadata = {
   title: 'Complaints Policy',
-  description: 'Swiftbanq Credit Solutions Complaints Policy — how to raise a complaint, our resolution process, timelines, and your right to escalate to the CBN and other regulatory bodies.',
+  description: 'SwiftBanq Credit Solutions Complaints Policy, how to raise a complaint, our resolution process, timelines, and your right to escalate to the CBN and other regulatory bodies.',
   alternates: {
     canonical: 'https://swiftbanq.com/complaints-policy',
   },
   openGraph: {
-    title: 'Complaints Policy | Swiftbanq Credit Solutions',
-    description: 'How to raise a complaint with Swiftbanq, our resolution process, timelines, and escalation rights.',
+    title: 'Complaints Policy | SwiftBanq Credit Solutions',
+    description: 'How to raise a complaint with SwiftBanq, our resolution process, timelines, and escalation rights.',
     url: 'https://swiftbanq.com/complaints-policy',
-    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'Swiftbanq Credit Solutions' }],
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'SwiftBanq Credit Solutions' }],
   },
   robots: {
     index: true,
@@ -21,19 +22,19 @@ export const metadata: Metadata = {
 
 export default function ComplaintsPolicyPage() {
   return (
-    <div className="w-full bg-transparent">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32">
-        <h1 className="text-4xl md:text-5xl lg:text-[4rem] font-heading font-medium tracking-tight mb-8">Complaints Policy</h1>
+    <div className="w-full bg-white">
+      <PageHero compact title="Complaints Policy" subtitle="How to raise a concern and how we resolve it." />
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
 
-        <div className="prose prose-lg max-w-none text-gray-700 space-y-8 font-medium">
+        <div className="prose prose-xl max-w-none text-xl sm:text-2xl leading-relaxed text-gray-700 space-y-8 font-medium">
           <p>
-            Swiftbanq Credit Solutions is committed to delivering excellent service to every client. We recognise, however, that there may be occasions when we fall short of your expectations. When that happens, we want to hear from you. Your feedback helps us improve, and every complaint is taken seriously.
+            SwiftBanq Credit Solutions is committed to delivering excellent service to every client. We recognise, however, that there may be occasions when we fall short of your expectations. When that happens, we want to hear from you. Your feedback helps us improve, and every complaint is taken seriously.
           </p>
           <p>
             This Complaints Policy sets out how you can raise a concern, what you can expect from us during the process, and what options are available to you if you remain dissatisfied after our review.
           </p>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">1. Our Commitment to You</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">1. Our Commitment to You</h2>
           <p>
             We are committed to handling all complaints:
           </p>
@@ -47,9 +48,9 @@ export default function ComplaintsPolicyPage() {
             We treat every complaint as an opportunity to learn and improve our services.
           </p>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">2. What Counts as a Complaint</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">2. What Counts as a Complaint</h2>
           <p>
-            A complaint is any expression of dissatisfaction — whether written or verbal — about our products, services, staff, processes, or decisions. This includes but is not limited to:
+            A complaint is any expression of dissatisfaction, whether written or verbal, about our products, services, staff, processes, or decisions. This includes but is not limited to:
           </p>
           <ul className="list-disc pl-6 space-y-2">
             <li>Errors or delays in processing loan or financing applications.</li>
@@ -63,7 +64,7 @@ export default function ComplaintsPolicyPage() {
             General enquiries or requests for information are not treated as complaints, though we handle these with the same level of care.
           </p>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">3. How to Make a Complaint</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">3. How to Make a Complaint</h2>
           <p>
             You may submit a complaint through any of the following channels:
           </p>
@@ -77,7 +78,7 @@ export default function ComplaintsPolicyPage() {
             All channels are monitored and complaints received through any of them will be logged and treated with equal priority.
           </p>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">4. Information to Include in Your Complaint</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">4. Information to Include in Your Complaint</h2>
           <p>
             To help us investigate and resolve your complaint as efficiently as possible, please provide the following details when submitting:
           </p>
@@ -92,7 +93,7 @@ export default function ComplaintsPolicyPage() {
             Providing complete information upfront helps us avoid unnecessary delays in resolving your complaint.
           </p>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">5. Our Resolution Process</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">5. Our Resolution Process</h2>
           <p>
             Once we receive your complaint, we follow a structured process to ensure it is handled fairly and thoroughly:
           </p>
@@ -111,7 +112,7 @@ export default function ComplaintsPolicyPage() {
             </li>
           </ul>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">6. Complaint Timelines Summary</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">6. Complaint Timelines Summary</h2>
           <ul className="list-disc pl-6 space-y-2">
             <li><strong>Acknowledgement:</strong> Within 24 hours of receipt.</li>
             <li><strong>Standard Resolution:</strong> Within 5 working days.</li>
@@ -119,7 +120,7 @@ export default function ComplaintsPolicyPage() {
             <li><strong>Final Response:</strong> No later than 30 calendar days from the date the complaint was received, in line with CBN consumer protection guidelines.</li>
           </ul>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">7. Escalation Within Swiftbanq</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">7. Escalation Within SwiftBanq</h2>
           <p>
             If you are not satisfied with the initial response provided by our customer resolution team, you may request that your complaint be escalated to our senior management for a further review. To escalate, simply reply to the resolution email or contact us directly, stating that you wish to escalate and the reasons for your dissatisfaction.
           </p>
@@ -127,9 +128,9 @@ export default function ComplaintsPolicyPage() {
             Senior management will conduct an independent review of your complaint and provide a final internal response within 7 working days of the escalation request.
           </p>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">8. External Escalation — Regulatory Bodies</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">8. External Escalation: Regulatory Bodies</h2>
           <p>
-            If you remain dissatisfied after exhausting our internal complaints process, you have the right to refer your complaint to the relevant regulatory authority. Swiftbanq Credit Solutions operates under the oversight of the Central Bank of Nigeria (CBN), and you may escalate unresolved complaints to:
+            If you remain dissatisfied after exhausting our internal complaints process, you have the right to refer your complaint to the relevant regulatory authority. SwiftBanq Credit Solutions operates under the oversight of the Central Bank of Nigeria (CBN), and you may escalate unresolved complaints to:
           </p>
           <ul className="list-none pl-0 space-y-2">
             <li><strong>Central Bank of Nigeria (CBN) Consumer Protection Department</strong></li>
@@ -141,7 +142,7 @@ export default function ComplaintsPolicyPage() {
             You may also contact the Consumer Protection Council (CPC) or seek independent legal advice if you believe your rights have been violated.
           </p>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">9. Confidentiality</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">9. Confidentiality</h2>
           <p>
             All complaints are treated with strict confidentiality. Information shared during the complaints process will only be used for the purpose of investigating and resolving your complaint, and will be handled in accordance with our Data Protection Policy and the Nigeria Data Protection Regulation (NDPR).
           </p>
@@ -149,7 +150,7 @@ export default function ComplaintsPolicyPage() {
             We will not disclose your complaint details to any third party without your consent, except where required by law or regulation.
           </p>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">10. Complaints Record and Continuous Improvement</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">10. Complaints Record and Continuous Improvement</h2>
           <p>
             We maintain a comprehensive record of all complaints received, including their nature, the outcome, and the time taken to resolve them. This data is reviewed regularly by our management team to identify recurring issues, systemic weaknesses, and opportunities to improve our products and services.
           </p>
@@ -157,7 +158,7 @@ export default function ComplaintsPolicyPage() {
             We also submit complaints data to the CBN as required under applicable consumer protection regulations.
           </p>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">11. Unreasonable or Vexatious Complaints</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">11. Unreasonable or Vexatious Complaints</h2>
           <p>
             While we are committed to investigating all complaints fairly, we reserve the right to decline to investigate or continue investigating a complaint that is deemed to be frivolous, vexatious, or made in bad faith. In such cases, we will notify you in writing of our decision and the reasons for it.
           </p>
@@ -165,14 +166,14 @@ export default function ComplaintsPolicyPage() {
             This does not affect your right to refer the matter to the CBN or other relevant regulatory bodies.
           </p>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">12. Contact Us</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">12. Contact Us</h2>
           <p>
             For all complaints and related enquiries, please reach out to our Customer Resolution Team:
           </p>
           <ul className="list-none pl-0 space-y-1">
             <li><strong>Email:</strong> complaints@swiftbanq.com</li>
             <li><strong>General Enquiries:</strong> info@swiftbanq.com</li>
-            <li><strong>Address:</strong> Swiftbanq Credit Solutions, Lagos, Nigeria</li>
+            <li><strong>Address:</strong> SwiftBanq Credit Solutions, Lagos, Nigeria</li>
             <li><strong>Business Hours:</strong> Monday – Friday, 8:00am – 5:00pm WAT</li>
           </ul>
           <p>

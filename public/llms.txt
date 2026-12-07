@@ -1,6 +1,6 @@
-# Swiftbanq Credit Solutions
+# SwiftBanq Credit Solutions
 
-Swiftbanq Credit Solutions is a Lagos-based Non-Bank Financial Institution offering credit and investment services for SMEs, businesses, professionals, and individuals in Nigeria.
+SwiftBanq Credit Solutions is a Lagos-based Non-Bank Financial Institution offering credit and investment services for SMEs, businesses, professionals, and individuals in Nigeria.
 
 ## Website
 
@@ -66,6 +66,6 @@ Structured investment and treasury products with competitive returns, flexible t
 
 ## Compliance and Values
 
-Swiftbanq operates under applicable Nigerian lending and data protection requirements. The company emphasizes people-first service, integrity, excellence, innovation, customer focus, and professionalism.
+SwiftBanq operates under applicable Nigerian lending and data protection requirements. The company emphasizes people-first service, integrity, excellence, innovation, customer focus, and professionalism.
 
 For detailed policies, see the website privacy policy, data protection policy, cookie policy, and complaints policy.

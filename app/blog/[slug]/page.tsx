@@ -3,6 +3,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { guidesData } from '@/lib/guidesData';
+import { CopyLinkButton } from '@/components/CopyLinkButton';
+import { Mail } from 'lucide-react';
 
 export function generateStaticParams() {
   return guidesData.map((guide) => ({
@@ -24,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     },
     openGraph: {
       type: 'article',
-      title: `${guide.title} | Swiftbanq Credit Solutions`,
+      title: `${guide.title} | SwiftBanq Credit Solutions`,
       description: guide.excerpt,
       url,
       publishedTime: guide.date,
@@ -37,29 +39,47 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   };
 }
 
-// Extremely basic markdown to HTML converter for the mock data
-function renderContent(markdown: string) {
-  let html = markdown
-    .replace(/^### (.*$)/gim, '<h3 class="text-2xl font-bold text-brand-dark mt-8 mb-4">$1</h3>')
-    .replace(/^## (.*$)/gim, '<h2 class="text-3xl font-bold text-brand-dark mt-10 mb-6">$1</h2>')
-    .replace(/^\*\*([^]*?)\*\*/gim, '<strong>$1</strong>')
-    .replace(/^\- (.*$)/gim, '<li class="ml-4 mb-2 list-disc">$1</li>')
-    .replace(/\n\n/g, '<br/>')
-    .replace(/<br\/>(<li)/g, '$1') // cleanup lists
-    .replace(/(<li.*<\/li>)/gim, '<ul class="mb-6">$1</ul>')
-    .replace(/<\/ul><ul class="mb-6">/g, ''); // merge adjacent uls
-  
-  // Wrap stray paragraphs
-  html = html.split('<br/>').map(p => {
-    p = p.trim();
-    if (p && !p.startsWith('<h') && !p.startsWith('<ul')) {
-      return `<p class="mb-6 text-lg text-gray-600 leading-relaxed">${p}</p>`;
-    }
-    return p;
-  }).join('');
+type Block =
+  | { t: 'h2' | 'h3' | 'h4'; text: string; id: string }
+  | { t: 'p'; text: string }
+  | { t: 'ul'; items: string[] };
 
-  return { __html: html };
+const slugify = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+
+function parseContent(md: string): Block[] {
+  const blocks: Block[] = [];
+  let list: string[] | null = null;
+  const flush = () => { if (list) { blocks.push({ t: 'ul', items: list }); list = null; } };
+  for (const raw of md.split('\n')) {
+    const line = raw.trim();
+    if (!line) { flush(); continue; }
+    const h = /^(#{2,4})\s+(.*)$/.exec(line);
+    if (h) {
+      flush();
+      const t = (['h2', 'h3', 'h4'] as const)[h[1].length - 2];
+      blocks.push({ t, text: h[2], id: slugify(h[2]) });
+    } else if (line.startsWith('- ')) {
+      (list ??= []).push(line.slice(2));
+    } else {
+      flush();
+      blocks.push({ t: 'p', text: line });
+    }
+  }
+  flush();
+  return blocks;
 }
+
+function Inline({ text }: { text: string }) {
+  return (
+    <>
+      {text.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
+        part.startsWith('**') ? <strong key={i} className="font-bold text-brand-dark">{part.slice(2, -2)}</strong> : part
+      )}
+    </>
+  );
+}
+
+const SITE = 'https://swiftbanq.com';
 
 export default async function GuidePostPage({ params }: { params: Promise<{ slug: string }> }) {
   const resolvedParams = await params;
@@ -69,104 +89,168 @@ export default async function GuidePostPage({ params }: { params: Promise<{ slug
     notFound();
   }
 
+  const blocks = parseContent(guide.content);
+  const tocLevel = blocks.filter((b) => b.t === 'h2').length >= 2 ? 'h2' : 'h3';
+  const toc = blocks.filter((b): b is Extract<Block, { id: string }> => b.t === tocLevel);
+  const url = `${SITE}/blog/${guide.slug}`;
+  const shareBtn = 'flex h-10 w-10 items-center justify-center rounded-full border border-white/30 text-white hover:bg-white/15 transition-colors';
+  const dateLabel = new Date(guide.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+
+  const related = guidesData
+    .filter((g) => g.slug !== guide.slug)
+    .sort((a, b) => (a.category === guide.category ? -1 : 1) - (b.category === guide.category ? -1 : 1))
+    .slice(0, 3);
+
   return (
-    <article className="w-full bg-transparent pb-24 pt-6 md:pt-10">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Back Link */}
-        <Link href="/blog" className="inline-flex items-center text-sm font-bold text-brand-dark hover:text-brand-yellow transition-colors mb-10">
-          <svg className="w-4 h-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M15 19l-7-7 7-7" /></svg>
-          Back to all blog posts
-        </Link>
+    <article className="w-full bg-white pb-24">
+      {/* Hero */}
+      <section className="bg-white pb-3 sm:pb-4">
+        <div className="max-w-[1600px] mx-auto px-3 sm:px-4 lg:px-5">
+          <div className="rounded-[28px] sm:rounded-[36px] lg:rounded-[44px] bg-[#07302f] px-4 sm:px-6 lg:px-10 py-12 sm:py-16 lg:py-20">
+            <div className="max-w-5xl mx-auto flex flex-col items-center text-center">
+              <Link href="/blog" className="inline-flex items-center text-base font-semibold text-white/80 hover:text-white transition-colors mb-8">
+                <svg className="w-4 h-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M15 19l-7-7 7-7" /></svg>
+                All articles
+              </Link>
+              <span className="inline-flex items-center px-4 py-1.5 rounded-full bg-brand-yellow text-sm font-bold tracking-wide text-brand-dark uppercase mb-6">{guide.category}</span>
+              <h1 className="text-4xl sm:text-5xl lg:text-[4.25rem] font-heading font-extrabold text-white tracking-tight leading-[1.06]">
+                {guide.title}
+              </h1>
+              <p className="mt-6 text-lg sm:text-xl font-medium text-white/80">{dateLabel} · {guide.readTime}</p>
+            </div>
 
-        {/* Header */}
-        <header className="mb-12">
-          <div className="flex items-center gap-4 text-sm text-gray-500 font-semibold mb-6">
-            <span className="bg-brand-cream px-3 py-1 rounded-full text-brand-dark">{guide.category}</span>
-            <span>{new Date(guide.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</span>
-            <span>•</span>
-            <span>{guide.readTime}</span>
-          </div>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-medium text-brand-dark tracking-tight leading-tight mb-8">
-            {guide.title}
-          </h1>
-          <p className="text-xl text-gray-600 leading-relaxed font-medium">
-            {guide.excerpt}
-          </p>
-        </header>
-
-        {/* Cover Image */}
-        <div className="relative h-[400px] md:h-[500px] w-full rounded-3xl overflow-hidden mb-16 shadow-lg">
-          <Image 
-            src={guide.coverImage} 
-            alt={guide.title} 
-            fill 
-            className="object-cover"
-            unoptimized
-          />
-        </div>
-
-        {/* Content */}
-        <div 
-          className="prose prose-lg max-w-none text-gray-600"
-          dangerouslySetInnerHTML={renderContent(guide.content)}
-        />
-
-        {/* Call to action */}
-        <div className="mt-20 bg-brand-yellow rounded-3xl p-8 sm:p-12 text-center">
-          <h2 className="text-3xl font-heading font-medium text-brand-dark mb-4">Ready to take the next step?</h2>
-          <p className="text-lg text-brand-dark/80 mb-8 max-w-2xl mx-auto">
-            Apply for our fast and flexible financing solutions today and get the support you need to reach your goals.
-          </p>
-          <Link href="/apply" className="inline-flex items-center justify-center px-6 py-3 bg-brand-dark text-white font-bold text-sm rounded-full hover:bg-brand-dark/90 transition-colors">
-            Apply Now
-          </Link>
-        </div>
-
-        {/* Related Guides */}
-        {(() => {
-          const related = guidesData
-            .filter((g) => g.slug !== guide.slug)
-            .sort((a, b) => (a.category === guide.category ? -1 : 1) - (b.category === guide.category ? -1 : 1))
-            .slice(0, 3);
-          if (related.length === 0) return null;
-          return (
-            <div className="mt-20">
-              <h2 className="text-3xl font-heading font-medium text-brand-dark mb-10 tracking-tight">Related Posts</h2>
-              <div className="grid md:grid-cols-3 gap-8">
-                {related.map((r) => (
-                  <Link key={r.slug} href={`/blog/${r.slug}`} className="group block h-full">
-                    <div className="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 h-full flex flex-col">
-                      <div className="relative h-44 w-full overflow-hidden">
-                        <Image
-                          src={r.coverImage}
-                          alt={r.title}
-                          fill
-                          className="object-cover group-hover:scale-105 transition-transform duration-500"
-                          unoptimized
-                        />
-                        <div className="absolute top-3 left-3 bg-white/90 backdrop-blur-sm px-2.5 py-0.5 rounded-full text-xs font-bold text-brand-dark">
-                          {r.category}
-                        </div>
-                      </div>
-                      <div className="p-6 flex flex-col flex-1">
-                        <h3 className="text-lg font-bold text-brand-dark mb-2 leading-snug group-hover:text-brand-yellow transition-colors">
-                          {r.title}
-                        </h3>
-                        <p className="text-gray-500 text-sm line-clamp-2 flex-1">{r.excerpt}</p>
-                        <div className="mt-4 flex items-center font-bold text-brand-dark group-hover:text-brand-yellow transition-colors text-sm">
-                          Read post
-                          <svg className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 5l7 7-7 7" /></svg>
-                        </div>
-                      </div>
-                    </div>
-                  </Link>
-                ))}
+            <div className="max-w-5xl mx-auto mt-12 pt-6 border-t border-white/20 flex flex-wrap items-center justify-between gap-4">
+              <div className="flex items-center gap-3">
+                <Image src="/images/author-ifeoluwa.jpg" alt="Ifeoluwa Ajetomobi" width={44} height={44} className="h-11 w-11 rounded-full object-cover border border-white/30" />
+                <div className="text-left">
+                  <div className="font-bold text-white">Ifeoluwa Ajetomobi</div>
+                  <div className="text-sm text-white/70">Product Expert at SwiftBanq</div>
+                </div>
+              </div>
+              <div className="flex items-center gap-2" aria-label="Share this article">
+                <a className={shareBtn} aria-label="Share on X" target="_blank" rel="noopener noreferrer" href={`https://twitter.com/intent/tweet?url=${encodeURIComponent(url)}&text=${encodeURIComponent(guide.title)}`}>
+                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.5 8.6L23 22h-6.8l-5.3-6.9L4.8 22H1.7l8-9.2L1.2 2h7l4.8 6.3zm-1.2 18h1.9L6.4 3.9H4.4z" /></svg>
+                </a>
+                <a className={shareBtn} aria-label="Share on LinkedIn" target="_blank" rel="noopener noreferrer" href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`}>
+                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z" /></svg>
+                </a>
+                <a className={shareBtn} aria-label="Share by email" href={`mailto:?subject=${encodeURIComponent(guide.title)}&body=${encodeURIComponent(url)}`}>
+                  <Mail className="w-4 h-4" />
+                </a>
+                <CopyLinkButton className={shareBtn} />
               </div>
             </div>
-          );
-        })()}
+          </div>
+        </div>
+      </section>
 
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Cover */}
+        <div className="relative h-[280px] sm:h-[420px] lg:h-[560px] w-full rounded-[2rem] overflow-hidden mt-6 sm:mt-8">
+          <Image src={guide.coverImage} alt={guide.title} fill priority className="object-cover" unoptimized />
+        </div>
+
+        {/* Body: contents + article */}
+        <div className="mt-12 lg:mt-16 grid lg:grid-cols-[260px_minmax(0,1fr)] gap-10 lg:gap-16 max-w-6xl mx-auto">
+          <aside className="hidden lg:block">
+            {toc.length > 1 && (
+              <nav className="sticky top-8">
+                <div className="text-xs font-bold tracking-widest uppercase text-gray-500 mb-4">In this story</div>
+                <ol className="space-y-3 border-l border-gray-300">
+                  {toc.map((t) => (
+                    <li key={t.id}>
+                      <a href={`#${t.id}`} className="block pl-4 -ml-px border-l border-transparent text-base font-medium text-gray-600 hover:text-brand-dark hover:border-brand-dark transition-colors leading-snug">{t.text}</a>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
+            )}
+          </aside>
+
+          <div className="min-w-0 max-w-3xl">
+            <p className="text-2xl sm:text-3xl text-brand-dark font-medium leading-snug mb-10">{guide.excerpt}</p>
+
+            {blocks.map((b, i) => {
+              if (b.t === 'h2') return <h2 key={i} id={b.id} className="scroll-mt-8 font-heading text-3xl sm:text-4xl font-extrabold tracking-tight text-brand-dark mt-14 mb-5">{b.text}</h2>;
+              if (b.t === 'h3') return <h3 key={i} id={b.id} className="scroll-mt-8 font-heading text-2xl sm:text-3xl font-extrabold tracking-tight text-brand-dark mt-12 mb-4">{b.text}</h3>;
+              if (b.t === 'h4') return <h4 key={i} id={b.id} className="font-heading text-xl sm:text-2xl font-extrabold tracking-tight text-brand-dark mt-8 mb-3">{b.text}</h4>;
+              if (b.t === 'ul') return (
+                <ul key={i} className="mb-6 rounded-3xl border border-gray-300 divide-y divide-gray-300 overflow-hidden">
+                  {b.items.map((it, j) => (
+                    <li key={j} className="flex gap-4 p-5 sm:p-6 text-xl text-gray-600 font-medium leading-snug">
+                      <span className="mt-2 h-3 w-3 shrink-0 rounded-full bg-brand-yellow border border-brand-dark" />
+                      <span><Inline text={it} /></span>
+                    </li>
+                  ))}
+                </ul>
+              );
+              return <p key={i} className="mb-6 text-xl text-gray-600 font-medium leading-relaxed"><Inline text={b.text} /></p>;
+            })}
+
+            {/* Author */}
+            <div className="mt-12 pt-8 border-t border-gray-300 flex items-center gap-4">
+              <Image src="/images/author-ifeoluwa.jpg" alt="Ifeoluwa Ajetomobi" width={56} height={56} className="h-14 w-14 rounded-full object-cover border border-gray-300" />
+              <div>
+                <div className="font-heading font-extrabold text-brand-dark text-xl">Ifeoluwa Ajetomobi</div>
+                <div className="text-gray-600 font-medium">Product Expert at SwiftBanq</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Call to action */}
+        <div className="relative overflow-hidden mt-20 bg-brand-yellow rounded-[2rem] p-8 sm:p-12 text-center">
+          <div className="absolute top-0 h-[800px] w-[550px] pointer-events-none select-none z-0 opacity-40" style={{ left: '-440px' }}>
+            <Image src="/pattern 4.svg" alt="" fill className="object-cover object-left-top invert" />
+            <div className="absolute inset-y-0 right-0 w-20 bg-gradient-to-r from-transparent to-[#FFF500]" />
+            <div className="absolute bottom-0 left-0 right-0 h-48 bg-gradient-to-t from-[#FFF500] to-transparent" />
+          </div>
+          <div className="absolute top-0 h-[800px] w-[550px] pointer-events-none select-none z-0 opacity-40 scale-x-[-1]" style={{ right: '-440px' }}>
+            <Image src="/pattern 4.svg" alt="" fill className="object-cover object-left-top invert" />
+            <div className="absolute inset-y-0 right-0 w-20 bg-gradient-to-r from-transparent to-[#FFF500]" />
+            <div className="absolute bottom-0 left-0 right-0 h-48 bg-gradient-to-t from-[#FFF500] to-transparent" />
+          </div>
+          <div className="relative z-10">
+
+          <h2 className="text-4xl sm:text-5xl font-heading font-extrabold tracking-tight text-brand-dark mb-4">Ready to take the next step?</h2>
+          <p className="text-xl sm:text-2xl font-medium text-brand-dark/80 mb-8 max-w-2xl mx-auto">
+            Apply for our fast and flexible financing solutions today and get the support you need to reach your goals.
+          </p>
+          <Link href="/apply" className="inline-flex items-center justify-center px-10 py-4 bg-brand-dark text-white font-bold text-lg rounded-full hover:bg-brand-dark/90 transition-colors">
+            Apply Now
+          </Link>
+          </div>
+        </div>
+
+        {/* More stories */}
+        {related.length > 0 && (
+          <div className="mt-20">
+            <div className="flex items-end justify-between gap-4 mb-10">
+              <h2 className="text-4xl sm:text-5xl font-heading font-extrabold text-brand-dark tracking-tight">More guides</h2>
+              <Link href="/blog" className="font-bold text-brand-dark text-lg hover:underline underline-offset-4 whitespace-nowrap">View all guides →</Link>
+            </div>
+            <div className="grid md:grid-cols-3 gap-8">
+              {related.map((r) => (
+                <Link key={r.slug} href={`/blog/${r.slug}`} className="group block h-full">
+                  <div className="bg-white rounded-[2rem] overflow-hidden border border-gray-300 hover:border-brand-dark transition-colors duration-300 h-full flex flex-col">
+                    <div className="p-8 flex flex-col flex-1">
+                      <h3 className="font-heading text-2xl font-extrabold tracking-tight text-brand-dark mb-3 leading-tight group-hover:underline underline-offset-4">{r.title}</h3>
+                      <p className="text-gray-600 text-lg font-medium line-clamp-2 flex-1">{r.excerpt}</p>
+                      <div className="mt-6 flex items-center font-bold text-brand-dark text-lg group-hover:underline underline-offset-4">
+                        Read guide
+                        <svg className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 5l7 7-7 7" /></svg>
+                      </div>
+                    </div>
+                    <div className="relative h-60 w-full overflow-hidden">
+                      <Image src={r.coverImage} alt={r.title} fill className="object-cover group-hover:scale-105 transition-transform duration-500" unoptimized />
+                      <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-bold text-brand-dark">{r.category}</div>
+                    </div>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     </article>
   );

@@ -1,7 +1,9 @@
 'use client';
 
 import { useState, useEffect, useRef } from 'react';
-import { Mail, Phone, MapPin, Send, CheckCircle, AlertCircle, Loader2, X } from 'lucide-react';
+import { PageHero } from '@/components/PageHero';
+import { CONTACT_ICONS } from '@/components/ServiceIcons';
+import { Send, CheckCircle, AlertCircle, Loader2, X } from 'lucide-react';
 
 type FormState = {
   firstName: string;
@@ -72,7 +74,7 @@ function FieldError({ id, message }: { id: string; message?: string }) {
 }
 
 function inputClass(hasError: boolean) {
-  return `w-full px-4 py-3 rounded-lg border outline-none transition-colors bg-white text-gray-900 placeholder-gray-500 ${
+  return `w-full px-4 py-3 rounded-2xl border outline-none transition-colors bg-white text-gray-900 placeholder-gray-500 ${
     hasError
       ? 'border-red-500 focus:ring-2 focus:ring-red-300 focus:border-red-500'
       : 'border-gray-300 focus:ring-2 focus:ring-brand-yellow focus:border-brand-yellow'
@@ -80,7 +82,7 @@ function inputClass(hasError: boolean) {
 }
 
 function selectClass(hasError: boolean) {
-  return `w-full px-4 py-3 rounded-lg border outline-none transition-colors bg-white text-gray-900 ${
+  return `w-full px-4 py-3 rounded-2xl border outline-none transition-colors bg-white text-gray-900 ${
     hasError
       ? 'border-red-500 focus:ring-2 focus:ring-red-300 focus:border-red-500'
       : 'border-gray-300 focus:ring-2 focus:ring-brand-yellow focus:border-brand-yellow'
@@ -171,62 +173,59 @@ export function ContactForm() {
   };
 
   return (
-    <div className="w-full">
-      {/* Header Section */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="mb-12">
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Contact Us</h1>
-          <p className="text-xl text-gray-600 max-w-2xl">
-            Have questions about our financial solutions? Get in touch with our team any services enquiry you have needs for.
-          </p>
-        </div>
+    <div className="w-full bg-white">
+      <PageHero title="Contact Us" subtitle="Have a question about our financial solutions? Our team is ready to help." />
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
 
         {/* Quick Contact Info */}
-        <div className="grid md:grid-cols-3 gap-8 mb-16 pb-12 border-b border-gray-200">
+        <div className="grid lg:grid-cols-3 gap-10 mb-16 pb-12 border-b border-gray-200">
           {/* Phone */}
           <div className="flex items-start gap-4">
-            <div className="w-10 h-10 flex items-center justify-center shrink-0">
-              <Phone className="w-6 h-6 text-gray-900" />
+            <div className="w-16 h-16 shrink-0">
+              {CONTACT_ICONS.phone({ className: "w-full h-full" })}
             </div>
-            <div>
-              <a href="tel:+2347086429380" className="text-gray-900 font-medium hover:text-brand-yellow transition-colors">
+            <div className="min-w-0">
+              <a href="tel:+2347086429380" className="text-brand-dark text-xl sm:text-2xl font-bold hover:underline underline-offset-4 transition-colors break-all">
                 +234 708 642 9380
               </a>
-              <p className="text-gray-600 text-sm">Available Mon-Fri, 9am-5pm</p>
+              <p className="text-gray-600 text-lg sm:text-xl font-medium mt-1">Available Mon-Fri, 9am-5pm</p>
             </div>
           </div>
 
           {/* Email */}
           <div className="flex items-start gap-4">
-            <div className="w-10 h-10 flex items-center justify-center shrink-0">
-              <Mail className="w-6 h-6 text-gray-900" />
+            <div className="w-16 h-16 shrink-0">
+              {CONTACT_ICONS.mail({ className: "w-full h-full" })}
             </div>
-            <div>
-              <a href="mailto:enquiries@swiftbanq.com" className="text-gray-900 font-medium hover:text-brand-yellow transition-colors">
+            <div className="min-w-0">
+              <a href="mailto:enquiries@swiftbanq.com" className="text-brand-dark text-xl sm:text-2xl font-bold hover:underline underline-offset-4 transition-colors break-all">
                 enquiries@swiftbanq.com
               </a>
-              <p className="text-gray-600 text-sm">We respond within 24 hours</p>
+              <p className="text-gray-600 text-lg sm:text-xl font-medium mt-1">We respond within 24 hours</p>
             </div>
           </div>
 
           {/* Address */}
           <div className="flex items-start gap-4">
-            <div className="w-10 h-10 flex items-center justify-center shrink-0">
-              <MapPin className="w-6 h-6 text-gray-900" />
+            <div className="w-16 h-16 shrink-0">
+              {CONTACT_ICONS.pin({ className: "w-full h-full" })}
             </div>
-            <div>
-              <p className="text-gray-900 font-medium">6, Babatunde Jose Street</p>
-              <p className="text-gray-600 text-sm">Off Ademola Adetokunbo V.I, Lagos</p>
+            <div className="min-w-0">
+              <p className="text-brand-dark text-xl sm:text-2xl font-bold">6, Babatunde Jose Street</p>
+              <p className="text-gray-600 text-lg sm:text-xl font-medium mt-1">Off Ademola Adetokunbo V.I, Lagos</p>
             </div>
           </div>
         </div>
 
         {/* Form Section */}
         <div className="mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-12">Or fill out the form below</h2>
+          <h2 className="text-3xl md:text-4xl font-heading font-extrabold tracking-tight text-gray-900 mb-10">Or fill out the form below</h2>
 
           <div className="flex justify-center">
-            <div className="w-full max-w-2xl">
+            <div className="relative isolate w-full max-w-3xl pt-4">
+              {/* Stacked brand-yellow card peeking out from behind, same as the service calculator */}
+              <div className="absolute top-0 inset-x-6 sm:inset-x-8 h-full -z-10 rounded-[2.5rem] border border-brand-dark bg-brand-yellow" aria-hidden="true" />
+              <div className="rounded-[2rem] border border-gray-300 bg-white p-6 sm:p-8 lg:p-10">
               {/* Success State */}
               {status === 'success' ? (
                 <div ref={successRef} className="flex flex-col items-center justify-center text-center py-16 space-y-4">
@@ -239,7 +238,7 @@ export function ContactForm() {
                   </p>
                   <button
                     onClick={() => setStatus('idle')}
-                    className="mt-4 px-6 py-3 bg-brand-yellow text-brand-dark rounded-lg font-bold text-sm hover:bg-brand-yellow/90 transition-colors"
+                    className="mt-4 px-6 py-3 bg-brand-yellow text-brand-dark rounded-full font-bold text-base hover:bg-brand-yellow/90 transition-colors"
                   >
                     Send Another Message
                   </button>
@@ -466,7 +465,7 @@ export function ContactForm() {
                   <button
                     type="submit"
                     disabled={status === 'loading'}
-                    className="w-full inline-flex justify-center items-center px-6 py-3 bg-gray-900 text-white rounded-lg font-bold text-sm hover:bg-gray-800 transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
+                    className="w-full inline-flex justify-center items-center px-6 py-3 bg-brand-yellow text-brand-dark rounded-full font-bold text-lg hover:bg-brand-yellow/90 transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
                   >
                     {status === 'loading' ? (
                       <>
@@ -482,7 +481,23 @@ export function ContactForm() {
                   </button>
                 </form>
               )}
+              </div>
             </div>
+          </div>
+        </div>
+
+        {/* Map */}
+        <div className="mt-16 md:mt-20">
+          <h2 className="text-3xl md:text-4xl font-heading font-extrabold tracking-tight text-gray-900 mb-10">Find us</h2>
+          <div className="overflow-hidden rounded-[2rem] border border-gray-300 h-[360px] sm:h-[460px] lg:h-[560px]">
+            <iframe
+              title="SwiftBanq Credit Solutions office location, 6 Babatunde Jose Street, Victoria Island, Lagos"
+              src="https://www.google.com/maps?q=6+Babatunde+Jose+Street,+Victoria+Island,+Lagos,+Nigeria&output=embed"
+              className="h-full w-full border-0"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
           </div>
         </div>
       </div>

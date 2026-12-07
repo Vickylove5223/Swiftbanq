@@ -14,7 +14,7 @@ function PersonalLoanScreen() {
   return (
     <div className="px-8 pt-6 pb-8 bg-gradient-to-b from-gray-50 to-white h-full relative">
       <h3 className="text-2xl font-bold text-gray-900 leading-tight">Hi James,</h3>
-      <p className="text-gray-500 mb-8">Welcome to Swiftbanq!</p>
+      <p className="text-gray-500 mb-8">Welcome to SwiftBanq!</p>
 
       <p className="text-xs font-bold text-gray-400 tracking-widest uppercase mb-1">Total Approved</p>
       <div className="text-5xl font-light text-gray-900 tracking-tight mb-2 flex items-start">
@@ -51,7 +51,7 @@ function PersonalLoanScreen() {
           <Briefcase className="w-6 h-6 text-brand-dark" />
         </div>
         <div>
-          <div className="text-sm font-bold text-gray-900 mb-1">Active Loan — <span className="text-brand-dark">₦375 million</span></div>
+          <div className="text-sm font-bold text-gray-900 mb-1">Active Loan: <span className="text-brand-dark">₦375 million</span></div>
           <p className="text-xs text-gray-500 leading-relaxed font-medium">
             Next repayment is due in 5 days.
           </p>
@@ -136,7 +136,7 @@ function BusinessLoanScreen() {
         <svg className="w-3 h-3 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
         </svg>
-        APPROVED — ACTIVE
+        APPROVED: ACTIVE
       </div>
 
       {/* Feature list */}
@@ -160,7 +160,7 @@ function BusinessLoanScreen() {
           <Briefcase className="w-6 h-6 text-brand-dark" />
         </div>
         <div>
-          <div className="text-sm font-bold text-gray-900 mb-1">Fast Approval — <span className="text-brand-dark">48 hrs</span></div>
+          <div className="text-sm font-bold text-gray-900 mb-1">Fast Approval: <span className="text-brand-dark">48 hrs</span></div>
           <p className="text-xs text-gray-500 leading-relaxed font-medium">
             Dedicated relationship manager assigned.
           </p>
@@ -200,7 +200,7 @@ export function HeroMockup() {
         {/* iOS Header */}
         <div className="flex justify-between items-center px-6 pt-4 pb-2">
           <div className="relative h-7 w-32">
-            <Image src="/SBQ_Logo.svg" alt="Swiftbanq" fill className="object-contain object-left" />
+            <Image src="/SBQ_Logo.svg" alt="SwiftBanq" fill className="object-contain object-left" />
           </div>
           <div className="flex flex-col justify-center gap-[3px]">
             <div className="w-4 h-[2px] bg-gray-900 rounded-full"></div>

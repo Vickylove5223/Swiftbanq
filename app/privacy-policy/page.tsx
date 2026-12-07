@@ -1,17 +1,18 @@
 
 import type { Metadata } from 'next';
+import { PageHero } from '@/components/PageHero';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'Swiftbanq Credit Solutions Privacy Policy — how we collect, use, share, and protect your personal information in compliance with the Nigeria Data Protection Regulation (NDPR).',
+  description: 'SwiftBanq Credit Solutions Privacy Policy, how we collect, use, share, and protect your personal information in compliance with the Nigeria Data Protection Regulation (NDPR).',
   alternates: {
     canonical: 'https://swiftbanq.com/privacy-policy',
   },
   openGraph: {
-    title: 'Privacy Policy | Swiftbanq Credit Solutions',
-    description: 'How Swiftbanq collects, uses, and protects your personal data in compliance with Nigerian data protection laws.',
+    title: 'Privacy Policy | SwiftBanq Credit Solutions',
+    description: 'How SwiftBanq collects, uses, and protects your personal data in compliance with Nigerian data protection laws.',
     url: 'https://swiftbanq.com/privacy-policy',
-    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'Swiftbanq Credit Solutions' }],
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'SwiftBanq Credit Solutions' }],
   },
   robots: {
     index: true,
@@ -21,24 +22,24 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicyPage() {
   return (
-    <div className="w-full bg-transparent">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32">
-        <h1 className="text-4xl md:text-5xl lg:text-[4rem] font-heading font-medium tracking-tight mb-8">Privacy Policy</h1>
+    <div className="w-full bg-white">
+      <PageHero compact title="Privacy Policy" subtitle="How we collect, use and protect your personal information." />
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
 
-        <div className="prose prose-lg max-w-none text-gray-700 space-y-8 font-medium">
+        <div className="prose prose-xl max-w-none text-xl sm:text-2xl leading-relaxed text-gray-700 space-y-8 font-medium">
           <p>
-            At Swiftbanq Credit Solutions, we are committed to protecting your privacy and handling your personal information with care and transparency. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website, apply for our services, or interact with us in any capacity.
+            At SwiftBanq Credit Solutions, we are committed to protecting your privacy and handling your personal information with care and transparency. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website, apply for our services, or interact with us in any capacity.
           </p>
           <p>
             This policy applies to all personal information we collect and process, whether online or offline, and should be read alongside our Data Protection Policy, which provides additional detail on our data protection practices and your rights under the Nigeria Data Protection Regulation (NDPR).
           </p>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">1. Information We Collect</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">1. Information We Collect</h2>
           <p>
             We collect personal information that you provide directly to us, as well as information that is automatically collected when you use our services or visit our website. The types of information we may collect include:
           </p>
 
-          <h3 className="text-xl font-semibold text-brand-dark mt-8 mb-3">Personal Identification Information</h3>
+          <h3 className="text-2xl sm:text-3xl font-bold font-heading text-brand-dark mt-8 mb-3">Personal Identification Information</h3>
           <ul className="list-disc pl-6 space-y-2">
             <li>Full name, date of birth, and gender.</li>
             <li>National Identification Number (NIN) and Bank Verification Number (BVN).</li>
@@ -46,14 +47,14 @@ export default function PrivacyPolicyPage() {
             <li>Photographs and biometric data (where required for identity verification).</li>
           </ul>
 
-          <h3 className="text-xl font-semibold text-brand-dark mt-8 mb-3">Contact Information</h3>
+          <h3 className="text-2xl sm:text-3xl font-bold font-heading text-brand-dark mt-8 mb-3">Contact Information</h3>
           <ul className="list-disc pl-6 space-y-2">
             <li>Email address, phone number, and mobile number.</li>
             <li>Residential address, postal address, and business address.</li>
             <li>Emergency contact details and next of kin information.</li>
           </ul>
 
-          <h3 className="text-xl font-semibold text-brand-dark mt-8 mb-3">Financial Information</h3>
+          <h3 className="text-2xl sm:text-3xl font-bold font-heading text-brand-dark mt-8 mb-3">Financial Information</h3>
           <ul className="list-disc pl-6 space-y-2">
             <li>Bank account details, including account numbers and banking history.</li>
             <li>Credit history, credit scores, and reports from credit bureaus.</li>
@@ -63,7 +64,7 @@ export default function PrivacyPolicyPage() {
             <li>Transaction records and payment information.</li>
           </ul>
 
-          <h3 className="text-xl font-semibold text-brand-dark mt-8 mb-3">Business Information (for SME clients)</h3>
+          <h3 className="text-2xl sm:text-3xl font-bold font-heading text-brand-dark mt-8 mb-3">Business Information (for SME clients)</h3>
           <ul className="list-disc pl-6 space-y-2">
             <li>Business registration details and Corporate Affairs Commission (CAC) documents.</li>
             <li>Financial statements, business plans, and cash flow projections.</li>
@@ -71,7 +72,7 @@ export default function PrivacyPolicyPage() {
             <li>Business bank account information and transaction history.</li>
           </ul>
 
-          <h3 className="text-xl font-semibold text-brand-dark mt-8 mb-3">Technical and Usage Information</h3>
+          <h3 className="text-2xl sm:text-3xl font-bold font-heading text-brand-dark mt-8 mb-3">Technical and Usage Information</h3>
           <ul className="list-disc pl-6 space-y-2">
             <li>IP address, browser type and version, and device identifiers.</li>
             <li>Operating system, screen resolution, and time zone settings.</li>
@@ -79,7 +80,7 @@ export default function PrivacyPolicyPage() {
             <li>Cookies and similar tracking technologies (see our Cookie Policy for details).</li>
           </ul>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">2. How We Collect Information</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">2. How We Collect Information</h2>
           <p>
             We collect information through various methods:
           </p>
@@ -90,12 +91,12 @@ export default function PrivacyPolicyPage() {
             <li><strong>From public sources:</strong> Such as business registries, court records, and regulatory databases.</li>
           </ul>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">3. How We Use Your Information</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">3. How We Use Your Information</h2>
           <p>
             We use your personal information for the following purposes:
           </p>
 
-          <h3 className="text-xl font-semibold text-brand-dark mt-8 mb-3">Service Provision</h3>
+          <h3 className="text-2xl sm:text-3xl font-bold font-heading text-brand-dark mt-8 mb-3">Service Provision</h3>
           <ul className="list-disc pl-6 space-y-2">
             <li>Processing and evaluating loan and financing applications.</li>
             <li>Conducting credit assessments and risk evaluations.</li>
@@ -104,7 +105,7 @@ export default function PrivacyPolicyPage() {
             <li>Providing customer support and responding to enquiries.</li>
           </ul>
 
-          <h3 className="text-xl font-semibold text-brand-dark mt-8 mb-3">Legal and Regulatory Compliance</h3>
+          <h3 className="text-2xl sm:text-3xl font-bold font-heading text-brand-dark mt-8 mb-3">Legal and Regulatory Compliance</h3>
           <ul className="list-disc pl-6 space-y-2">
             <li>Verifying your identity and conducting Know Your Customer (KYC) checks.</li>
             <li>Complying with Anti-Money Laundering (AML) and Counter-Terrorism Financing (CTF) requirements.</li>
@@ -112,7 +113,7 @@ export default function PrivacyPolicyPage() {
             <li>Responding to legal requests and court orders.</li>
           </ul>
 
-          <h3 className="text-xl font-semibold text-brand-dark mt-8 mb-3">Risk Management and Security</h3>
+          <h3 className="text-2xl sm:text-3xl font-bold font-heading text-brand-dark mt-8 mb-3">Risk Management and Security</h3>
           <ul className="list-disc pl-6 space-y-2">
             <li>Detecting, investigating, and preventing fraud and financial crime.</li>
             <li>Monitoring transactions for suspicious activity.</li>
@@ -120,7 +121,7 @@ export default function PrivacyPolicyPage() {
             <li>Conducting internal audits and risk assessments.</li>
           </ul>
 
-          <h3 className="text-xl font-semibold text-brand-dark mt-8 mb-3">Communication and Marketing</h3>
+          <h3 className="text-2xl sm:text-3xl font-bold font-heading text-brand-dark mt-8 mb-3">Communication and Marketing</h3>
           <ul className="list-disc pl-6 space-y-2">
             <li>Sending service-related notifications and account updates.</li>
             <li>Providing information about new products and services (with your consent).</li>
@@ -128,7 +129,7 @@ export default function PrivacyPolicyPage() {
             <li>Personalising your experience with our services.</li>
           </ul>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">4. Legal Basis for Processing</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">4. Legal Basis for Processing</h2>
           <p>
             We process your personal information based on the following legal grounds:
           </p>
@@ -139,7 +140,7 @@ export default function PrivacyPolicyPage() {
             <li><strong>Legitimate interests:</strong> Where processing is necessary for our legitimate business interests, provided this does not override your fundamental rights and freedoms.</li>
           </ul>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">5. Data Security</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">5. Data Security</h2>
           <p>
             We implement comprehensive security measures to protect your personal information against unauthorised access, alteration, disclosure, or destruction. Our security measures include:
           </p>
@@ -155,12 +156,12 @@ export default function PrivacyPolicyPage() {
             While we implement robust security measures, no system is completely secure. We encourage you to protect your account credentials and notify us immediately of any suspected unauthorised access.
           </p>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">6. Sharing Your Information</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">6. Sharing Your Information</h2>
           <p>
             We do not sell, rent, or trade your personal information to third parties for marketing purposes. However, we may share your information with the following categories of recipients:
           </p>
 
-          <h3 className="text-xl font-semibold text-brand-dark mt-8 mb-3">Regulatory and Government Bodies</h3>
+          <h3 className="text-2xl sm:text-3xl font-bold font-heading text-brand-dark mt-8 mb-3">Regulatory and Government Bodies</h3>
           <ul className="list-disc pl-6 space-y-2">
             <li>Central Bank of Nigeria (CBN) and other financial regulators.</li>
             <li>National Information Technology Development Agency (NITDA).</li>
@@ -168,7 +169,7 @@ export default function PrivacyPolicyPage() {
             <li>Tax authorities and other government agencies.</li>
           </ul>
 
-          <h3 className="text-xl font-semibold text-brand-dark mt-8 mb-3">Financial Services Partners</h3>
+          <h3 className="text-2xl sm:text-3xl font-bold font-heading text-brand-dark mt-8 mb-3">Financial Services Partners</h3>
           <ul className="list-disc pl-6 space-y-2">
             <li>Credit bureaus for credit reporting and assessment purposes.</li>
             <li>Banks and payment processors for transaction processing.</li>
@@ -176,7 +177,7 @@ export default function PrivacyPolicyPage() {
             <li>Debt collection agencies (in case of default).</li>
           </ul>
 
-          <h3 className="text-xl font-semibold text-brand-dark mt-8 mb-3">Service Providers</h3>
+          <h3 className="text-2xl sm:text-3xl font-bold font-heading text-brand-dark mt-8 mb-3">Service Providers</h3>
           <ul className="list-disc pl-6 space-y-2">
             <li>Technology providers for system hosting and maintenance.</li>
             <li>Identity verification and KYC service providers.</li>
@@ -188,7 +189,7 @@ export default function PrivacyPolicyPage() {
             All third parties with whom we share your information are required to maintain appropriate security measures and use your information only for the specified purposes.
           </p>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">7. Data Retention</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">7. Data Retention</h2>
           <p>
             We retain your personal information only for as long as necessary to fulfil the purposes for which it was collected, including satisfying legal, regulatory, and business requirements. Our retention periods include:
           </p>
@@ -200,7 +201,7 @@ export default function PrivacyPolicyPage() {
             <li><strong>Website usage data:</strong> Up to two (2) years for analytics purposes.</li>
           </ul>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">8. Your Rights</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">8. Your Rights</h2>
           <p>
             Under the Nigeria Data Protection Regulation (NDPR), you have the following rights:
           </p>
@@ -217,7 +218,7 @@ export default function PrivacyPolicyPage() {
             To exercise these rights, please contact our Data Protection Officer at dpo@swiftbanq.com. We will respond to your request within 30 days.
           </p>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">9. Cookies and Tracking Technologies</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">9. Cookies and Tracking Technologies</h2>
           <p>
             Our website uses cookies and similar technologies to enhance your browsing experience and analyse website usage. We use:
           </p>
@@ -231,7 +232,7 @@ export default function PrivacyPolicyPage() {
             You can manage cookie preferences through your browser settings. Disabling certain cookies may affect website functionality.
           </p>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">10. International Transfers</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">10. International Transfers</h2>
           <p>
             We may transfer your personal data outside Nigeria to service providers or business partners. When we do so, we ensure appropriate safeguards are in place, including:
           </p>
@@ -241,7 +242,7 @@ export default function PrivacyPolicyPage() {
             <li>Implementation of additional security measures where necessary.</li>
           </ul>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">11. Changes to This Policy</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">11. Changes to This Policy</h2>
           <p>
             We may update this Privacy Policy from time to time to reflect changes in our practices, technology, or legal requirements. When we make material changes, we will:
           </p>
@@ -254,14 +255,14 @@ export default function PrivacyPolicyPage() {
             We encourage you to review this policy periodically to stay informed about how we protect your information.
           </p>
 
-          <h2 className="text-2xl font-bold text-brand-dark mt-12 mb-4">12. Contact Us</h2>
+          <h2 className="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-brand-dark mt-14 mb-5">12. Contact Us</h2>
           <p>
             If you have questions, concerns, or requests regarding this Privacy Policy or our privacy practices, please contact us:
           </p>
           <ul className="list-none pl-0 space-y-1">
             <li><strong>Data Protection Officer:</strong> dpo@swiftbanq.com</li>
             <li><strong>General Enquiries:</strong> info@swiftbanq.com</li>
-            <li><strong>Address:</strong> Swiftbanq Credit Solutions, Lagos, Nigeria</li>
+            <li><strong>Address:</strong> SwiftBanq Credit Solutions, Lagos, Nigeria</li>
             <li><strong>Business Hours:</strong> Monday – Friday, 8:00am – 5:00pm WAT</li>
           </ul>
           <p>
