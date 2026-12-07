@@ -66,7 +66,7 @@ function validateForm(form: FormState): FormErrors {
 function FieldError({ id, message }: { id: string; message?: string }) {
   if (!message) return null;
   return (
-    <p id={id} role="alert" className="flex items-center gap-1.5 text-red-600 text-sm mt-1.5">
+    <p id={id} role="alert" className="flex items-center gap-1.5 text-red-600 text-base mt-1.5">
       <AlertCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
       {message}
     </p>
@@ -74,7 +74,7 @@ function FieldError({ id, message }: { id: string; message?: string }) {
 }
 
 function inputClass(hasError: boolean) {
-  return `w-full px-4 py-3 rounded-2xl border outline-none transition-colors bg-white text-gray-900 placeholder-gray-500 ${
+  return `w-full px-4 py-3.5 rounded-2xl border outline-none transition-colors bg-white text-brand-dark text-lg placeholder-gray-500 ${
     hasError
       ? 'border-red-500 focus:ring-2 focus:ring-red-300 focus:border-red-500'
       : 'border-gray-300 focus:ring-2 focus:ring-brand-yellow focus:border-brand-yellow'
@@ -82,7 +82,7 @@ function inputClass(hasError: boolean) {
 }
 
 function selectClass(hasError: boolean) {
-  return `w-full px-4 py-3 rounded-2xl border outline-none transition-colors bg-white text-gray-900 ${
+  return `w-full px-4 py-3.5 rounded-2xl border outline-none transition-colors bg-white text-brand-dark text-lg ${
     hasError
       ? 'border-red-500 focus:ring-2 focus:ring-red-300 focus:border-red-500'
       : 'border-gray-300 focus:ring-2 focus:ring-brand-yellow focus:border-brand-yellow'
@@ -232,13 +232,13 @@ export function ContactForm() {
                   <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center">
                     <CheckCircle className="w-10 h-10 text-green-600" />
                   </div>
-                  <h3 className="text-2xl font-bold text-gray-900">Message Sent!</h3>
-                  <p className="text-gray-600 max-w-sm">
+                  <h3 className="text-4xl sm:text-5xl font-heading font-extrabold tracking-tight text-brand-dark">Message Sent!</h3>
+                  <p className="text-gray-600 text-xl sm:text-2xl font-medium leading-snug max-w-md">
                     Thank you for reaching out. Our team will get back to you within 24 hours.
                   </p>
                   <button
                     onClick={() => setStatus('idle')}
-                    className="mt-4 px-6 py-3 bg-brand-yellow text-brand-dark rounded-full font-bold text-base hover:bg-brand-yellow/90 transition-colors"
+                    className="mt-4 px-8 py-4 bg-brand-yellow text-brand-dark rounded-full font-bold text-lg hover:bg-brand-yellow/90 transition-colors"
                   >
                     Send Another Message
                   </button>
@@ -249,15 +249,15 @@ export function ContactForm() {
                   {status === 'error' && (
                     <div className="flex items-start gap-3 bg-red-50 border border-red-200 text-red-700 rounded-lg px-4 py-3" role="alert">
                       <AlertCircle className="w-5 h-5 shrink-0 mt-0.5" aria-hidden="true" />
-                      <p className="text-sm">{submitErrorMsg}</p>
+                      <p className="text-base">{submitErrorMsg}</p>
                     </div>
                   )}
 
                   {/* First Name and Last Name */}
                   <div className="grid md:grid-cols-2 gap-6">
                     <div>
-                      <label htmlFor="firstName" className="block text-sm font-medium text-gray-900 mb-2">
-                        First Name <span className="text-red-500" aria-hidden="true">*</span>
+                      <label htmlFor="firstName" className="block text-lg font-bold text-brand-dark mb-2">
+                        First Name
                       </label>
                       <input
                         type="text"
@@ -276,8 +276,8 @@ export function ContactForm() {
                       <FieldError id="firstName-error" message={errors.firstName} />
                     </div>
                     <div>
-                      <label htmlFor="lastName" className="block text-sm font-medium text-gray-900 mb-2">
-                        Last Name <span className="text-red-500" aria-hidden="true">*</span>
+                      <label htmlFor="lastName" className="block text-lg font-bold text-brand-dark mb-2">
+                        Last Name
                       </label>
                       <input
                         type="text"
@@ -300,8 +300,8 @@ export function ContactForm() {
                   {/* Email and Phone */}
                   <div className="grid md:grid-cols-2 gap-6">
                     <div>
-                      <label htmlFor="email" className="block text-sm font-medium text-gray-900 mb-2">
-                        Email Address <span className="text-red-500" aria-hidden="true">*</span>
+                      <label htmlFor="email" className="block text-lg font-bold text-brand-dark mb-2">
+                        Email Address
                       </label>
                       <input
                         type="email"
@@ -320,7 +320,7 @@ export function ContactForm() {
                       <FieldError id="email-error" message={errors.email} />
                     </div>
                     <div>
-                      <label htmlFor="phone" className="block text-sm font-medium text-gray-900 mb-2">
+                      <label htmlFor="phone" className="block text-lg font-bold text-brand-dark mb-2">
                         Phone Number
                       </label>
                       <input
@@ -342,8 +342,8 @@ export function ContactForm() {
 
                   {/* Inquiry Purpose - Multi Select Cards */}
                   <div>
-                    <label className="block text-sm font-medium text-gray-900 mb-2">
-                      Inquiry Purpose <span className="text-red-500" aria-hidden="true">*</span>
+                    <label className="block text-lg font-bold text-brand-dark mb-2">
+                      Inquiry Purpose
                     </label>
                     <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
                       {[
@@ -371,15 +371,15 @@ export function ContactForm() {
                               setErrors((prev) => ({ ...prev, inquiryType: newErrors.inquiryType }));
                             }
                           }}
-                          className={`flex items-center justify-start text-left p-3 px-4 rounded-lg border transition-colors ${
+                          className={`flex items-center justify-start text-left p-4 rounded-2xl border transition-all ${
                             form.inquiryType.includes(option)
-                              ? 'bg-brand-yellow/10 border-brand-yellow text-brand-dark font-medium ring-1 ring-brand-yellow'
-                              : 'bg-white border-gray-200 text-gray-600 hover:border-gray-300'
+                              ? 'bg-brand-yellow/20 border-brand-dark text-brand-dark font-bold ring-1 ring-brand-dark'
+                              : 'bg-white border-gray-300 text-gray-700 hover:border-brand-dark'
                           } ${!!errors.inquiryType ? 'border-red-500' : ''}`}
                         >
-                          <div className={`w-4 h-4 mr-2.5 shrink-0 rounded-full border flex items-center justify-center transition-colors ${
+                          <div className={`w-5 h-5 mr-3 shrink-0 rounded-full border-2 flex items-center justify-center transition-colors ${
                             form.inquiryType.includes(option) 
-                              ? 'bg-brand-yellow border-brand-yellow text-brand-dark' 
+                              ? 'bg-brand-yellow border-brand-dark text-brand-dark' 
                               : 'bg-white border-gray-300'
                           }`}>
                             {form.inquiryType.includes(option) && (
@@ -388,7 +388,7 @@ export function ContactForm() {
                               </svg>
                             )}
                           </div>
-                          <span className="text-sm">{option}</span>
+                          <span className="text-base sm:text-lg font-semibold">{option}</span>
                         </button>
                       ))}
                     </div>
@@ -397,8 +397,8 @@ export function ContactForm() {
 
                   {/* Description */}
                   <div>
-                    <label htmlFor="description" className="block text-sm font-medium text-gray-900 mb-2">
-                      Description that fits you <span className="text-red-500" aria-hidden="true">*</span>
+                    <label htmlFor="description" className="block text-lg font-bold text-brand-dark mb-2">
+                      Description that fits you
                     </label>
                     <select
                       id="description"
@@ -422,7 +422,7 @@ export function ContactForm() {
 
                   {/* Organization */}
                   <div>
-                    <label htmlFor="organization" className="block text-sm font-medium text-gray-900 mb-2">
+                    <label htmlFor="organization" className="block text-lg font-bold text-brand-dark mb-2">
                       Organization
                     </label>
                     <input
@@ -443,8 +443,8 @@ export function ContactForm() {
 
                   {/* Message */}
                   <div>
-                    <label htmlFor="message" className="block text-sm font-medium text-gray-900 mb-2">
-                      Message <span className="text-red-500" aria-hidden="true">*</span>
+                    <label htmlFor="message" className="block text-lg font-bold text-brand-dark mb-2">
+                      Message
                     </label>
                     <textarea
                       id="message"
@@ -465,7 +465,7 @@ export function ContactForm() {
                   <button
                     type="submit"
                     disabled={status === 'loading'}
-                    className="w-full inline-flex justify-center items-center px-6 py-3 bg-brand-yellow text-brand-dark rounded-full font-bold text-lg hover:bg-brand-yellow/90 transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
+                    className="w-full inline-flex justify-center items-center px-6 py-4 bg-brand-yellow text-brand-dark rounded-full font-bold text-lg hover:bg-brand-yellow/90 transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
                   >
                     {status === 'loading' ? (
                       <>
