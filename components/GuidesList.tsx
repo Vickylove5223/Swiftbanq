@@ -37,7 +37,7 @@ export function GuidesList() {
                 <Image 
                   src={guide.coverImage} 
                   alt={guide.title} 
-                  fill 
+                  fill sizes="(min-width: 1024px) 420px, (min-width: 768px) 50vw, 100vw" 
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-sm font-bold text-brand-dark">

@@ -20,7 +20,7 @@ export function FooterCtaButtons({ whatsappHref }: { whatsappHref: string }) {
         className="px-8 py-4 rounded-full border border-white/40 text-white font-medium hover:bg-white/10 transition-colors flex items-center justify-center gap-2.5 w-full sm:w-auto text-lg"
       >
         <WhatsAppIcon className="w-6 h-6" />
-        Talk To Support
+        Talk To Us
       </Link>
     </div>
   );

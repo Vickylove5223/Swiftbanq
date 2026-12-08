@@ -61,6 +61,7 @@ export function SmeServiceCards() {
                 src={card.image}
                 alt={card.alt}
                 fill
+                sizes="(min-width: 1024px) 450px, 100vw"
                 className="object-cover"
                 referrerPolicy="no-referrer"
               />

@@ -347,11 +347,13 @@ export function ContactForm() {
                     </label>
                     <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
                       {[
-                        "SME Financing",
+                        "Personal Loans",
+                        "LPO Financing",
+                        "Contract & Bridge Financing",
                         "Asset Financing",
-                        "Digital Lending",
-                        "Investment",
-                        "Equipment Financing",
+                        "Car-Backed Loan",
+                        "Invoice Discounting",
+                        "Investments",
                         "General Inquiry"
                       ].map((option) => (
                         <button

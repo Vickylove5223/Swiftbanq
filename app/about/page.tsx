@@ -7,7 +7,7 @@ import { ABOUT_ICONS } from '@/components/ServiceIcons';
 
 export const metadata: Metadata = {
   title: 'About Us',
-  description: 'SwiftBanq Credit Solutions is a licensed NBFI in Lagos, Nigeria. Learn about our mission to close the financial gap for SMEs and individuals through fast, fair, and structured credit products.',
+  description: 'SwiftBanq Credit Solutions is a licensed NBFI in Lagos, Nigeria. Learn about our mission to close the financial gap for businesses and individuals through fast, fair, and structured credit products.',
   alternates: {
     canonical: 'https://swiftbanq.com/about',
   },
@@ -45,7 +45,7 @@ export default function AboutPage() {
             <div className="w-full grid lg:grid-cols-2 gap-10 lg:gap-16 items-start text-gray-600 text-xl sm:text-2xl lg:text-3xl font-medium leading-snug">
               <div className="space-y-6">
               <p>
-                We serve SMEs, salary earners and businesses that need a financial partner who moves at their pace.
+                We serve salary earners and businesses that need a financial partner who moves at their pace.
               </p>
               <p>
                 Fast, fair and structured credit, built for the real economy.
@@ -150,6 +150,7 @@ export default function AboutPage() {
               src="/team.jpg"
               alt="SwiftBanq Credit Solutions team collaborating on Digital Lending"
               fill
+              sizes="(min-width: 1024px) 640px, 100vw"
               className="object-cover"
               referrerPolicy="no-referrer"
             />

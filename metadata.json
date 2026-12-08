@@ -1,6 +1,6 @@
 {
   "name": "SwiftBanq Credit Solutions",
-  "description": "A licensed Non-Bank Financial Institution (NBFI) in Lagos, Nigeria offering SME Financing, Asset Financing, Digital Lending, and Treasury Services.",
+  "description": "A licensed Non-Bank Financial Institution (NBFI) in Lagos, Nigeria offering Asset Financing, Digital Lending, and Treasury Services.",
   "url": "https://swiftbanq.com",
   "type": "FinancialService",
   "location": "Lagos, Nigeria",
@@ -12,7 +12,7 @@
     "dpo": "dpo@swiftbanq.com"
   },
   "services": [
-    "SME Financing",
+    "Car-Backed Loan",
     "Asset Financing",
     "Digital Lending",
     "Treasury Services"
@@ -23,7 +23,6 @@
     "/why-us",
     "/contact",
     "/services",
-    "/services/sme-financing",
     "/services/asset-financing",
     "/services/digital-lending",
     "/services/treasury-services",

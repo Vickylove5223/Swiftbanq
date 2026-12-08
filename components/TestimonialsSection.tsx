@@ -4,10 +4,10 @@ import { Check, Quote, Star } from 'lucide-react';
 const testimonials = [
   {
     title: 'Secured capital seamlessly',
-    quote: "SwiftBanq's SME loan helped us buy the equipment our business operation needed, and we repay comfortably over time.",
+    quote: "SwiftBanq's asset loan helped us buy the equipment our business operation needed, and we repay comfortably over time.",
     name: 'Chinedu K.',
     avatar: '/images/face-3.jpg',
-    role: 'SME Financing Client',
+    role: 'Asset Financing Client',
   },
   {
     title: 'Perfectly structured payments',

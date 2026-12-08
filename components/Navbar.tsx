@@ -3,24 +3,26 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { Menu, X, ChevronDown, ArrowUpRight } from 'lucide-react';
-import { SERVICE_ICONS } from '@/components/ServiceIcons';
+import { SERVICE_ICONS, TAG_ICONS } from '@/components/ServiceIcons';
 import { useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { ApplyModal } from '@/components/ApplyModal';
-import { services } from '@/lib/services';
 
-const serviceMeta: Record<string, { label: string; blurb: string }> = {
-  'sme-loans': { label: 'Personal & SME Loans', blurb: 'Personal loans, and loans for SMEs to buy assets' },
-  'lpo-financing': { label: 'LPO Financing', blurb: 'Fund purchase orders and deliver on time' },
-  'asset-financing': { label: 'Asset Financing', blurb: 'Vehicles, equipment and machinery' },
-  'invoice-discounting': { label: 'Invoice Discounting', blurb: 'Turn unpaid invoices into cash' },
-  'investments': { label: 'Investments', blurb: 'Grow your money with fixed returns' },
-};
+// Menu entries: every service, plus Contract & Bridge (served from the LPO Financing page).
+type MenuItem = { key: string; href: string; label: string; blurb: string; iconKey: string; icons: 'service' | 'tag' };
+const menuItems: MenuItem[] = [
+  { key: 'personal-loans', href: '/services/personal-loans', label: 'Personal Loans', blurb: 'Quick loans for salary earners', iconKey: 'personal-loans', icons: 'service' },
+  { key: 'lpo-financing', href: '/services/lpo-financing', label: 'LPO Financing', blurb: 'Finance your purchase orders', iconKey: 'lpo-financing', icons: 'service' },
+  { key: 'contract-bridge', href: '/services/contract-bridge', label: 'Contract & Bridge', blurb: 'Keep active projects moving', iconKey: 'contract-bridge', icons: 'service' },
+  { key: 'asset-financing', href: '/services/asset-financing', label: 'Asset Financing', blurb: 'Vehicles, equipment and machinery', iconKey: 'asset-financing', icons: 'service' },
+  { key: 'invoice-discounting', href: '/services/invoice-discounting', label: 'Invoice Discounting', blurb: 'Turn unpaid invoices into cash', iconKey: 'invoice-discounting', icons: 'service' },
+  { key: 'investments', href: '/services/investments', label: 'Investments', blurb: 'Grow your money with fixed returns', iconKey: 'investments', icons: 'service' },
+];
 
 export function Navbar() {
   const pathname = usePathname();
   const isHome = false;
-  const isProductPage = pathname?.startsWith('/products/');
+  const isProductPage = pathname?.startsWith('/services/');
   const isBorderless = true;
   const isAbsoluteHeader = isHome;
   const [isOpen, setIsOpen] = useState(false);
@@ -112,13 +114,12 @@ export function Navbar() {
               >
                 <div className="rounded-[1.75rem] border border-gray-200 bg-white p-3 shadow-[0_20px_50px_-12px_rgba(0,0,0,0.25)]">
                   <ul role="menu" aria-orientation="vertical" className="grid grid-cols-2 gap-1">
-                    {services.map((service) => {
-                      const meta = serviceMeta[service.slug];
-                      const Icon = SERVICE_ICONS[service.slug];
+                    {menuItems.map((item) => {
+                      const Icon = (item.icons === 'tag' ? TAG_ICONS : SERVICE_ICONS)[item.iconKey];
                       return (
-                        <li key={service.id} role="none">
+                        <li key={item.key} role="none">
                           <Link
-                            href={`/products/${service.slug}`}
+                            href={item.href}
                             role="menuitem"
                             onClick={() => { if (closeTimer.current) clearTimeout(closeTimer.current); setIsServicesOpen(false); }}
                             className="group/item flex items-center gap-4 rounded-2xl p-3 transition-colors hover:bg-brand-gray"
@@ -127,8 +128,8 @@ export function Navbar() {
                               {Icon && <Icon className="h-10 w-10" />}
                             </span>
                             <span className="min-w-0 flex-1">
-                              <span className="block text-base font-bold text-brand-dark leading-tight">{meta?.label ?? service.id.replace('-', ' ')}</span>
-                              <span className="mt-0.5 block text-sm font-medium text-gray-600 leading-snug">{meta?.blurb}</span>
+                              <span className="block text-base font-bold text-brand-dark leading-tight">{item.label}</span>
+                              <span className="mt-0.5 block text-sm font-medium text-gray-600 leading-snug">{item.blurb}</span>
                             </span>
                             <ArrowUpRight className="h-5 w-5 shrink-0 text-gray-400 opacity-0 transition-opacity group-hover/item:opacity-100" aria-hidden="true" />
                           </Link>
@@ -184,9 +185,9 @@ export function Navbar() {
             <div className="space-y-1 pt-2">
               <div className="px-4 py-2 font-bold text-gray-900 text-lg">Our Services</div>
               <div className="flex flex-col pl-4 border-l-2 border-brand-yellow/30 ml-4 mb-2 space-y-1">
-                {services.map((service) => (
-                  <Link key={service.id} onClick={() => setIsOpen(false)} href={`/products/${service.slug}`} className="block py-2 text-base font-medium text-gray-600 hover:text-brand-dark capitalize">
-                    {service.id.replace('-', ' ')}
+                {menuItems.map((item) => (
+                  <Link key={item.key} onClick={() => setIsOpen(false)} href={item.href} className="block py-2 text-base font-medium text-gray-600 hover:text-brand-dark">
+                    {item.label}
                   </Link>
                 ))}
               </div>

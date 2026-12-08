@@ -12,13 +12,14 @@ const WHATSAPP =
 
 const columns = [
   {
-    title: 'Products',
+    title: 'Services',
     links: [
-      { href: '/products/sme-loans', label: 'SME Financing' },
-      { href: '/products/asset-financing', label: 'Asset Financing' },
-      { href: '/products/asset-financing', label: 'Equipment Financing' },
-      { href: '/products/sme-loans', label: 'Digital Lending' },
-      { href: '/products/investments', label: 'Investment' },
+      { href: '/services/personal-loans', label: 'Personal Loans' },
+      { href: '/services/lpo-financing', label: 'LPO Financing' },
+      { href: '/services/contract-bridge', label: 'Contract & Bridge Financing' },
+      { href: '/services/asset-financing', label: 'Asset Financing' },
+      { href: '/services/invoice-discounting', label: 'Invoice Discounting' },
+      { href: '/services/investments', label: 'Investments' },
     ],
   },
   {
@@ -53,13 +54,13 @@ export function Footer() {
       <section aria-label="Get started with SwiftBanq" className="relative bg-brand-dark py-32 md:py-40 overflow-hidden">
         {/* Pattern - Left */}
         <div className="absolute top-0 h-[800px] w-[550px] pointer-events-none select-none z-0 opacity-40" style={{ left: '-440px' }}>
-          <Image src="/pattern 4.svg" alt="SwiftBanq Credit Solutions Design Elements" fill className="object-cover object-left-top" />
+          <Image src="/pattern-4.webp" alt="" aria-hidden="true" sizes="550px" fill className="object-cover object-left-top" />
           <div className="absolute inset-y-0 right-0 w-20 bg-gradient-to-r from-transparent to-[#1a1a1a]" />
           <div className="absolute bottom-0 left-0 right-0 h-48 bg-gradient-to-t from-[#1a1a1a] to-transparent" />
         </div>
         {/* Pattern - Right (mirrored) */}
         <div className="absolute top-0 h-[800px] w-[550px] pointer-events-none select-none z-0 opacity-40 scale-x-[-1]" style={{ right: '-440px' }}>
-          <Image src="/pattern 4.svg" alt="SwiftBanq Credit Solutions Footer Pattern" fill className="object-cover object-left-top" />
+          <Image src="/pattern-4.webp" alt="" aria-hidden="true" sizes="550px" fill className="object-cover object-left-top" />
           <div className="absolute inset-y-0 right-0 w-20 bg-gradient-to-r from-transparent to-[#1a1a1a]" />
           <div className="absolute bottom-0 left-0 right-0 h-48 bg-gradient-to-t from-[#1a1a1a] to-transparent" />
         </div>
@@ -148,11 +149,6 @@ export function Footer() {
 
               <div className="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-base text-white/65 font-medium">
                 <p>Copyright &copy; {new Date().getFullYear()} SwiftBanq Credit Solutions. All rights reserved.</p>
-                <div className="flex gap-5">
-                  <Link href="/privacy-policy" className="hover:text-brand-yellow transition-colors">Privacy</Link>
-                  <Link href="/cookie-policy" className="hover:text-brand-yellow transition-colors">Cookies</Link>
-                  <Link href="/complaints-policy" className="hover:text-brand-yellow transition-colors">Complaints</Link>
-                </div>
               </div>
             </div>
           </div>

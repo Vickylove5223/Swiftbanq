@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const service = services.find((s) => s.slug === slug);
   if (!service) return { title: 'Service Not Found', robots: { index: false } };
 
-  const url = `https://swiftbanq.com/products/${service.slug}`;
-  const image = service.heroImage.startsWith('http') ? service.heroImage : '/og-image.jpg';
+  const url = `https://swiftbanq.com/services/${service.slug}`;
+  const image = `/og/${service.slug}.jpg`;
   return {
     title: service.heroTitle,
     description: service.heroSubtitle,
@@ -54,7 +54,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     notFound();
   }
 
-  const pageUrl = `https://swiftbanq.com/products/${service.slug}`;
+  const pageUrl = `https://swiftbanq.com/services/${service.slug}`;
   const schema = [
     {
       '@context': 'https://schema.org',

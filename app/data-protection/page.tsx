@@ -58,7 +58,7 @@ export default function DataProtectionPage() {
             <li><strong>Identity Data:</strong> Full name, date of birth, gender, national identification number (NIN), Bank Verification Number (BVN), and government-issued ID details.</li>
             <li><strong>Contact Data:</strong> Email address, phone number, residential and business address.</li>
             <li><strong>Financial Data:</strong> Bank account details, credit history, income information, loan repayment records, and transaction history.</li>
-            <li><strong>Business Data:</strong> Business registration details, CAC documents, financial statements, and other information relevant to SME or asset financing applications.</li>
+            <li><strong>Business Data:</strong> Business registration details, CAC documents, financial statements, and other information relevant to asset financing applications.</li>
             <li><strong>Technical Data:</strong> IP address, browser type and version, device identifiers, time zone settings, and browsing activity on our website.</li>
             <li><strong>Usage Data:</strong> Information about how you use our website and services, including pages visited and actions taken.</li>
             <li><strong>Communications Data:</strong> Records of correspondence, enquiries, and feedback submitted to us.</li>

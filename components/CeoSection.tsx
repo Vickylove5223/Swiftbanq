@@ -31,6 +31,7 @@ export function CeoSection() {
                 src="/images/ceo.jpeg"
                 alt="Olawale Osundele, Founder & CEO, SwiftBanq"
                 fill
+                sizes="(min-width: 1024px) 480px, 100vw"
                 className="object-cover object-top"
                 referrerPolicy="no-referrer"
               />

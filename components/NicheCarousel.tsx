@@ -19,7 +19,7 @@ const SLIDES: Slide[] = [
     alt: 'Contractors and engineers on a construction site with heavy equipment',
   },
   {
-    niche: 'SMEs',
+    niche: 'Business owners',
     line: 'Loans to purchase the assets your business needs to grow.',
     src: '/image-01.jpg',
     alt: 'Small business owner reviewing documents at her desk',
@@ -99,7 +99,7 @@ export function NicheCarousel() {
               alt={s.alt}
               fill
               sizes="(min-width: 1280px) 1216px, 100vw"
-              quality={90}
+              quality={80}
               className="object-cover"
               priority={i === 0}
             />

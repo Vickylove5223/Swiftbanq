@@ -64,7 +64,7 @@ export default function PrivacyPolicyPage() {
             <li>Transaction records and payment information.</li>
           </ul>
 
-          <h3 className="text-2xl sm:text-3xl font-bold font-heading text-brand-dark mt-8 mb-3">Business Information (for SME clients)</h3>
+          <h3 className="text-2xl sm:text-3xl font-bold font-heading text-brand-dark mt-8 mb-3">Business Information (for business clients)</h3>
           <ul className="list-disc pl-6 space-y-2">
             <li>Business registration details and Corporate Affairs Commission (CAC) documents.</li>
             <li>Financial statements, business plans, and cash flow projections.</li>

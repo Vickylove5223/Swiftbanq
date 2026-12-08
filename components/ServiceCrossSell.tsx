@@ -20,7 +20,7 @@ export function ServiceCrossSell() {
             <p className="text-gray-400 font-medium mb-10 text-lg">Build credit on your terms<br />with our business cards.</p>
             <div className="mt-auto">
               <Link 
-                href="/products/business-loans" 
+                href="/services/business-loans" 
                 className="bg-brand-yellow text-brand-dark px-6 py-3 rounded-full font-bold text-sm hover:scale-105 transition-transform inline-block"
               >
                 Get Started
@@ -34,7 +34,7 @@ export function ServiceCrossSell() {
             <p className="text-gray-500 font-medium mb-10 text-lg">Flexible funding tailored to<br />your business needs.</p>
             <div className="mt-auto">
               <Link 
-                href="/products/lpo-financing" 
+                href="/services/lpo-financing" 
                 className="bg-brand-yellow text-brand-dark px-6 py-3 rounded-full font-bold text-sm hover:scale-105 transition-transform inline-block"
               >
                 Get Started

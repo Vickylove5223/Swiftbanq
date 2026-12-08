@@ -126,7 +126,7 @@ function BusinessLoanScreen() {
   return (
     <div className="px-8 pt-6 pb-8 bg-gradient-to-b from-gray-50 to-white h-full relative">
       <h3 className="text-2xl font-bold text-gray-900 leading-tight">Business Finance</h3>
-      <p className="text-gray-500 mb-6">SME & Corporate Solutions</p>
+      <p className="text-gray-500 mb-6">Asset & Corporate Solutions</p>
 
       <p className="text-xs font-bold text-gray-400 tracking-widest uppercase mb-1">Credit Facility</p>
       <div className="text-5xl font-light text-gray-900 tracking-tight mb-2 flex items-start">

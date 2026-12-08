@@ -26,12 +26,6 @@ const comparisonRows = [
     financeHouse: 'Standard fixed instalments',
   },
   {
-    criteria: 'Financing scope',
-    swiftbanq: 'SME, LPO, Asset & Invoice Discounting',
-    bank: 'Mainly large corporate facilities',
-    financeHouse: 'Narrow single-product focus',
-  },
-  {
     criteria: 'Fixed deposit investing',
     swiftbanq: 'NGN & USD from ₦10,000, no max',
     bank: 'Low savings & deposit yields',

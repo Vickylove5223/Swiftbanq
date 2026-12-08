@@ -6,11 +6,13 @@ import { PageHero } from '@/components/PageHero';
 import { CheckCircle2 } from 'lucide-react';
 
 const SERVICES = [
-  { value: 'sme', label: 'SME Financing', desc: 'LPO, Invoice Discounting, Contract & Bridge Finance' },
+  { value: 'personal', label: 'Personal Loans', desc: 'For salary earners and professionals' },
+  { value: 'lpo', label: 'LPO Financing', desc: 'Fund purchase orders and deliver on time' },
+  { value: 'bridge', label: 'Contract & Bridge Financing', desc: 'Keep active projects and operations moving' },
   { value: 'asset', label: 'Asset Financing', desc: 'Vehicles, equipment, machinery & more' },
-  { value: 'personal', label: 'Personal Loan', desc: 'For salary earners and professionals' },
-  { value: 'treasury', label: 'Investment', desc: 'Invest and earn 8%–20% per annum' },
-  { value: 'equipment', label: 'Equipment Financing', desc: 'Office equipment, laptops, machinery & more' },
+  { value: 'car', label: 'Car-Backed Loan', desc: 'Quick loan against your vehicle' },
+  { value: 'invoice', label: 'Invoice Discounting', desc: 'Turn unpaid invoices into cash' },
+  { value: 'treasury', label: 'Investments', desc: 'Invest and earn 8%–20% per annum' },
 ];
 
 const AMOUNTS = [
@@ -34,7 +36,7 @@ export function ApplyPageForm() {
     message: '',
   });
 
-  const isBusiness = form.service === 'sme' || form.service === 'asset' || form.service === 'equipment';
+  const isBusiness = ['lpo', 'bridge', 'asset', 'car', 'invoice'].includes(form.service);
 
   function set(field: keyof typeof form, value: string) {
     setForm(prev => ({ ...prev, [field]: value }));

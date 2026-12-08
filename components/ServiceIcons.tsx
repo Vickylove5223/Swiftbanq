@@ -16,8 +16,8 @@ function Svg64({ children, className }: P & { children: ReactNode }) {
 }
 
 export const SERVICE_ICONS: Record<string, (p: P) => ReactElement> = {
-  // Personal & SME loans: a wallet with a coin
-  'sme-loans': ({ className }) => (
+  // Personal loans: a wallet with a coin
+  'personal-loans': ({ className }) => (
     <Svg64 className={className}>
       <rect x={6} y={16} width={50} height={36} rx={5} transform={SH} fill={YELLOW} stroke="none" />
       <rect x={6} y={16} width={50} height={36} rx={5} fill="#fff" />
@@ -38,6 +38,15 @@ export const SERVICE_ICONS: Record<string, (p: P) => ReactElement> = {
       </Svg64>
     );
   },
+  // Contract & bridge finance: a bridge
+  'contract-bridge': ({ className }) => (
+    <Svg64 className={className}>
+      <path d="M10 44a22 22 0 0 1 44 0z" transform={SH} fill={YELLOW} stroke="none" />
+      <path d="M10 44a22 22 0 0 1 44 0" fill="#fff" />
+      <path d="M22 44V32M32 44V24M42 44V32" />
+      <rect x={4} y={44} width={56} height={8} rx={2} fill={INK} />
+    </Svg64>
+  ),
   // Asset financing: a delivery truck
   'asset-financing': ({ className }) => (
     <Svg64 className={className}>

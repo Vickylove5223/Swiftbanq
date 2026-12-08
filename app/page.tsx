@@ -46,7 +46,7 @@ const schemaFAQ = {
       name: 'What is SwiftBanq?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'SwiftBanq is a duly Licensed money lending institution operating under the regulatory framework of the Lagos State Money Lenders Law. We provide comprehensive financial solutions including SME Financing, Asset Financing, Digital Lending, and Investment.',
+        text: 'SwiftBanq is a duly Licensed money lending institution operating under the regulatory framework of the Lagos State Money Lenders Law. We provide comprehensive financial solutions including Asset Financing, Digital Lending, and Investment.',
       },
     },
     {
@@ -97,7 +97,7 @@ export default function Home() {
         <div className="relative isolate overflow-hidden rounded-[28px] sm:rounded-[36px] lg:rounded-[44px] bg-[#07302f] min-h-[700px] sm:min-h-[760px] lg:min-h-[800px]">
           {/* Photo sits at the bottom at its natural size; edges fade into the matching dark-green card */}
           <Image
-            src="/images/hero-brand-african-team.png"
+            src="/images/hero-brand-african-team.webp"
             alt="SwiftBanq clients celebrating"
             width={1024}
             height={1024}
@@ -110,12 +110,12 @@ export default function Home() {
               Borrow and Invest Wisely with Us.
             </h1>
             <p className="mt-4 text-xl sm:text-2xl lg:text-3xl text-white/90 font-medium">
-              SME financing, asset finance &amp; digital lending
+              Asset financing, personal loans and investments, all in one place.
             </p>
             <div className="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
               <ApplyNowButton variant="dark" iconClassName="w-8 h-8 text-lg" className="px-10 py-4 rounded-full bg-brand-yellow text-brand-dark font-bold hover:bg-brand-yellow/90 transition-colors flex items-center justify-center gap-2 w-full sm:w-auto text-lg group" />
               <Link href="https://wa.me/2347086429380?text=Hi%20Swiftbanq!%20I%27d%20like%20to%20speak%20with%20your%20sales%20team%20about%20your%20financial%20services.%20Could%20you%20please%20assist%20me%3F" target="_blank" rel="noopener noreferrer" className="px-8 py-4 rounded-full border border-white/40 text-white font-medium hover:bg-white/10 transition-colors flex items-center justify-center gap-2.5 text-lg">
-                <WhatsAppIcon className="w-6 h-6" /> Talk To Support
+                <WhatsAppIcon className="w-6 h-6" /> Talk To Us
               </Link>
             </div>
           </div>
@@ -200,22 +200,22 @@ export default function Home() {
       {/* Service Listings (all 6 services matching Homepage 2 in Homepage 1's card-mockup style) */}
       {[
         {
-          title: 'Personal / SME loans tailored to your needs',
-          description: 'We offer tailored loans for personal needs and for SMEs to purchase the assets their business needs. Get the funds you need quickly and easily.',
-          image: '/images/svc-sme-2.jpg',
-          imageAlt: 'Women entrepreneurs working together on a laptop | SwiftBanq personal and SME loans',
+          title: 'Personal loans tailored to your needs',
+          description: 'SwiftBanq offers personal loans for salary earners and professionals to cover emergencies, rent and other plans. Apply online, get a fast decision and repay over flexible terms that fit your income.',
+          image: '/images/svc-personal-professional.jpg',
+          imagePos: '20% 20%',
+          imageAlt: 'Corporate professional working on a laptop | SwiftBanq personal loans',
           termLabel: 'Repayment',
           terms: [3, 6, 12],
           activeTerm: 6,
           tags: [
             { label: 'Personal Loans', active: true },
-            { label: 'School Fees Loans', icon: 'school' },
             { label: 'Salary Advance', icon: 'salary' },
-            { label: 'Business Assets', icon: 'capital' },
-            { label: 'Equipment Purchase', icon: 'equipment' },
+            { label: 'Asset Financing', icon: 'capital' },
+            { label: 'Asset-Backed Loan', icon: 'equipment' },
           ],
           highlights: ['Quick disbursement', 'Competitive rates'],
-          href: '/products/sme-loans',
+          href: '/services/personal-loans',
         },
         {
           title: 'LPO financing to fulfill supply orders fast',
@@ -226,13 +226,13 @@ export default function Home() {
           terms: [3, 6, 12],
           activeTerm: 6,
           tags: [
-            { label: 'LPO Finance', active: true },
-            { label: 'Supply Contracts', icon: 'supply' },
-            { label: 'Govt Contracts', icon: 'govt' },
-            { label: 'Oil & Gas Contracts', icon: 'oil' },
+            { label: 'Corporate LPOs', active: true },
+            { label: 'Government LPOs', icon: 'govt' },
+            { label: 'Oil & Gas LPOs', icon: 'oil' },
+            { label: 'FMCG LPOs', icon: 'supply' },
           ],
           highlights: ['Direct vendor settlement', 'Low interest rates'],
-          href: '/products/lpo-financing',
+          href: '/services/lpo-financing',
         },
         {
           title: 'Contract & Bridge financing to keep projects moving',
@@ -248,14 +248,14 @@ export default function Home() {
             { label: 'Project Execution', icon: 'project' },
           ],
           highlights: ['24-hour evaluation', 'Flexible repayment'],
-          href: '/products/lpo-financing',
+          href: '/services/contract-bridge',
         },
         {
           title: 'Asset financing to scale your business',
-          description: 'Acquire the assets, vehicles, and equipment your business needs to scale and operate efficiently.',
-          image: '/images/svc-asset-2.jpg',
-          imagePos: '50% 70%',
-          imageAlt: 'Business owner posing with his car | SwiftBanq vehicle and equipment financing',
+          description: 'SwiftBanq funds your purchase of large assets such as vehicles, machinery, equipment and buildings, so your business can scale and operate efficiently. Spread the cost over flexible payment schedules that match your cash flow.',
+          image: '/images/svc-asset-fleet.jpg',
+          imagePos: '50% 30%',
+          imageAlt: 'Business owner and team in front of a fleet of work trucks | SwiftBanq vehicle and equipment financing',
           termLabel: 'Business Term',
           terms: [12, 24, 36],
           activeTerm: 24,
@@ -266,22 +266,23 @@ export default function Home() {
             { label: 'Medical Equipment', icon: 'medical' },
           ],
           highlights: ['No heavy collateral', 'Custom payment schedules'],
-          href: '/products/asset-financing',
+          href: '/services/asset-financing',
         },
         {
           title: 'Invoice & Receivables discounting',
-          description: 'Turn your unpaid invoices into immediate cash to keep your business running smoothly.',
+          description: 'SwiftBanq turns your unpaid invoices and receivables into immediate cash, so you do not have to wait 30, 60 or 90 days to be paid. Keep your operations running, pay suppliers on time and take on new work with confidence.',
           image: '/images/svc-invoice-2.jpg',
           imageAlt: 'Reviewing invoices with a laptop and calculator | SwiftBanq invoice and receivables discounting',
           termLabel: 'Short term',
           terms: [3, 6, 9],
           activeTerm: 6,
           tags: [
-            { label: 'Invoice Discounting', active: true },
-            { label: 'Receivables Discounting', icon: 'invoice' },
+            { label: 'Corporate Invoices', active: true },
+            { label: 'Government Invoices', icon: 'govt' },
+            { label: 'FMCG Invoices', icon: 'supply' },
           ],
           highlights: ['Same-day funding', 'Instalment repayment'],
-          href: '/products/invoice-discounting',
+          href: '/services/invoice-discounting',
         },
       ].map((service, idx) => (
         <section key={service.title} className="relative py-6 md:py-8 bg-transparent overflow-hidden">

@@ -14,13 +14,12 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL('https://swiftbanq.com'),
   title: {
-    default: 'SwiftBanq | Fast SME Financing & Digital Lending in Nigeria',
+    default: 'SwiftBanq | Fast Asset Financing & Digital Lending in Nigeria',
     template: '%s | SwiftBanq Credit Solutions',
   },
-  description: 'Get fast, reliable SME financing, asset loans, and digital lending in Nigeria. SwiftBanq is a licensed NBFI offering quick credit and high-yield investment. Apply today.',
+  description: 'Get fast, reliable asset financing and digital lending in Nigeria. SwiftBanq is a licensed NBFI offering quick credit and high-yield investment. Apply today.',
   keywords: [
 
-    'SME financing Lagos',
     'business loans Nigeria',
     'asset financing Nigeria',
     'digital lending Nigeria',
@@ -52,7 +51,7 @@ export const metadata: Metadata = {
     url: 'https://swiftbanq.com',
     siteName: 'SwiftBanq Credit Solutions',
     title: 'SwiftBanq Credit Solutions | Digital Lending & Financing in Nigeria',
-    description: 'A licensed Non-Bank Financial Institution in Lagos, Nigeria. Fast SME financing, asset loans, digital lending, and investment. Apply online today.',
+    description: 'A licensed Non-Bank Financial Institution in Lagos, Nigeria. Fast asset financing, digital lending, and investment. Apply online today.',
     images: [
       {
         url: 'https://swiftbanq.com/og-image.jpg',
@@ -67,7 +66,7 @@ export const metadata: Metadata = {
     site: '@swiftbanq',
     creator: '@swiftbanq',
     title: 'SwiftBanq Credit Solutions | Digital Lending & Financing in Nigeria',
-    description: 'Licensed NBFI in Lagos. SME Financing, Asset Loans, Digital Lending & Investment. Apply online.',
+    description: 'Licensed NBFI in Lagos. Asset Financing, Digital Lending & Investment. Apply online.',
     images: ['https://swiftbanq.com/og-image.jpg'],
   },
   robots: {
@@ -89,7 +88,7 @@ const schemaWebSite = {
   "@id": "https://swiftbanq.com/#website",
   "name": "SwiftBanq Credit Solutions",
   "url": "https://swiftbanq.com",
-  "description": "Digital lending, SME financing, asset financing, and investment for businesses and individuals in Nigeria.",
+  "description": "Digital lending, asset financing, and investment for businesses and individuals in Nigeria.",
   "inLanguage": "en-NG",
   "publisher": {
     "@id": "https://swiftbanq.com/#organization"
@@ -114,7 +113,7 @@ const schemaOrganization = {
   "image": {
     "@id": "https://swiftbanq.com/#logo"
   },
-  "description": "A licensed Non-Bank Financial Institution (NBFI) in Lagos, Nigeria offering SME Financing, Asset Financing, Digital Lending, and Investment.",
+  "description": "A licensed Non-Bank Financial Institution (NBFI) in Lagos, Nigeria offering Asset Financing, Digital Lending, and Investment.",
   "foundingLocation": {
     "@type": "Place",
     "name": "Lagos, Nigeria"
@@ -163,7 +162,7 @@ const schemaOrganization = {
         "@type": "Offer",
         "itemOffered": {
           "@type": "FinancialProduct",
-          "name": "SME Financing",
+          "name": "Car-Backed Loan",
           "description": "LPO Financing, Invoice Discounting, Bridge & Contract Finance, Project Finance & Syndication for small and medium enterprises in Nigeria.",
           "url": "https://swiftbanq.com/#services"
         }

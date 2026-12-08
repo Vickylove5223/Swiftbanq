@@ -37,35 +37,34 @@ export type ServiceData = {
 
 export const services: ServiceData[] = [
   {
-    id: 'sme-loans',
-    slug: 'sme-loans',
+    id: 'personal-loans',
+    slug: 'personal-loans',
     subServices: [
       { title: 'Personal Loans', description: 'Quick access to personal funds for emergencies, education, and lifestyle needs.' },
-      { title: 'School Fees Loans', description: 'Never miss a school term, get funds to cover tuition and education expenses fast.' },
       { title: 'Salary Advance', description: 'Access a portion of your next paycheck before payday to handle urgent needs.' },
-      { title: 'Business Assets', description: 'Buy the equipment, stock and assets your business needs, and repay over time.' },
-      { title: 'Equipment Purchase', description: 'Get a loan to buy the machinery and equipment your business operation needs.' },
+      { title: 'Stock-Backed Loan', description: 'Borrow against your shares, bonds and treasury bills without selling your investments.' },
+      { title: 'Car-Backed Loan', description: 'Get a quick personal loan against your vehicle and keep driving it while you repay.' },
+      { title: 'Asset-Backed Loan', description: 'Borrow against an asset you own and get the funds you need without selling it.' },
       { title: 'Emergency Loans', description: 'Fast funds for unexpected costs such as medical bills or urgent repairs, when you cannot wait.' },
     ],
-    heroTitle: 'Get Fast Personal & SME Loans',
-    heroSubtitle: 'Get fast loans for personal needs or to buy your business assets.',
+    heroTitle: 'Get Fast Personal Loans',
+    heroSubtitle: 'Get fast personal loans for emergencies, rent, travel and the plans that matter to you.',
     heroImage: '/swiftbanq-office-4.jpg',
     heroMockLabel: 'Repayment',
     heroMockTags: [
       { label: 'Personal Loans', active: true },
-      { label: 'School Fees Loans', icon: '🎓' },
       { label: 'Salary Advance', icon: '💸' },
-      { label: 'Business Assets', icon: '💼' },
-      { label: 'Equipment Purchase', icon: '🛠️' },
+      { label: 'Stock-Backed Loan', icon: '📈' },
+      { label: 'Car-Backed Loan', icon: '🚗' },
     ],
-    title: 'SwiftBanq Personal/SME Loans, unlock flexible capital, fast.',
-    howItWorksTitle: 'Our Personal & SME Loan Process',
-    subServicesTitle: 'Explore what we offer under Personal & SME Loans',
+    title: 'SwiftBanq Personal Loans, get the funds you need, fast.',
+    howItWorksTitle: 'Our Personal Loan Process',
+    subServicesTitle: 'Explore what we offer under Personal Loans',
     benefits: [
       {
         icon: TrendingUp,
         title: 'Competitive interest rates',
-        description: 'Enjoy smart funding that is fair to you, managing and growing your capital without a heavy burden.',
+        description: 'Enjoy fair, transparent rates that keep your monthly repayments comfortable and easy to plan around.',
       },
       {
         icon: CheckCircle2,
@@ -75,32 +74,32 @@ export const services: ServiceData[] = [
       {
         icon: Clock,
         title: '24 hour turnaround time',
-        description: 'Get your loan decision within 24 hours. Focus on your goals while we fund your needs in record time.',
+        description: 'Get your loan decision within 24 hours, so you can take care of what matters to you without waiting.',
       }
     ],
     howItWorks: [
       {
-        title: 'Apply Online',
-        description: 'Upload your application and necessary documents on our portal securely to initiate the process.'
+        title: 'Contact or Apply',
+        description: 'Message us on WhatsApp or fill in our online application form to get started.'
       },
       {
-        title: 'Get Appraised',
-        description: 'Our team will review your application swiftly to ensure everything meets our criteria for funding.'
+        title: 'We Register You',
+        description: 'We register you and collect your details and supporting documents.'
+      },
+      {
+        title: 'We Review Your Loan',
+        description: 'We review your request and send you a clear offer with your rate and repayment terms.'
       },
       {
         title: 'Receive Funds',
-        description: 'Once approved, we disburse the funds directly to your account immediately to keep you moving.'
-      },
-      {
-        title: 'Flexible Repayment',
-        description: 'Repay over convenient tenures tailored to your cash flow, ensuring a stress-free experience.'
+        description: 'Once you accept, we disburse the funds to your account and you repay in instalments.'
       }
     ],
     testimonials: [
       {
-        quote: 'SwiftBanq made it so easy to buy the equipment my business needed. The process was straightforward, fast, and completely stress-free.',
+        quote: 'I needed funds for an urgent family trip and SwiftBanq came through fast. The process was straightforward, and the repayment plan fit my salary perfectly.',
         author: 'Adeoye (R) Johnson',
-        role: 'CEO, Ade Ventures'
+        role: 'Salary Earner'
       },
       {
         quote: 'When my kids\' school fees were due and cash was tight, SwiftBanq provided a salary advance in under 24 hours. A real lifesaver!',
@@ -108,16 +107,16 @@ export const services: ServiceData[] = [
         role: 'Civil Servant'
       },
       {
-        quote: 'The loan helped us buy new shelving and a cold-storage unit for the store. The rates were fair and the team was incredibly helpful.',
+        quote: 'I borrowed against my car without having to give it up. The rates were fair and the team was incredibly helpful from start to finish.',
         author: 'Ibrahim Musa',
-        role: 'Retail Store Owner'
+        role: 'Car-Backed Loan Client'
       }
     ],
     faqs: [
-      { question: 'Who can apply for Personal/SME Loans?', answer: 'Individuals with verified income can apply for personal loans. Registered small and medium enterprises can apply for loans to purchase the assets and equipment their business operation needs.' },
-      { question: 'Do I need to provide collateral?', answer: 'It depends on the loan amount and type. Many of our smaller personal and SME loans are unsecured.' },
+      { question: 'Who can apply for Personal Loans?', answer: 'Salary earners, professionals and other individuals with a verified source of income can apply for a personal loan.' },
+      { question: 'Do I need to provide collateral?', answer: 'It depends on the loan amount and type. Many of our smaller personal loans are unsecured, while stock-backed, car-backed and asset-backed loans are secured against what you own.' },
       { question: 'How quickly can I get funded?', answer: 'Once all documents are verified, disbursements typically happen within 24 hours.' },
-      { question: 'What is the maximum amount I can borrow?', answer: 'Loan limits vary based on your income or business revenue and credit assessment.' },
+      { question: 'What is the maximum amount I can borrow?', answer: 'Loan limits vary based on your income, the security you provide and our credit assessment.' },
       { question: 'Are there hidden charges?', answer: 'No. All fees and interest rates are transparently communicated before you accept the loan.' }
     ]
   },
@@ -125,22 +124,22 @@ export const services: ServiceData[] = [
     id: 'lpo-financing',
     slug: 'lpo-financing',
     subServices: [
-      { title: 'LPO Finance', description: 'Direct capital to execute Local Purchase Orders from verified corporate and government buyers.' },
-      { title: 'Supply Contracts', description: 'Funding to fulfill supply agreements and keep your supply chain moving without delays.' },
-      { title: 'Govt Contracts', description: 'Finance government procurement contracts with confidence, we handle the funding.' },
-      { title: 'Oil & Gas Contracts', description: 'Specialized financing for upstream and downstream Oil & Gas supply contracts.' },
-      { title: 'Contract Finance', description: 'Capital to mobilise and execute awarded contracts from start to completion.' },
-      { title: 'Bridge Finance', description: 'Short-term funding that keeps operations running while you wait for payment to land.' },
+      { title: 'Corporate LPO Finance', description: 'Direct capital to execute Local Purchase Orders from verified corporate buyers.' },
+      { title: 'FMCG LPO Finance', description: 'Finance LPOs from FMCG companies and keep your supply to them on schedule.' },
+      { title: 'Telecoms LPO Finance', description: 'Fund LPOs issued by telecom operators so you can deliver equipment and services.' },
+      { title: 'Oil & Gas LPO Finance', description: 'Specialized financing for upstream and downstream Oil & Gas supply LPOs.' },
+      { title: 'Government LPO Finance', description: 'Finance LPOs from government ministries, agencies and parastatals with confidence.' },
+      { title: 'Supply LPO Finance', description: 'Funding to fulfill supply orders and keep your supply chain moving without delays.' },
     ],
     heroTitle: 'Execute Contracts with LPO Financing',
     heroSubtitle: 'Fund Local Purchase Orders fast, so you never lose a supply contract.',
     heroImage: 'https://img.magnific.com/free-photo/warehouse-manager-reading-report-tablet-about-successful-delivery-distribution-warehouse-logistics-center_342744-1554.jpg?t=st=1782722892~exp=1782726492~hmac=f7128d59f1973d532399c6b569d71bb5096d49bcbacb84dbd071f6bfec836e51&w=2000',
     heroMockLabel: 'Repayment',
     heroMockTags: [
-      { label: 'LPO Finance', active: true },
-      { label: 'Supply Contracts', icon: '📦' },
-      { label: 'Govt Contracts', icon: '🏛️' },
-      { label: 'Oil & Gas Contracts', icon: '⛽' },
+      { label: 'Corporate LPOs', active: true },
+      { label: 'Government LPOs', icon: '🏛️' },
+      { label: 'Oil & Gas LPOs', icon: '⛽' },
+      { label: 'FMCG LPOs', icon: '📦' },
     ],
     title: 'Our LPO Financing Process',
     howItWorksTitle: 'Our LPO Financing Process',
@@ -164,20 +163,20 @@ export const services: ServiceData[] = [
     ],
     howItWorks: [
       {
-        title: 'Apply Online',
-        description: 'Upload your verified Local Purchase Order or Contract details to our secure portal.'
+        title: 'Contact or Apply',
+        description: 'Message us on WhatsApp or fill in our online application form to get started.'
       },
       {
-        title: 'Get your LPO Evaluated',
-        description: 'We quickly evaluate the contract and the issuing corporate organization.'
+        title: 'We Register You',
+        description: 'We register you and collect your details and supporting documents.'
+      },
+      {
+        title: 'We Verify Your LPO',
+        description: 'We verify your LPO and the issuing organisation, then agree the facility.'
       },
       {
         title: 'We Fund Suppliers',
-        description: 'We make direct payments to your suppliers or vendors so you can deliver on the contract.'
-      },
-      {
-        title: 'Client pays us',
-        description: 'Once you deliver, your client pays the invoice directly to a domiciled account to settle the facility.'
+        description: 'We pay your suppliers directly so you can deliver, and your client settles the invoice.'
       }
     ],
     testimonials: [
@@ -203,6 +202,86 @@ export const services: ServiceData[] = [
       { question: 'Who pays the supplier?', answer: 'We make payments directly to the verified supplier or manufacturer to ensure funds are utilized for the contract.' },
       { question: 'How quickly can I get funded?', answer: 'Upon verification of the LPO, funding is usually processed within 24 hours.' },
       { question: 'Are there hidden charges?', answer: 'No, all setup fees and interest rates are clearly stated upfront.' }
+    ]
+  },
+  {
+    id: 'contract-bridge',
+    slug: 'contract-bridge',
+    subServices: [
+      { title: 'Contract Finance', description: 'Working capital to mobilise, buy materials and execute an awarded contract while you wait for payment.' },
+      { title: 'Bridge Finance', description: 'Short-term funding to cover a cash gap and keep your operations running until expected funds arrive.' },
+      { title: 'Project Execution', description: 'Funding to keep active projects on schedule, from site mobilisation to final delivery.' },
+    ],
+    heroTitle: 'Keep Projects Moving with Contract & Bridge Finance',
+    heroSubtitle: 'Fund active jobs and cover cash gaps while you wait for payment.',
+    heroImage: '/images/svc-contract.jpg',
+    heroMockLabel: 'Bridge Term',
+    heroMockTags: [
+      { label: 'Contract Finance', active: true },
+      { label: 'Bridge Finance', icon: '🌉' },
+      { label: 'Project Execution', icon: '🏗️' },
+    ],
+    title: 'Our Contract & Bridge Finance Process',
+    howItWorksTitle: 'Our Contract & Bridge Finance Process',
+    subServicesTitle: 'Explore what we offer under Contract & Bridge Finance',
+    benefits: [
+      {
+        icon: TrendingUp,
+        title: 'Competitive interest rates',
+        description: 'Fair, transparent pricing so short-term funding does not become a heavy burden on your project.',
+      },
+      {
+        icon: CheckCircle2,
+        title: 'Minimal paperwork required',
+        description: 'Apply online in a few clicks with your contract or award letter and basic documentation.',
+      },
+      {
+        icon: Clock,
+        title: '24 hour turnaround time',
+        description: 'Get a financing decision within 24 hours and keep your project on schedule.',
+      }
+    ],
+    howItWorks: [
+      {
+        title: 'Contact or Apply',
+        description: 'Message us on WhatsApp or fill in our online application form to get started.'
+      },
+      {
+        title: 'We Register You',
+        description: 'We register you and collect your details and supporting documents.'
+      },
+      {
+        title: 'We Review Your Contract',
+        description: 'We review your contract or cash-flow need, then agree the facility and repayment terms.'
+      },
+      {
+        title: 'We Release Funds',
+        description: 'We release the funds so you can execute the job or bridge the gap, then you repay as agreed.'
+      }
+    ],
+    testimonials: [
+      {
+        quote: 'We had an awarded contract but needed funds to mobilise. SwiftBanq moved quickly and we started on schedule.',
+        author: 'Olamide Peters',
+        role: 'Managing Director, OP Logistics'
+      },
+      {
+        quote: 'Their bridge finance covered a short cash gap and kept our operations running while we waited for payment.',
+        author: 'Emeka Nnamdi',
+        role: 'Contractor'
+      },
+      {
+        quote: 'Clear terms, no surprises, and a team that understands the pressure of project deadlines.',
+        author: 'Sarah Bello',
+        role: 'Operations Head'
+      }
+    ],
+    faqs: [
+      { question: 'What is contract finance?', answer: 'Contract finance gives you working capital to execute an awarded contract, such as buying materials and mobilising your team, before the client pays.' },
+      { question: 'What is bridge finance?', answer: 'Bridge finance is short-term funding that covers a temporary cash gap until expected funds arrive.' },
+      { question: 'How quickly can I get funded?', answer: 'Once your documents are verified, a decision is usually made within 24 hours.' },
+      { question: 'What documents do I need?', answer: 'Typically your contract or award letter, company details and proof of the expected payment. Our team will confirm what applies to you.' },
+      { question: 'Are there hidden charges?', answer: 'No, all fees and interest rates are clearly stated upfront.' }
     ]
   },
   {
@@ -247,20 +326,20 @@ export const services: ServiceData[] = [
     ],
     howItWorks: [
       {
-        title: 'Apply Online',
-        description: 'Submit an application with the proforma invoice of the asset you wish to acquire.'
+        title: 'Contact or Apply',
+        description: 'Message us on WhatsApp or fill in our online application form to get started.'
       },
       {
-        title: 'Equity Contribution',
-        description: 'Make the agreed initial equity contribution (usually 20-30% of the asset value).'
+        title: 'We Register You',
+        description: 'We register you and collect your details and supporting documents.'
       },
       {
-        title: 'Asset Procurement',
-        description: 'We purchase the asset and hand it over to you for immediate business use.'
+        title: 'We Review Your Asset',
+        description: 'We review your proforma invoice and agree the terms, including your equity contribution.'
       },
       {
-        title: 'Repay over time',
-        description: 'Pay the balance in comfortable monthly installments while the asset generates income.'
+        title: 'We Buy the Asset',
+        description: 'We buy the asset and hand it over to you, and you repay in monthly instalments.'
       }
     ],
     testimonials: [
@@ -292,19 +371,18 @@ export const services: ServiceData[] = [
     id: 'invoice-discounting',
     slug: 'invoice-discounting',
     subServices: [
-      { title: 'Invoice Discounting', description: 'Get up to 70% of your verified invoice value upfront while your client\'s payment is still pending.' },
-      { title: 'Receivables Discounting', description: 'Convert your outstanding receivables into immediate cash to keep operations running.' },
-      { title: 'Government Parastatal Invoices', description: 'Unlock cash tied up in invoices owed by government agencies and parastatals.' },
+      { title: 'Corporate Invoice Discounting', description: 'Get up to 70% of your verified corporate invoice value upfront while payment is pending.' },
+      { title: 'Government Invoice Discounting', description: 'Unlock cash tied up in invoices owed by government ministries, agencies and parastatals.' },
+      { title: 'FMCG Invoice Discounting', description: 'Get paid upfront on invoices issued to FMCG companies and keep supplying without delay.' },
     ],
     heroTitle: 'Get Discounts on Unpaid Invoices',
     heroSubtitle: 'Get up to 70% of your unpaid invoices paid out immediately.',
     heroImage: 'https://img.magnific.com/free-photo/young-black-race-man-with-blueprint-stading-near-glass-building_1157-50906.jpg?t=st=1782723001~exp=1782726601~hmac=6f790a9dfc7ffa0322910a10e475bec41adea815d27a9dc8c8dd35ab3ad07892&w=2000',
     heroMockLabel: 'Short term',
     heroMockTags: [
-      { label: 'Invoice Discounting', active: true },
-      { label: 'Receivables Discounting', icon: '🧾' },
-      { label: 'Corporate Invoices', icon: '🏢' },
-      { label: 'Govt Parastatals', icon: '🏛️' },
+      { label: 'Corporate Invoices', active: true },
+      { label: 'Government Invoices', icon: '🏛️' },
+      { label: 'FMCG Invoices', icon: '📦' },
     ],
     title: 'SwiftBanq invoice discounting, unlock cash tied up in unpaid invoices, fast.',
     howItWorksTitle: 'Our Invoice Discounting Process',
@@ -328,20 +406,20 @@ export const services: ServiceData[] = [
     ],
     howItWorks: [
       {
-        title: 'Apply Online',
-        description: 'Upload invoices securely on our portal and provide evidence of job completion to initiate the process.'
+        title: 'Contact or Apply',
+        description: 'Message us on WhatsApp or fill in our online application form to get started.'
       },
       {
-        title: 'Get your invoice value',
-        description: 'Get up to 70% of the invoice value within 24 hours. Once we have verified the invoice, the majority of the funds goes to your business account.'
+        title: 'We Register You',
+        description: 'We register you and collect your details and supporting documents.'
       },
       {
-        title: 'Client pays later',
-        description: 'Your client pays the invoice directly to a domiciled bank account. We deduct our fee and remit the balance to you.'
+        title: 'We Verify Invoice',
+        description: 'We verify your invoice and the evidence of job completion with your client.'
       },
       {
-        title: 'You Receive the Balance',
-        description: 'Once payment is confirmed, we deduct our small fee and remit the remaining balance to you.'
+        title: 'Get Paid Upfront',
+        description: 'Get up to 70% of the invoice value in 24 hours, and the balance when your client pays.'
       }
     ],
     testimonials: [
@@ -379,7 +457,7 @@ export const services: ServiceData[] = [
     ],
     heroTitle: 'Start investing with as little as ₦10,000',
     heroSubtitle: 'Earn 8%–20% interest per annum when you invest with us at SwiftBanq.',
-    heroImage: '/images/home-business-men.jpg',
+    heroImage: '/images/invest-two-men-phone.jpg',
     title: 'SwiftBanq Investments, secure your financial future today.',
     howItWorksTitle: 'Our Investment Process',
     subServicesTitle: 'Explore what we offer under Investments',
@@ -402,20 +480,20 @@ export const services: ServiceData[] = [
     ],
     howItWorks: [
       {
-        title: 'Sign Up',
-        description: 'Create an account and complete the KYC process on our secure investment portal.'
+        title: 'Contact or Apply',
+        description: 'Message us on WhatsApp or fill in our online application form to get started.'
       },
       {
-        title: 'Choose a Plan',
-        description: 'Browse our curated list of investment plans and select the one that aligns with your financial goals.'
+        title: 'We Register You',
+        description: 'We register you and collect your details and supporting documents.'
       },
       {
-        title: 'Fund Your Investment',
-        description: 'Transfer funds securely into your investment account using your preferred payment method.'
+        title: 'We Set Up Your Plan',
+        description: 'We help you choose the plan that fits your goals and confirm your investment terms.'
       },
       {
-        title: 'Watch Your Money Grow',
-        description: 'Track your investment performance and earn competitive returns over your chosen tenure.'
+        title: 'Fund and Earn',
+        description: 'Fund your plan and start earning competitive returns over your chosen tenure.'
       }
     ],
     testimonials: [
@@ -455,30 +533,39 @@ export const heroCards: Record<string, {
   activeTerm: number;
   tags: { label: string; icon?: string; active?: boolean }[];
 }> = {
-  'sme-loans': {
-    image: '/images/svc-sme-2.jpg',
+  'personal-loans': {
+    image: '/images/svc-personal-professional.jpg',
+    imagePos: '20% 20%',
     termLabel: 'Repayment', terms: [3, 6, 12], activeTerm: 6,
     tags: [
       { label: 'Personal Loans', active: true },
-      { label: 'School Fees Loans', icon: 'school' },
       { label: 'Salary Advance', icon: 'salary' },
-      { label: 'Business Assets', icon: 'capital' },
-      { label: 'Equipment Purchase', icon: 'equipment' },
+      { label: 'Stock-Backed Loan', icon: 'capital' },
+      { label: 'Car-Backed Loan', icon: 'vehicle' },
     ],
   },
   'lpo-financing': {
     image: '/images/svc-lpo.jpg',
     termLabel: 'Repayment', terms: [3, 6, 12], activeTerm: 6,
     tags: [
-      { label: 'LPO Finance', active: true },
-      { label: 'Supply Contracts', icon: 'supply' },
-      { label: 'Govt Contracts', icon: 'govt' },
-      { label: 'Oil & Gas Contracts', icon: 'oil' },
+      { label: 'Corporate LPOs', active: true },
+      { label: 'Government LPOs', icon: 'govt' },
+      { label: 'Oil & Gas LPOs', icon: 'oil' },
+      { label: 'FMCG LPOs', icon: 'supply' },
+    ],
+  },
+  'contract-bridge': {
+    image: '/images/svc-contract.jpg',
+    termLabel: 'Bridge Term', terms: [6, 12, 18], activeTerm: 12,
+    tags: [
+      { label: 'Contract Finance', active: true },
+      { label: 'Bridge Finance', icon: 'bridge' },
+      { label: 'Project Execution', icon: 'project' },
     ],
   },
   'asset-financing': {
-    image: '/images/svc-asset-2.jpg',
-    imagePos: '50% 70%',
+    image: '/images/svc-asset-fleet.jpg',
+    imagePos: '50% 30%',
     termLabel: 'Business Term', terms: [12, 24, 36], activeTerm: 24,
     tags: [
       { label: 'Machinery', active: true },
@@ -491,12 +578,13 @@ export const heroCards: Record<string, {
     image: '/images/svc-invoice-2.jpg',
     termLabel: 'Short term', terms: [3, 6, 9], activeTerm: 6,
     tags: [
-      { label: 'Invoice Discounting', active: true },
-      { label: 'Receivables Discounting', icon: 'invoice' },
+      { label: 'Corporate Invoices', active: true },
+      { label: 'Government Invoices', icon: 'govt' },
+      { label: 'FMCG Invoices', icon: 'supply' },
     ],
   },
   investments: {
-    image: '/images/home-business-men.jpg',
+    image: '/images/invest-two-men-phone.jpg',
     termLabel: 'Investment term', terms: [3, 6, 12], activeTerm: 12,
     tags: [
       { label: 'Fixed Returns', active: true },
@@ -512,17 +600,21 @@ export const serviceOverviews: Record<string, {
   title: string;
   intro: string;
 }> = {
-  'sme-loans': {
+  'personal-loans': {
     title: 'Get help from a trusted lender',
-    intro: 'Whether you need to cover a personal expense or keep your business moving, SwiftBanq gives you quick access to flexible capital with clear terms and no surprises.',
+    intro: 'Quick personal loans with clear terms and no surprises.',
   },
   'lpo-financing': {
     title: 'Fund your supply orders with confidence',
     intro: 'Won a Local Purchase Order but need cash to deliver it? We finance verified orders so you can supply on time and grow your business.',
   },
+  'contract-bridge': {
+    title: 'Keep your projects and cash flow moving',
+    intro: 'Funding to execute active jobs or cover a short cash gap while you wait to be paid.',
+  },
   'asset-financing': {
     title: 'Own the assets your business needs',
-    intro: 'Skip the heavy upfront cost. We help you acquire the vehicles and equipment that let your business operate and scale, and you pay comfortably over time.',
+    intro: 'Acquire the vehicles, machinery and equipment you need, and pay over time.',
   },
   'invoice-discounting': {
     title: 'Turn unpaid invoices into working cash',
@@ -542,8 +634,8 @@ export const serviceCalculators: Record<string, {
   months: { min: number; max: number; start: number };
   cta: string;
 }> = {
-  'sme-loans': {
-    eyebrow: 'Personal & SME loans',
+  'personal-loans': {
+    eyebrow: 'Personal loans',
     title: 'Get the loan that you need',
     intro: 'Tell us how much you need and for how long. Apply online and get a decision within 24 hours.',
     points: ['Get an online decision', 'Know your rate before you commit', 'Minimal paperwork'],
@@ -560,6 +652,16 @@ export const serviceCalculators: Record<string, {
     amountLabel: 'How much do you need to fulfil the order?', durationLabel: 'How long until you get paid?',
     amount: { min: 500000, max: 20000000, step: 100000, start: 5000000 },
     months: { min: 1, max: 12, start: 3 },
+    cta: 'Start my application',
+  },
+  'contract-bridge': {
+    eyebrow: 'Contract & bridge finance',
+    title: 'Fund the job while you wait to be paid',
+    intro: 'Tell us how much you need to execute a contract or cover a cash gap, and for how long.',
+    points: ['Fast evaluation', 'Flexible repayment', 'Minimal paperwork'],
+    amountLabel: 'How much funding do you need?', durationLabel: 'How long do you need it?',
+    amount: { min: 500000, max: 20000000, step: 100000, start: 5000000 },
+    months: { min: 1, max: 18, start: 12 },
     cta: 'Start my application',
   },
   'asset-financing': {

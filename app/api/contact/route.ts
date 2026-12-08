@@ -1,11 +1,13 @@
 import { NextRequest, NextResponse } from 'next/server';
 
 const ALLOWED_INQUIRY_TYPES = [
-  'SME Financing',
+  'Personal Loans',
+  'LPO Financing',
+  'Contract & Bridge Financing',
   'Asset Financing',
-  'Digital Lending',
-  'Investment',
-  'Equipment Financing',
+  'Car-Backed Loan',
+  'Invoice Discounting',
+  'Investments',
   'General Inquiry',
 ];
 
