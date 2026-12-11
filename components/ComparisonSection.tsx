@@ -27,7 +27,7 @@ const comparisonRows = [
   },
   {
     criteria: 'Fixed deposit investing',
-    swiftbanq: 'NGN & USD from ₦10,000, no max',
+    swiftbanq: 'NGN & USD from ₦500,000, no max',
     bank: 'Low savings & deposit yields',
     financeHouse: 'Higher entry minimums',
   },

@@ -26,7 +26,7 @@ export default function ComplaintsPolicyPage() {
       <PageHero compact title="Complaints Policy" subtitle="How to raise a concern and how we resolve it." />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
 
-        <div className="prose prose-xl max-w-none text-xl sm:text-2xl leading-relaxed text-gray-700 space-y-8 font-medium">
+        <div className="prose prose-xl max-w-none text-xl leading-relaxed text-gray-700 space-y-8 font-medium">
           <p>
             SwiftBanq Credit Solutions is committed to delivering excellent service to every client. We recognise, however, that there may be occasions when we fall short of your expectations. When that happens, we want to hear from you. Your feedback helps us improve, and every complaint is taken seriously.
           </p>

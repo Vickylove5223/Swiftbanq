@@ -25,7 +25,7 @@ export function PageHero({
               {title}
             </h1>
             {subtitle && (
-              <p className="mt-4 text-xl sm:text-2xl lg:text-3xl text-white/90 font-medium leading-snug max-w-3xl">
+              <p className="mt-4 text-xl text-white/90 font-medium leading-snug max-w-3xl">
                 {subtitle}
               </p>
             )}

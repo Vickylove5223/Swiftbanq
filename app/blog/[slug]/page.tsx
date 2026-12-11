@@ -264,16 +264,16 @@ export default async function GuidePostPage({ params }: { params: Promise<{ slug
           </aside>
 
           <div className="min-w-0 max-w-3xl">
-            <p className="text-2xl sm:text-3xl text-brand-dark font-medium leading-snug mb-10">{guide.excerpt}</p>
+            <p className="text-xl text-brand-dark font-medium leading-snug mb-10">{guide.excerpt}</p>
 
             {blocks.map((b, i) => {
               if (b.t === 'h2') return <h2 key={i} id={b.id} className="scroll-mt-8 font-heading text-3xl sm:text-4xl font-extrabold tracking-tight text-brand-dark mt-14 mb-5">{b.text}</h2>;
               if (b.t === 'h3') return <h3 key={i} id={b.id} className="scroll-mt-8 font-heading text-2xl sm:text-3xl font-extrabold tracking-tight text-brand-dark mt-12 mb-4">{b.text}</h3>;
-              if (b.t === 'h4') return <h4 key={i} id={b.id} className="font-heading text-xl sm:text-2xl font-extrabold tracking-tight text-brand-dark mt-8 mb-3">{b.text}</h4>;
+              if (b.t === 'h4') return <h4 key={i} id={b.id} className="font-heading text-xl font-extrabold tracking-tight text-brand-dark mt-8 mb-3">{b.text}</h4>;
               if (b.t === 'quote') return (
                 <div key={i} className="mb-10 rounded-3xl border border-brand-dark bg-brand-yellow/30 p-6 sm:p-8">
                   <div className="text-xs font-bold tracking-widest uppercase text-brand-dark mb-3">Quick answer</div>
-                  <p className="text-xl sm:text-2xl font-semibold text-brand-dark leading-snug"><Inline text={b.text.replace(/^Quick answer:\s*/i, '')} /></p>
+                  <p className="text-xl font-semibold text-brand-dark leading-snug"><Inline text={b.text.replace(/^Quick answer:\s*/i, '')} /></p>
                 </div>
               );
               if (b.t === 'img') return (
@@ -290,7 +290,7 @@ export default async function GuidePostPage({ params }: { params: Promise<{ slug
                     <div className="font-heading text-2xl sm:text-3xl font-extrabold text-white leading-tight">{b.title}</div>
                     <p className="mt-2 text-lg font-medium text-white/80">{b.text}</p>
                   </div>
-                  <Link href={b.href} className="inline-flex items-center justify-center whitespace-nowrap rounded-full bg-brand-yellow px-8 py-4 text-lg font-bold text-brand-dark hover:bg-brand-yellow/90 transition-colors">
+                  <Link href={b.href} className="inline-flex items-center justify-center whitespace-nowrap rounded-full bg-brand-yellow px-6 py-3 text-lg font-bold text-brand-dark hover:bg-brand-yellow/90 transition-colors">
                     {b.button} →
                   </Link>
                 </div>
@@ -358,14 +358,14 @@ export default async function GuidePostPage({ params }: { params: Promise<{ slug
           <div className="relative z-10">
 
           <h2 className="text-4xl sm:text-5xl font-heading font-extrabold tracking-tight text-brand-dark mb-4">Ready to get started?</h2>
-          <p className="text-xl sm:text-2xl font-medium text-brand-dark/80 mb-8 max-w-2xl mx-auto">
+          <p className="text-xl font-medium text-brand-dark/80 mb-8 max-w-2xl mx-auto">
             Apply today and get a decision within 24 hours, or talk to our team first. No hidden charges.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link href="/apply" className="inline-flex items-center justify-center px-10 py-4 bg-brand-dark text-white font-bold text-lg rounded-full hover:bg-brand-dark/90 transition-colors">
+            <Link href="/apply" className="inline-flex items-center justify-center px-6 py-3 bg-brand-dark text-white font-bold text-lg rounded-full hover:bg-brand-dark/90 transition-colors">
               Apply for {guide.service.label}
             </Link>
-            <Link href={guide.service.href} className="inline-flex items-center justify-center px-10 py-4 border-2 border-brand-dark text-brand-dark font-bold text-lg rounded-full hover:bg-brand-dark hover:text-brand-yellow transition-colors">
+            <Link href={guide.service.href} className="inline-flex items-center justify-center px-6 py-3 border-2 border-brand-dark text-brand-dark font-bold text-lg rounded-full hover:bg-brand-dark hover:text-brand-yellow transition-colors">
               See how it works
             </Link>
           </div>

@@ -25,7 +25,7 @@ export default function DataProtectionPage() {
       <PageHero compact title="Data Protection" subtitle="Your rights and our duties under the NDPR." />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
 
-        <div className="prose prose-xl max-w-none text-xl sm:text-2xl leading-relaxed text-gray-700 space-y-8 font-medium">
+        <div className="prose prose-xl max-w-none text-xl leading-relaxed text-gray-700 space-y-8 font-medium">
           <p>
             At SwiftBanq Credit Solutions, protecting your personal and financial data is a core responsibility we take seriously. This Data Protection Policy outlines how we collect, process, store, and safeguard your information, and explains the rights you hold over your data. It applies to all individuals who interact with our website, products, and services.
           </p>

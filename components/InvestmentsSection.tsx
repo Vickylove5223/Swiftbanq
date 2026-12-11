@@ -51,7 +51,8 @@ export function InvestmentsSection({
     >
       <SlashMark className="absolute -right-10 -top-10 w-[420px] text-white/[0.04]" />
       <div className={`relative ${maxWidthClass} mx-auto px-4 sm:px-6 lg:px-8`}>
-        <div className="max-w-3xl">
+        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 lg:gap-12">
+          <div className="max-w-3xl">
           {eyebrowVariant === 'home1' ? (
             <div className="inline-flex items-center px-4 py-1.5 rounded-full border border-white/40 text-sm font-medium tracking-wide text-white uppercase">
               SwiftBanq fixed deposits
@@ -70,10 +71,11 @@ export function InvestmentsSection({
             >
               <TrendingUp className="w-6 h-6 sm:w-7 sm:h-7" />
             </span>{' '}
-            with as little as <span className="text-brand-yellow">₦10,000</span>
+            from <span className="text-brand-yellow">₦500,000</span>
           </h2>
-          <p className={`mt-5 ${subtextClass}`}>
-            {largeCards ? 'Invest in fixed deposits in Naira or Dollar. Minimum ₦10,000, no maximum limit, and returns of up to 20% p.a.' : 'Invest in fixed deposits in Naira or Dollar, minimum ₦10,000 with no maximum limit, and returns of up to 20% p.a.'}
+          </div>
+          <p className={`mt-0 lg:max-w-md lg:pb-2 ${subtextClass}`}>
+            {largeCards ? 'Invest in fixed deposits in Naira or Dollar. Minimum ₦500,000, no maximum limit, and returns of up to 20% p.a.' : 'Invest in fixed deposits in Naira or Dollar, minimum ₦500,000 with no maximum limit, and returns of up to 20% p.a.'}
           </p>
         </div>
 
@@ -89,7 +91,7 @@ export function InvestmentsSection({
                   <p className={largeCards ? "font-bold text-lg sm:text-xl text-brand-dark truncate" : "font-bold text-sm sm:text-base text-brand-dark truncate"}>Naira Fixed Deposit</p>
                   <p className={largeCards ? "text-base font-semibold text-emerald-700 mt-0.5" : "text-xs font-semibold text-emerald-700 mt-0.5"}>Up to 20% returns p.a.</p>
                   <div className={largeCards ? "mt-2 flex items-center gap-4 text-sm text-gray-500 font-semibold" : "mt-2 flex items-center gap-4 text-xs text-gray-500 font-semibold"}>
-                    <span>₦10,000 Min</span>
+                    <span>₦500,000 Min</span>
                     <span>No Max</span>
                   </div>
                 </div>
@@ -120,7 +122,7 @@ export function InvestmentsSection({
               </div>
             </div>
 
-            <h3 className="mt-6 text-xl md:text-2xl font-bold text-white tracking-tight">
+            <h3 className="mt-6 text-xl font-bold text-white tracking-tight">
               Naira &amp; Dollar fixed deposits
             </h3>
             <p className="mt-2.5 text-xl text-white/70 leading-relaxed">
@@ -162,7 +164,7 @@ export function InvestmentsSection({
               </div>
             </div>
 
-            <h3 className="mt-6 text-xl md:text-2xl font-bold text-white tracking-tight">
+            <h3 className="mt-6 text-xl font-bold text-white tracking-tight">
               Competitive returns
             </h3>
             <p className="mt-2.5 text-xl text-white/70 leading-relaxed">
@@ -170,7 +172,7 @@ export function InvestmentsSection({
             </p>
           </div>
 
-          {/* Card 3: Minimum 10k, no maximum */}
+          {/* Card 3: Minimum 500k, no maximum */}
           <div className="flex flex-col">
             <div className={largeCards ? "rounded-[2rem] bg-[#F5F1E4] pt-7 px-6 sm:px-7 pb-0 h-[420px] relative overflow-hidden flex flex-col justify-end text-brand-dark" : "rounded-[2rem] bg-[#F5F1E4] pt-7 px-6 sm:px-7 pb-0 h-[370px] relative overflow-hidden flex flex-col justify-end text-brand-dark"}>
               <div className="bg-white rounded-t-[1.75rem] border border-b-0 border-brand-dark/10 shadow-xl p-5 sm:p-6 flex flex-col">
@@ -194,14 +196,14 @@ export function InvestmentsSection({
                   <span className={largeCards ? "inline-flex items-center gap-1 text-sm font-bold text-emerald-700" : "inline-flex items-center gap-1 text-xs font-bold text-emerald-700"}>
                     <BadgeCheck className="w-4 h-4" aria-hidden="true" /> Fixed Deposit Plan
                   </span>
-                  <span className={largeCards ? "text-sm font-semibold text-gray-500" : "text-xs font-semibold text-gray-500"}>Min. ₦10,000</span>
+                  <span className={largeCards ? "text-sm font-semibold text-gray-500" : "text-xs font-semibold text-gray-500"}>Min. ₦500,000</span>
                 </div>
 
                 <p className={largeCards ? "mt-2 text-xl font-extrabold text-brand-dark uppercase tracking-tight" : "mt-2 text-base font-extrabold text-brand-dark uppercase tracking-tight"}>
                   SWIFTBANQ FIXED DEPOSIT
                 </p>
                 <p className={largeCards ? "mt-1 text-sm text-gray-500 font-medium" : "mt-1 text-xs text-gray-500 font-medium"}>
-                  Minimum ₦10,000 · No upper investment cap
+                  Minimum ₦500,000 · No upper investment cap
                 </p>
 
                 <Link
@@ -213,17 +215,17 @@ export function InvestmentsSection({
               </div>
             </div>
 
-            <h3 className="mt-6 text-xl md:text-2xl font-bold text-white tracking-tight">
-              From ₦10,000, no maximum
+            <h3 className="mt-6 text-xl font-bold text-white tracking-tight">
+              From ₦500,000, no maximum
             </h3>
             <p className="mt-2.5 text-xl text-white/70 leading-relaxed">
-              {largeCards ? 'Start with as little as ₦10,000 and scale with no maximum limit. Professionally managed fixed deposits with clear upfront terms.' : 'Start with as little as ₦10,000 and scale with no maximum limit, professionally managed fixed deposits with clear upfront terms.'}
+              {largeCards ? 'Start from ₦500,000 and scale with no maximum limit. Professionally managed fixed deposits with clear upfront terms.' : 'Start from ₦500,000 and scale with no maximum limit, professionally managed fixed deposits with clear upfront terms.'}
             </p>
           </div>
         </div>
 
         <div className="mt-12 flex flex-col sm:flex-row gap-3">
-          <Link href="/contact" className="px-7 py-4 rounded-full bg-brand-yellow text-brand-dark font-bold text-xl hover:bg-brand-yellow/90 transition-colors flex items-center justify-center gap-2">
+          <Link href="/contact" className="px-6 py-3 rounded-full bg-brand-yellow text-brand-dark font-bold text-xl hover:bg-brand-yellow/90 transition-colors flex items-center justify-center gap-2">
             Start investing
             {largeCards ? (
               <span className="bg-brand-dark text-brand-yellow w-8 h-8 flex items-center justify-center rounded-full text-lg" aria-hidden="true">→</span>
@@ -231,7 +233,7 @@ export function InvestmentsSection({
               <ArrowRight className="w-5 h-5" aria-hidden="true" />
             )}
           </Link>
-          <Link href={WHATSAPP} target="_blank" rel="noopener noreferrer" className="px-7 py-4 rounded-full bg-white text-brand-dark font-bold text-xl hover:bg-white/90 transition-colors flex items-center justify-center">
+          <Link href={WHATSAPP} target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-full bg-white text-brand-dark font-bold text-xl hover:bg-white/90 transition-colors flex items-center justify-center">
             {largeCards && (
               <span className="flex -space-x-3 mr-3" aria-hidden="true">
                 {[

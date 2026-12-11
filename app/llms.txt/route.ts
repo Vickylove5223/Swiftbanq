@@ -11,7 +11,7 @@ const SUMMARY: Record<string, string> = {
   'contract-bridge': 'Contract finance to execute awarded contracts and bridge finance to cover short cash gaps.',
   'asset-financing': 'Finance for vehicles, machinery and equipment, with repayment terms up to 36 months.',
   'invoice-discounting': 'Cash advances against unpaid corporate, government and FMCG invoices, often the same day.',
-  investments: 'Fixed-return investment plans from ₦10,000, earning 8% to 20% per annum.',
+  investments: 'Fixed-return investment plans from ₦500,000, earning 8% to 20% per annum.',
 };
 
 export function GET() {

@@ -70,7 +70,7 @@ export function ServiceSubServices({ subServices, title }: ServiceSubServicesPro
           {subServices.map((service) => (
             <article key={service.title} className="flex flex-col rounded-[2rem] border border-gray-300 bg-white p-4">
               <div className="px-3 pt-3 pb-5">
-                <h3 className="text-2xl lg:text-3xl font-extrabold text-brand-dark tracking-tight leading-snug">{service.title}</h3>
+                <h3 className="text-2xl font-extrabold text-brand-dark tracking-tight leading-snug">{service.title}</h3>
                 <p className="mt-2 text-lg text-gray-600 font-medium leading-relaxed">{service.description}</p>
               </div>
               <div className="relative mt-auto aspect-[4/3] w-full overflow-hidden rounded-[1.5rem] bg-brand-gray">

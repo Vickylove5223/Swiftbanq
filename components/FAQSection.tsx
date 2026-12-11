@@ -73,7 +73,7 @@ export function FAQSection({
                     onClick={() => toggleFAQ(index)}
                     className="w-full flex justify-between items-center py-6 md:py-8 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-dark rounded-sm"
                   >
-                    <span className="text-xl md:text-2xl font-medium text-brand-dark pr-8">
+                    <span className="text-xl font-medium text-brand-dark pr-8">
                       {faq.question}
                     </span>
                     <span className="shrink-0 text-brand-dark">

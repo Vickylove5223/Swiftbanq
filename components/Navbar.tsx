@@ -151,7 +151,7 @@ export function Navbar() {
           <div className="hidden lg:flex items-center whitespace-nowrap">
             <button
               onClick={() => setIsApplyModalOpen(true)}
-              className={`bg-brand-yellow text-black font-bold rounded-full hover:bg-brand-yellow/90 transition-colors flex items-center gap-2 ${isBorderless ? 'px-10 py-2.5 text-lg' : 'px-6 py-3 text-sm'}`}
+              className={`bg-brand-yellow text-black font-bold rounded-full hover:bg-brand-yellow/90 transition-colors flex items-center gap-2 ${isBorderless ? 'px-6 py-2.5 text-lg' : 'px-6 py-3 text-sm'}`}
             >
               Apply Now
               {isBorderless ? (
@@ -196,7 +196,7 @@ export function Navbar() {
               <Link onClick={() => setIsOpen(false)} href="/contact" className="block px-4 py-3 text-lg font-medium text-gray-700 hover:text-[#103623] hover:bg-white/50 rounded-xl">Contact Us</Link>
               <button
                 onClick={() => { setIsOpen(false); setIsApplyModalOpen(true); }}
-                className={`flex items-center justify-center gap-2 font-bold text-black bg-brand-yellow hover:bg-brand-yellow/90 transition-colors rounded-full mt-6 w-full ${isBorderless ? 'px-10 py-4 text-lg' : 'px-6 py-3 text-sm'}`}
+                className={`flex items-center justify-center gap-2 font-bold text-black bg-brand-yellow hover:bg-brand-yellow/90 transition-colors rounded-full mt-6 w-full ${isBorderless ? 'px-6 py-3 text-lg' : 'px-6 py-3 text-sm'}`}
               >
                 Apply Now
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7" /></svg>

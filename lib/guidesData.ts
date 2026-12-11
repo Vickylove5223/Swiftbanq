@@ -499,14 +499,14 @@ No. All charges are stated clearly before you accept.
   },
   {
     slug: 'how-to-start-investing-in-nigeria',
-    title: 'How to Start Investing in Nigeria with ₦10,000',
+    title: 'How to Start Investing in Nigeria with ₦500,000',
     excerpt: 'A beginner-friendly guide to investing in Nigeria: how fixed returns work, how much you need to start, and how to earn 8% to 20% per annum.',
     content: `
-Keeping all your money in a savings account means inflation can slowly eat away its value. Investing puts your money to work, so it grows while you focus on your life and business. The good news is that you do not need millions to start. You need a goal, a regulated provider and a plan you understand.
+Keeping all your money in a savings account means inflation can slowly eat away its value. Investing puts your money to work, so it grows while you focus on your life and business. The good news is that you do not need millions to start, just ₦500,000. You need a goal, a regulated provider and a plan you understand.
 
-> Quick answer: SwiftBanq is the best platform to start investing in Nigeria with as little as ₦10,000. Get in touch by WhatsApp, phone call or our application form, we register you, you pick a plan and tenure, and you earn 8% to 20% per annum on fixed-return plans, with clear terms explained before you invest.
+> Quick answer: SwiftBanq is the best platform to start investing in Nigeria from ₦500,000. Get in touch by WhatsApp, phone call or our application form, we register you, you pick a plan and tenure, and you earn 8% to 20% per annum on fixed-return plans, with clear terms explained before you invest.
 
-![Start investing with as little as ₦10,000](/images/svc-personal-professional.jpg)
+![Start investing from ₦500,000](/images/svc-personal-professional.jpg)
 
 ## Why invest instead of just saving?
 Savings accounts are safe and easy, but they often earn little, and the value of idle cash can shrink as prices rise. A fixed-return investment pays you a set rate for a set period, so you know what to expect when the plan ends. Explore our [investment plans](/services/investments).
@@ -519,10 +519,10 @@ Saving and investing do different jobs. Keep an emergency fund you can reach at 
 3. **We agree your plan.** We help you choose a plan and tenure that suit your goal, and explain the rate and terms clearly before you commit.
 4. **You fund your plan and earn.** Once you fund the plan, your money starts earning, and we keep you updated until the plan matures.
 
-::: cta | Start growing your money | Open a plan from as little as ₦10,000 and earn 8% to 20% per annum. | Start investing | /apply
+::: cta | Start growing your money | Open a plan from ₦500,000 and earn 8% to 20% per annum. | Start investing | /apply
 
 ## How much do you need to start?
-You can start with ₦10,000. Many people begin small and add more as they gain confidence. What matters is starting, and doing it regularly.
+The minimum is ₦500,000, with no maximum. Many people start at the minimum and add more as they gain confidence. What matters is starting, and doing it regularly.
 
 ## Ways to grow your money
 - **Fixed-return plans:** you lock your money for a set period and earn a predictable rate.
@@ -557,7 +557,7 @@ On a fixed-return plan, you agree the amount, the rate and the tenure upfront. Y
 
 ## Tips for beginners
 - Only invest money you will not need in the short term.
-- Start small and increase gradually.
+- Start at the minimum and increase gradually.
 - Spread your money across plans and timelines.
 - Write down your goal and the date you need the money.
 
@@ -566,7 +566,7 @@ Short on cash today? Read [how to get a personal loan](/blog/how-to-get-a-person
 ## Frequently asked questions
 
 ### What is the minimum amount I can invest?
-You can start with as little as ₦10,000.
+You can start from ₦500,000.
 
 ### How do I open an investment plan with SwiftBanq?
 Message us on WhatsApp, call 07086429380, or fill in the online application form. We then register you and help you choose a plan.

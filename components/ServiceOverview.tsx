@@ -67,7 +67,7 @@ export function ServiceOverview({ content, subServices, label = 'Loans we give' 
           <h2 className="mt-6 text-5xl sm:text-6xl lg:text-[5rem] font-heading font-extrabold tracking-tight leading-[1.04] text-brand-dark max-w-5xl">
             {content.title}
           </h2>
-          <p className="mt-6 text-xl sm:text-2xl lg:text-3xl text-gray-600 font-medium leading-snug max-w-4xl">
+          <p className="mt-6 text-xl text-gray-600 font-medium leading-snug max-w-4xl">
             {content.intro}
           </p>
         </div>

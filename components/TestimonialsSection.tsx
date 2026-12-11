@@ -75,7 +75,7 @@ export function TestimonialsSection({
                     <span className={`rounded-full px-4 py-1.5 text-sm font-semibold ${theme.chip}`}>{t.title}</span>
                   </div>
 
-                  <blockquote className={`font-heading font-semibold tracking-tight leading-snug mb-10 ${theme.quote} ${big ? 'text-2xl lg:text-[1.75rem]' : 'text-xl lg:text-2xl'}`}>
+                  <blockquote className={`font-heading font-semibold tracking-tight leading-snug mb-10 ${theme.quote} ${big ? 'text-2xl lg:text-[1.75rem]' : 'text-xl'}`}>
                     &ldquo;{t.quote}&rdquo;
                   </blockquote>
 
@@ -132,7 +132,7 @@ export function TestimonialsSection({
                 </div>
 
                 {/* Italic review title */}
-                <h3 className="text-xl md:text-2xl font-heading font-medium italic text-brand-dark tracking-tight leading-snug mb-3.5">
+                <h3 className="text-xl font-heading font-medium italic text-brand-dark tracking-tight leading-snug mb-3.5">
                   {t.title}
                 </h3>
 

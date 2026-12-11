@@ -25,7 +25,7 @@ export default function CookiePolicyPage() {
       <PageHero compact title="Cookie Policy" subtitle="How and why we use cookies on this site." />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
 
-        <div className="prose prose-xl max-w-none text-xl sm:text-2xl leading-relaxed text-gray-700 space-y-8 font-medium">
+        <div className="prose prose-xl max-w-none text-xl leading-relaxed text-gray-700 space-y-8 font-medium">
           <p>
             This Cookie Policy explains how SwiftBanq Credit Solutions (&quot;SwiftBanq&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) uses cookies and similar tracking technologies when you visit our website at swiftbanq.com. It explains what these technologies are, why we use them, and your rights to control their use.
           </p>

@@ -26,7 +26,7 @@ export default function PrivacyPolicyPage() {
       <PageHero compact title="Privacy Policy" subtitle="How we collect, use and protect your personal information." />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
 
-        <div className="prose prose-xl max-w-none text-xl sm:text-2xl leading-relaxed text-gray-700 space-y-8 font-medium">
+        <div className="prose prose-xl max-w-none text-xl leading-relaxed text-gray-700 space-y-8 font-medium">
           <p>
             At SwiftBanq Credit Solutions, we are committed to protecting your privacy and handling your personal information with care and transparency. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website, apply for our services, or interact with us in any capacity.
           </p>

@@ -185,7 +185,7 @@ export function ContactForm() {
               {CONTACT_ICONS.phone({ className: "w-full h-full" })}
             </div>
             <div className="min-w-0">
-              <a href="tel:+2347086429380" className="text-brand-dark text-xl sm:text-2xl font-bold hover:underline underline-offset-4 transition-colors break-all">
+              <a href="tel:+2347086429380" className="text-brand-dark text-xl font-bold hover:underline underline-offset-4 transition-colors break-all">
                 +234 708 642 9380
               </a>
               <p className="text-gray-600 text-lg sm:text-xl font-medium mt-1">Available Mon-Fri, 9am-5pm</p>
@@ -198,7 +198,7 @@ export function ContactForm() {
               {CONTACT_ICONS.mail({ className: "w-full h-full" })}
             </div>
             <div className="min-w-0">
-              <a href="mailto:enquiries@swiftbanq.com" className="text-brand-dark text-xl sm:text-2xl font-bold hover:underline underline-offset-4 transition-colors break-all">
+              <a href="mailto:enquiries@swiftbanq.com" className="text-brand-dark text-xl font-bold hover:underline underline-offset-4 transition-colors break-all">
                 enquiries@swiftbanq.com
               </a>
               <p className="text-gray-600 text-lg sm:text-xl font-medium mt-1">We respond within 24 hours</p>
@@ -211,7 +211,7 @@ export function ContactForm() {
               {CONTACT_ICONS.pin({ className: "w-full h-full" })}
             </div>
             <div className="min-w-0">
-              <p className="text-brand-dark text-xl sm:text-2xl font-bold">6, Babatunde Jose Street</p>
+              <p className="text-brand-dark text-xl font-bold">6, Babatunde Jose Street</p>
               <p className="text-gray-600 text-lg sm:text-xl font-medium mt-1">Off Ademola Adetokunbo V.I, Lagos</p>
             </div>
           </div>
@@ -233,12 +233,12 @@ export function ContactForm() {
                     <CheckCircle className="w-10 h-10 text-green-600" />
                   </div>
                   <h3 className="text-4xl sm:text-5xl font-heading font-extrabold tracking-tight text-brand-dark">Message Sent!</h3>
-                  <p className="text-gray-600 text-xl sm:text-2xl font-medium leading-snug max-w-md">
+                  <p className="text-gray-600 text-xl font-medium leading-snug max-w-md">
                     Thank you for reaching out. Our team will get back to you within 24 hours.
                   </p>
                   <button
                     onClick={() => setStatus('idle')}
-                    className="mt-4 px-8 py-4 bg-brand-yellow text-brand-dark rounded-full font-bold text-lg hover:bg-brand-yellow/90 transition-colors"
+                    className="mt-4 px-6 py-3 bg-brand-yellow text-brand-dark rounded-full font-bold text-lg hover:bg-brand-yellow/90 transition-colors"
                   >
                     Send Another Message
                   </button>
@@ -467,7 +467,7 @@ export function ContactForm() {
                   <button
                     type="submit"
                     disabled={status === 'loading'}
-                    className="w-full inline-flex justify-center items-center px-6 py-4 bg-brand-yellow text-brand-dark rounded-full font-bold text-lg hover:bg-brand-yellow/90 transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
+                    className="w-full inline-flex justify-center items-center px-6 py-3 bg-brand-yellow text-brand-dark rounded-full font-bold text-lg hover:bg-brand-yellow/90 transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
                   >
                     {status === 'loading' ? (
                       <>

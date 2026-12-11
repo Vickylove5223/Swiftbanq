@@ -106,7 +106,7 @@ export function WhoWeServe({ className = '' }: { className?: string }) {
       <div className="pointer-events-none absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-6 lg:p-9">
         <div className="min-w-0 max-w-md">
           <span className="mb-3 inline-flex rounded-full bg-brand-yellow px-4 py-1.5 text-sm font-bold text-brand-dark">{people[active]?.product}</span>
-          <h3 className="text-2xl lg:text-3xl font-extrabold tracking-tight text-white">{people[active]?.title}</h3>
+          <h3 className="text-2xl font-extrabold tracking-tight text-white">{people[active]?.title}</h3>
           <p className="mt-2 text-lg text-white/90 font-medium leading-snug">{people[active]?.description}</p>
         </div>
         <div className="pointer-events-auto flex shrink-0 items-center gap-2">

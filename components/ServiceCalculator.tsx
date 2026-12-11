@@ -76,7 +76,7 @@ export function ServiceCalculator({ content }: { content?: CalculatorContent }) 
             <h2 className="text-5xl sm:text-6xl lg:text-[4.5rem] font-heading font-extrabold tracking-tight leading-[1.04] text-brand-dark">
               {content.title}
             </h2>
-            <p className="mt-6 text-xl sm:text-2xl lg:text-3xl text-gray-600 font-medium leading-snug">{content.intro}</p>
+            <p className="mt-6 text-xl text-gray-600 font-medium leading-snug">{content.intro}</p>
           </div>
 
           <div className="relative isolate w-full max-w-3xl pt-4">
@@ -105,7 +105,7 @@ export function ServiceCalculator({ content }: { content?: CalculatorContent }) 
               <ApplyNowButton
                 variant="dark"
                 iconClassName="w-8 h-8 text-lg"
-                className="w-full px-10 py-4 rounded-full bg-brand-yellow text-brand-dark font-bold hover:bg-brand-yellow/90 transition-colors flex items-center justify-center gap-2 text-lg group"
+                className="w-full px-6 py-3 rounded-full bg-brand-yellow text-brand-dark font-bold hover:bg-brand-yellow/90 transition-colors flex items-center justify-center gap-2 text-lg group"
               >
                 {content.cta}
               </ApplyNowButton>

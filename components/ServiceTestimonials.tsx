@@ -60,7 +60,7 @@ export function ServiceTestimonials({ testimonials }: ServiceTestimonialsProps) 
               Hear what our clients are saying
             </h2>
           </div>
-          <p className="text-xl sm:text-2xl text-gray-600 font-medium leading-snug max-w-md">
+          <p className="text-xl text-gray-600 font-medium leading-snug max-w-md">
             Businesses and individuals across Nigeria use SwiftBanq to fund what comes next.
           </p>
         </div>
@@ -76,7 +76,7 @@ export function ServiceTestimonials({ testimonials }: ServiceTestimonialsProps) 
                   <span className={`rounded-full px-4 py-1.5 text-sm font-semibold ${theme.chip}`}>Verified client</span>
                 </div>
 
-                <blockquote className={`font-heading font-semibold tracking-tight leading-snug mb-10 text-brand-dark ${big ? 'text-2xl lg:text-[1.75rem]' : 'text-xl lg:text-2xl'}`}>
+                <blockquote className={`font-heading font-semibold tracking-tight leading-snug mb-10 text-brand-dark ${big ? 'text-2xl lg:text-[1.75rem]' : 'text-xl'}`}>
                   &ldquo;{t.quote}&rdquo;
                 </blockquote>
 

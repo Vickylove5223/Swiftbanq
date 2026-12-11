@@ -60,7 +60,7 @@ export function StepsAccordion({
 
             {/* Step content card */}
             <div className="flex-1 bg-white rounded-[1.75rem] border border-brand-dark/10 p-6 md:p-7 flex flex-col transition-colors group-hover:border-brand-dark/25">
-              <h3 className="text-xl md:text-2xl font-bold text-brand-dark tracking-tight leading-snug">
+              <h3 className="text-xl font-bold text-brand-dark tracking-tight leading-snug">
                 {step.title}
               </h3>
               <p className="mt-3 text-xl text-gray-600 font-medium leading-relaxed">

@@ -53,7 +53,7 @@ export function GuidesList() {
         <div className="mt-16 flex justify-center">
           <button 
             onClick={handleLoadMore}
-            className="px-10 py-4 bg-white border-2 border-brand-dark text-brand-dark font-bold rounded-full hover:bg-brand-dark hover:text-brand-yellow transition-colors text-lg"
+            className="px-6 py-3 bg-white border-2 border-brand-dark text-brand-dark font-bold rounded-full hover:bg-brand-dark hover:text-brand-yellow transition-colors text-lg"
           >
             Load More
           </button>

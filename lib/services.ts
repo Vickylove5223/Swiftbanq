@@ -455,7 +455,7 @@ export const services: ServiceData[] = [
       { title: 'Target Savings', description: 'Structured plans to help you save towards specific goals.' },
       { title: 'Corporate Treasury', description: 'Portfolio management and treasury solutions for businesses.' }
     ],
-    heroTitle: 'Start investing with as little as ₦10,000',
+    heroTitle: 'Start investing from ₦500,000',
     heroSubtitle: 'Earn 8%–20% interest per annum when you invest with us at SwiftBanq.',
     heroImage: '/images/invest-two-men-phone.jpg',
     title: 'SwiftBanq Investments, secure your financial future today.',
@@ -514,7 +514,7 @@ export const services: ServiceData[] = [
       }
     ],
     faqs: [
-      { question: 'What is the minimum amount I can invest?', answer: 'You can start investing with as little as ₦10,000.' },
+      { question: 'What is the minimum amount I can invest?', answer: 'You can start investing from ₦500,000.' },
       { question: 'Are my investments safe?', answer: 'All investments carry some level of risk. Review the terms, tenure and expected returns of each plan carefully, and speak with our team if you have any questions before you invest.' },
       { question: 'Can I withdraw my money at any time?', answer: 'Withdrawal terms depend on the specific investment plan you choose. Some plans offer flexible withdrawals, while others have fixed tenures.' },
       { question: 'What kind of returns can I expect?', answer: 'Returns vary by plan, but we offer competitive rates up to 20% per annum on our premium investment options.' },
@@ -589,7 +589,7 @@ export const heroCards: Record<string, {
     tags: [
       { label: 'Fixed Returns', active: true },
       { label: 'Flexible Plans' },
-      { label: 'From ₦10,000' },
+      { label: 'From ₦500,000' },
       { label: '8%–20% p.a.' },
     ],
   },
@@ -622,7 +622,7 @@ export const serviceOverviews: Record<string, {
   },
   investments: {
     title: 'Grow your money with SwiftBanq',
-    intro: 'Start with as little as ₦10,000 and earn 8% to 20% per annum on a plan that suits your goals and your timeline.',
+    intro: 'Start from ₦500,000 and earn 8% to 20% per annum on a plan that suits your goals and your timeline.',
   },
 };
 
@@ -688,9 +688,9 @@ export const serviceCalculators: Record<string, {
     eyebrow: 'Investments',
     title: 'See how your money can grow',
     intro: 'Choose how much you want to invest and for how long. Earn 8% to 20% per annum with SwiftBanq.',
-    points: ['Start from ₦10,000', 'Fixed, predictable returns', 'Flexible plans'],
+    points: ['Start from ₦500,000', 'Fixed, predictable returns', 'Flexible plans'],
     amountLabel: 'How much would you like to invest?', durationLabel: 'How long for?',
-    amount: { min: 100000, max: 20000000, step: 100000, start: 1000000 },
+    amount: { min: 500000, max: 20000000, step: 100000, start: 1000000 },
     months: { min: 3, max: 24, start: 12 },
     cta: 'Start investing',
   },

@@ -30,20 +30,20 @@ export function ServiceHero({ title, subtitle, image, card }: ServiceHeroProps) 
               <h1 className="text-5xl sm:text-6xl lg:text-[5rem] font-heading font-extrabold text-white tracking-tight leading-[1.04] max-w-4xl">
                 {title}
               </h1>
-              <p className="mt-4 text-xl sm:text-2xl lg:text-3xl text-white/90 font-medium leading-snug max-w-3xl">
+              <p className="mt-4 text-xl text-white/90 font-medium leading-snug max-w-3xl">
                 {subtitle}
               </p>
               <div className="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
                 <ApplyNowButton
                   variant="dark"
                   iconClassName="w-8 h-8 text-lg"
-                  className="px-10 py-4 rounded-full bg-brand-yellow text-brand-dark font-bold hover:bg-brand-yellow/90 transition-colors flex items-center justify-center gap-2 w-full sm:w-auto text-lg group"
+                  className="px-6 py-3 rounded-full bg-brand-yellow text-brand-dark font-bold hover:bg-brand-yellow/90 transition-colors flex items-center justify-center gap-2 w-full sm:w-auto text-lg group"
                 />
                 <Link
                   href={WHATSAPP}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-8 py-4 rounded-full border border-white/40 text-white font-medium hover:bg-white/10 transition-colors flex items-center justify-center gap-2.5 w-full sm:w-auto text-lg"
+                  className="px-6 py-3 rounded-full border border-white/40 text-white font-medium hover:bg-white/10 transition-colors flex items-center justify-center gap-2.5 w-full sm:w-auto text-lg"
                 >
                   <WhatsAppIcon className="w-6 h-6" /> Talk To Us
                 </Link>

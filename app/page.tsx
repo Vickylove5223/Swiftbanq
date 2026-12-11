@@ -28,7 +28,7 @@ const extraFaqs = [
   },
   {
     question: 'What are your fixed deposit options?',
-    answer: 'You can invest in fixed deposits in Naira or Dollar from ₦10,000 with no maximum limit. Naira deposits offer returns of up to 20% p.a., with fixed tenures of 90, 180 and 365 days.',
+    answer: 'You can invest in fixed deposits in Naira or Dollar from ₦500,000 with no maximum limit. Naira deposits offer returns of up to 20% p.a., with fixed tenures of 90, 180 and 365 days.',
   },
   {
     question: 'Are there any hidden fees?',
@@ -107,14 +107,14 @@ export default function Home() {
           />
           <div className="relative flex flex-col items-center text-center px-5 pt-14 sm:pt-16 lg:pt-0 lg:min-h-[540px] lg:justify-center">
             <h1 className="text-5xl sm:text-6xl lg:text-[5rem] font-heading font-extrabold text-white tracking-tight leading-[1.04] max-w-4xl">
-              Borrow and Invest Wisely with Us.
+              Get Loans That Move. Investments That Grow.
             </h1>
-            <p className="mt-4 text-xl sm:text-2xl lg:text-3xl text-white/90 font-medium">
+            <p className="mt-4 text-xl text-white/90 font-medium">
               Asset financing, personal loans and investments, all in one place.
             </p>
             <div className="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
-              <ApplyNowButton variant="dark" iconClassName="w-8 h-8 text-lg" className="px-10 py-4 rounded-full bg-brand-yellow text-brand-dark font-bold hover:bg-brand-yellow/90 transition-colors flex items-center justify-center gap-2 w-full sm:w-auto text-lg group" />
-              <Link href="https://wa.me/2347086429380?text=Hi%20Swiftbanq!%20I%27d%20like%20to%20speak%20with%20your%20sales%20team%20about%20your%20financial%20services.%20Could%20you%20please%20assist%20me%3F" target="_blank" rel="noopener noreferrer" className="px-8 py-4 rounded-full border border-white/40 text-white font-medium hover:bg-white/10 transition-colors flex items-center justify-center gap-2.5 text-lg">
+              <ApplyNowButton variant="dark" iconClassName="w-8 h-8 text-lg" className="px-6 py-3 rounded-full bg-brand-yellow text-brand-dark font-bold hover:bg-brand-yellow/90 transition-colors flex items-center justify-center gap-2 w-full sm:w-auto text-lg group" />
+              <Link href="https://wa.me/2347086429380?text=Hi%20Swiftbanq!%20I%27d%20like%20to%20speak%20with%20your%20sales%20team%20about%20your%20financial%20services.%20Could%20you%20please%20assist%20me%3F" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-full border border-white/40 text-white font-medium hover:bg-white/10 transition-colors flex items-center justify-center gap-2.5 text-lg">
                 <WhatsAppIcon className="w-6 h-6" /> Talk To Us
               </Link>
             </div>
@@ -342,20 +342,20 @@ export default function Home() {
                 <h3 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold tracking-tight leading-[1.1] text-brand-dark mb-6">
                   {service.title}
                 </h3>
-                <p className="text-lg sm:text-xl lg:text-2xl text-gray-600 mb-8 leading-snug font-medium">
+                <p className="text-lg sm:text-xl text-gray-600 mb-8 leading-snug font-medium">
                   {service.description}
                 </p>
                 <div className="flex flex-wrap items-center gap-x-6 gap-y-3 mb-10">
                   {service.highlights.map((item) => (
-                    <div key={item} className="flex items-center gap-2.5 text-lg md:text-xl lg:text-2xl text-gray-600 font-medium">
+                    <div key={item} className="flex items-center gap-2.5 text-lg md:text-xl text-gray-600 font-medium">
                       <svg className="w-5 h-5 md:w-6 md:h-6 shrink-0 text-brand-dark" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M5 13l4 4L19 7" /></svg>
                       {item}
                     </div>
                   ))}
                 </div>
                 <div className="flex flex-col sm:flex-row sm:items-center gap-4">
-                  <ApplyNowButton variant="dark" iconClassName="w-8 h-8 text-lg" className="order-2 sm:order-1 px-10 py-4 rounded-full bg-brand-yellow text-brand-dark font-bold hover:bg-brand-yellow/90 transition-colors flex items-center justify-center gap-2 w-full sm:w-auto text-lg group" />
-                  <Link href={service.href} className="order-1 sm:order-2 text-brand-dark font-bold hover:text-gray-600 transition-colors text-xl md:text-2xl underline underline-offset-[6px]">Learn More</Link>
+                  <ApplyNowButton variant="dark" iconClassName="w-8 h-8 text-lg" className="order-2 sm:order-1 px-6 py-3 rounded-full bg-brand-yellow text-brand-dark font-bold hover:bg-brand-yellow/90 transition-colors flex items-center justify-center gap-2 w-full sm:w-auto text-lg group" />
+                  <Link href={service.href} className="order-1 sm:order-2 text-brand-dark font-bold hover:text-gray-600 transition-colors text-xl underline underline-offset-[6px]">Learn More</Link>
                 </div>
               </div>
 
@@ -370,7 +370,7 @@ export default function Home() {
       <div className="h-12 md:h-20" aria-hidden="true" />
 
       {/* Service 5: Investment (shared with Homepage 2) */}
-      <InvestmentsSection largeCards maxWidthClass="max-w-[1400px]" subtextClass="text-xl sm:text-2xl lg:text-3xl text-white/90 font-medium max-w-4xl leading-snug" eyebrowVariant="home1" headingClass="text-5xl sm:text-6xl lg:text-[5rem] font-heading font-extrabold tracking-tight leading-[1.04]" />
+      <InvestmentsSection largeCards maxWidthClass="max-w-[1400px]" subtextClass="text-xl text-white/90 font-medium max-w-4xl leading-snug" eyebrowVariant="home1" headingClass="text-5xl sm:text-6xl lg:text-[5rem] font-heading font-extrabold tracking-tight leading-[1.04]" />
 
       {/* How we work (timeline from Homepage 2) */}
       <section className="py-20 md:py-28 bg-white">
@@ -392,10 +392,10 @@ export default function Home() {
       <CeoSection />
 
       {/* Comparison Table (shared with Homepage 2) */}
-      <ComparisonSection noDashes title="SwiftBanq compared to others" subtextClass="text-xl sm:text-2xl lg:text-3xl text-gray-600 font-medium leading-snug" maxWidthClass="max-w-[1400px]" eyebrowVariant="home1" headingClass="text-5xl sm:text-6xl lg:text-[5rem] font-heading font-extrabold tracking-tight leading-[1.04]" />
+      <ComparisonSection noDashes title="SwiftBanq compared to others" subtextClass="text-xl text-gray-600 font-medium leading-snug" maxWidthClass="max-w-[1400px]" eyebrowVariant="home1" headingClass="text-5xl sm:text-6xl lg:text-[5rem] font-heading font-extrabold tracking-tight leading-[1.04]" />
 
       {/* Testimonials Section */}
-      <TestimonialsSection variant="cards" subtextClass="text-xl sm:text-2xl lg:text-3xl text-gray-600 font-medium leading-snug max-w-xl" maxWidthClass="max-w-[1400px]" headingClass="text-5xl sm:text-6xl lg:text-[5rem] font-heading font-extrabold tracking-tight leading-[1.04]" />
+      <TestimonialsSection variant="cards" subtextClass="text-xl text-gray-600 font-medium leading-snug max-w-xl" maxWidthClass="max-w-[1400px]" headingClass="text-5xl sm:text-6xl lg:text-[5rem] font-heading font-extrabold tracking-tight leading-[1.04]" />
 
       <FAQSection title="Your questions, answered" extraFaqs={extraFaqs} hideTopBorder eyebrow="FAQs" maxWidthClass="max-w-[1400px]" headingClass="text-5xl sm:text-6xl lg:text-[5rem] font-heading font-extrabold tracking-tight leading-[1.04]" />
 

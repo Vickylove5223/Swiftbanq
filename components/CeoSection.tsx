@@ -43,7 +43,7 @@ export function CeoSection() {
                 Olawale Osundele
               </h3>
               <p className="text-white/60 font-semibold text-lg lg:text-xl mb-6">CEO of SwiftBanq</p>
-              <p className="text-white font-medium text-xl lg:text-2xl leading-relaxed">
+              <p className="text-white font-medium text-xl leading-relaxed">
                 &ldquo;At SWIFTBANQ, we are accelerating access to capital with bold solutions that empower businesses and individuals to thrive. Our commitment is clear - fast, transparent and responsible lending that fuels opportunity. The market is evolving and so we are. Together, we will unlock new horizons in finance and growth.&rdquo;
               </p>
             </div>

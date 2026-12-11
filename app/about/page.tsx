@@ -42,7 +42,7 @@ export default function AboutPage() {
             <h2 className="text-5xl sm:text-6xl lg:text-[5rem] font-heading font-extrabold tracking-tight leading-[1.04] text-brand-dark w-full">
               We exist to close the financial gap across Nigeria.
             </h2>
-            <div className="w-full grid lg:grid-cols-2 gap-10 lg:gap-16 items-start text-gray-600 text-xl sm:text-2xl lg:text-3xl font-medium leading-snug">
+            <div className="w-full grid lg:grid-cols-2 gap-10 lg:gap-16 items-start text-gray-600 text-xl font-medium leading-snug">
               <div className="space-y-6">
               <p>
                 We serve salary earners and businesses that need a financial partner who moves at their pace.
@@ -54,13 +54,13 @@ export default function AboutPage() {
               <div className="flex flex-col gap-6">
                 <div>
                   <h3 className="font-heading font-extrabold text-brand-dark text-2xl sm:text-3xl mb-2">Legal Status</h3>
-                  <p className="text-gray-600 text-xl sm:text-2xl lg:text-3xl font-medium leading-snug">
+                  <p className="text-gray-600 text-xl font-medium leading-snug">
                     A licensed money lender in Lagos, operating under the Nigeria Money Lenders Law.
                   </p>
                 </div>
                 <div>
                   <h3 className="font-heading font-extrabold text-brand-dark text-2xl sm:text-3xl mb-2">Business Model</h3>
-                  <p className="text-gray-600 text-xl sm:text-2xl lg:text-3xl font-medium leading-snug">
+                  <p className="text-gray-600 text-xl font-medium leading-snug">
                     A non-bank financial institution offering flexible short to medium term loans.
                   </p>
                 </div>
@@ -113,7 +113,7 @@ export default function AboutPage() {
           <div className="mb-16">
             <div className="inline-flex items-center px-4 py-1.5 rounded-full border border-black text-sm font-medium tracking-wide text-black uppercase mb-6">Our values</div>
             <h2 className="text-5xl sm:text-6xl lg:text-[5rem] font-heading font-extrabold tracking-tight leading-[1.04] text-brand-dark mb-6">We live by our values.</h2>
-            <p className="text-xl sm:text-2xl text-gray-600 font-medium max-w-2xl leading-snug">
+            <p className="text-xl text-gray-600 font-medium max-w-2xl leading-snug">
               Our core principles guide every interaction and decision we make, ensuring we always deliver our best.
             </p>
           </div>
@@ -159,10 +159,10 @@ export default function AboutPage() {
             <h2 className="text-5xl sm:text-6xl lg:text-[5rem] font-heading font-extrabold tracking-tight leading-[1.04] text-brand-dark mb-6">
               Come build with us.
             </h2>
-            <p className="text-gray-600 text-xl sm:text-2xl lg:text-3xl font-medium leading-snug mb-8">
+            <p className="text-gray-600 text-xl font-medium leading-snug mb-8">
               Talented people who care about speed, integrity and real impact are welcome here.
             </p>
-            <Link href="/contact" className="px-10 py-4 rounded-full bg-brand-yellow text-brand-dark font-bold hover:bg-brand-yellow/90 transition-colors inline-flex items-center justify-center gap-2 w-full sm:w-auto text-lg group">
+            <Link href="/contact" className="px-6 py-3 rounded-full bg-brand-yellow text-brand-dark font-bold hover:bg-brand-yellow/90 transition-colors inline-flex items-center justify-center gap-2 w-full sm:w-auto text-lg group">
               Get in touch
               <span className="bg-brand-dark text-brand-yellow w-8 h-8 text-lg flex items-center justify-center rounded-full transition-colors border border-transparent group-hover:bg-brand-dark/80">→</span>
             </Link>

@@ -58,7 +58,7 @@ export function ApplyPageForm() {
             <CheckCircle2 className="w-10 h-10 text-green-600" aria-hidden="true" />
           </div>
           <h2 className="text-4xl sm:text-5xl font-heading font-extrabold tracking-tight text-brand-dark mb-4">Application Received!</h2>
-          <p className="text-gray-600 text-xl sm:text-2xl font-medium leading-snug">
+          <p className="text-gray-600 text-xl font-medium leading-snug">
             Thank you, {form.fullName.split(' ')[0]}. Our team will review your application and reach out within <strong className="text-brand-dark">24 hours</strong>.
           </p>
         </div>
